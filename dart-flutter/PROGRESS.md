@@ -92,7 +92,7 @@
 - [x] 73 — go_router
 - [x] 74 — Deep Link
 - [x] 75 — پروژهٔ Navigation
-- [ ] 76 — Implicit Animations
+- [x] 76 — Implicit Animations
 - [ ] 77 — AnimationController
 - [ ] 78 — Hero و Transitions
 - [ ] 79 — Lottie/Rive مقدماتی
