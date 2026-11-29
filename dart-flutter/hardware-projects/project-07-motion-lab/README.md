@@ -1,11 +1,29 @@
 # پروژه ۷ — Motion Lab
 
-نمایش زندهٔ داده‌های شتاب‌سنج، ژیروسکوپ و مغناطیس‌سنج.
+## اهداف یادگیری
+- `sensors_plus` برای accelerometer، gyroscope، magnetometer
+- `accelerometerEvents` / `gyroscopeEvents` / `magnetometerEvents` streams
+- تبدیل vector به magnitude و angle
+- Calibration compass با magnetometer
 
-## سخت‌افزار مورد استفاده
-- Accelerometer
-- Gyroscope
-- Magnetometer
+## پیش‌نیازها
+- Streams و math (sqrt, atan2)
+- CustomPaint برای visualization
+
+## سخت‌افزار
+- IMU (Accelerometer + Gyroscope + Magnetometer)
+
+## تئوری
+- Accelerometer: g-force در 3 محور (هر محورها x,y,z)
+- Gyroscope: چرخش در deg/s
+- Magnetometer: میدان مغناطیسی µT — برای compass
+- `sqrt(x²+y²+z²)` = magnitude
+- `atan2(y,x)` = angle
+
+## نکات
+- iOS: `NSMotionUsageDescription` در Info.plist
+- Android: `ACTIVITY_RECOGNITION` permission (از Android 10)
+- Calibration: هشت که چرخش دستگاه
 
 ## اجرا
 ```bash
@@ -13,8 +31,3 @@ flutter create . --platforms=android,ios
 flutter pub get
 flutter run
 ```
-
-## نکات
-- `sensors_plus` برای دسترسی به sensor streams
-- داده‌ها به‌صورت real-time به‌روز می‌شوند
-- می‌توانید از این داده‌ها برای بازی یا AR استفاده کنید
