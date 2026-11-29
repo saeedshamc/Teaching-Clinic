@@ -33,7 +33,7 @@
 - [x] 22 — Mixin
 - [x] 23 — Enum پیشرفته
 - [x] 24 — Extension Methods
-- [ ] 25 — کالکشن‌های پیشرفته
+- [x] 25 — کالکشن‌های پیشرفته
 - [ ] 26 — Generics
 - [ ] 27 — Iterable و Iterator
 - [ ] 28 — Comparable/Comparator
