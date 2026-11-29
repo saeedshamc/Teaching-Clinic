@@ -141,7 +141,7 @@
 - [x] 113 — Firebase Auth
 - [x] 114 — Firestore
 - [x] 115 — Storage و FCM
-- [ ] 116 — Remote Config و Crashlytics
+- [x] 116 — Remote Config و Crashlytics
 - [ ] 117 — معرفی Supabase
 - [ ] 118 — پروژهٔ Firebase
 - [ ] 119 — Platform Channels

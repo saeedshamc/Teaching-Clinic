@@ -1,0 +1,24 @@
+name: session116
+description: "Firebase Remote Config and Crashlytics"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^3.8.0
+  firebase_remote_config: ^5.1.0
+  firebase_crashlytics: ^4.1.0
+  firebase_analytics: ^11.3.0
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
