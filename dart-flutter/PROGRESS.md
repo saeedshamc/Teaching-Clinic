@@ -147,7 +147,7 @@
 - [x] 119 — Platform Channels
 - [x] 120 — FFI
 - [x] 121 — دوربین و نقشه و Permissions
-- [ ] 122 — ساخت پکیج و پلاگین
+- [x] 122 — ساخت پکیج و پلاگین
 - [ ] 123 — پروژهٔ Native
 - [ ] 124 — Native متفرقه
 - [ ] 125 — DevTools و Profiling
