@@ -143,7 +143,7 @@
 - [x] 115 — Storage و FCM
 - [x] 116 — Remote Config و Crashlytics
 - [x] 117 — معرفی Supabase
-- [ ] 118 — پروژهٔ Firebase
+- [x] 118 — پروژهٔ Firebase
 - [ ] 119 — Platform Channels
 - [ ] 120 — FFI
 - [ ] 121 — دوربین و نقشه و Permissions
