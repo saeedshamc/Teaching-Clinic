@@ -107,7 +107,7 @@
 - [x] 85 — Bloc/Cubit
 - [x] 86 — GetX
 - [x] 87 — مقایسهٔ روش‌ها
-- [ ] 88 — انتخاب استراتژی
+- [x] 88 — انتخاب استراتژی
 - [ ] 89 — پروژهٔ State Management
 - [ ] 90 — Clean Architecture
 - [ ] 91 — MVVM
