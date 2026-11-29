@@ -146,7 +146,7 @@
 - [x] 118 — پروژهٔ Firebase
 - [x] 119 — Platform Channels
 - [x] 120 — FFI
-- [ ] 121 — دوربین و نقشه و Permissions
+- [x] 121 — دوربین و نقشه و Permissions
 - [ ] 122 — ساخت پکیج و پلاگین
 - [ ] 123 — پروژهٔ Native
 - [ ] 124 — Native متفرقه
