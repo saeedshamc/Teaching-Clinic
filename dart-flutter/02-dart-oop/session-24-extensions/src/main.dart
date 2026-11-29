@@ -15,7 +15,6 @@ extension StringExt on String {
 extension ListExt<T> on List<T> {
   T? get firstOrNull => isEmpty ? null : first;
   T? get lastOrNull => isEmpty ? null : last;
-  List<T> get evens => where((e) => e is num && (e as num).isEven).toList() as List<T>;
   T? get safeFirst => isEmpty ? null : first;
 }
 
