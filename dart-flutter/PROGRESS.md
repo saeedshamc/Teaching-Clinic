@@ -40,24 +40,24 @@
 - [x] 29 — Collection if/for/spread
 - [x] 30 — پروژهٔ OOP
 
-## فاز ۳ — Async + Modern + Legacy (۳۱–۴۷)
+## فاز ۳ — Async + Modern + Legacy (۳۱–۴۷) ✅
 
 - [x] 31 — Future
 - [x] 32 — async/await
 - [x] 33 — Stream
 - [x] 34 — StreamController
-- [ ] 35 — مدیریت خطای Async
+- [x] 35 — مدیریت خطای Async
 - [x] 36 — Isolate
 - [x] 37 — compute و IsolateGroup
-- [ ] 38 — پروژهٔ Async
+- [x] 38 — پروژهٔ Async
 - [x] 39 — Records
 - [x] 40 — Patterns و Switch Expressions
 - [x] 41 — Sealed Classes
-- [ ] 42 — Class Modifiers
-- [ ] 43 — Extension Types
-- [ ] 44 — سایر ویژگی‌های مدرن
-- [ ] 45 — مهاجرت به Null Safety
-- [ ] 46 — dart:html → package:web
+- [x] 42 — Class Modifiers
+- [x] 43 — Extension Types
+- [x] 44 — سایر ویژگی‌های مدرن
+- [x] 45 — مهاجرت به Null Safety
+- [x] 46 — dart:html → package:web
 - [x] 47 — پروژهٔ مدرن
 
 ## فاز ۴ — Flutter Basics + Layouts (۴۸–۶۴)
