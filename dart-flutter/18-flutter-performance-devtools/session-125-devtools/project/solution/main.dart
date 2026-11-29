@@ -29,9 +29,9 @@ class _PerfPageState extends State<PerfPage> {
   int _counter = 0;
 
   Future<void> _heavyOperation() async {
-    final timeline = developer.Timeline.startSync('heavy_operation');
+    developer.Timeline.startSync('heavy_operation');
     await Future.delayed(const Duration(seconds: 1));
-    timeline.finish();
+    developer.Timeline.finishSync();
     debugPrint('Heavy operation completed');
   }
 

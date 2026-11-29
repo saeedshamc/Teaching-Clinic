@@ -44,10 +44,9 @@ debugPrint('State: ${_state.toString()}');
 import 'dart:developer' as developer;
 
 Future<void> heavyOperation() async {
-  developer.timelineAsync('heavy_operation', () async {
-    // heavy work
+  developer.Timeline.startSync('heavy_operation');
     await Future.delayed(Duration(seconds: 2));
-  });
+    developer.Timeline.finishSync();
 }
 ```
 

@@ -93,9 +93,9 @@ void main() {
 import 'dart:developer' as developer;
 
 developer.log('Custom message', name: 'my_app');
-developer.timelineAsync('operation', () async {
-  await heavyOperation();
-});
+developer.Timeline.startSync('operation');
+await heavyOperation();
+developer.Timeline.finishSync();
 ```
 
 ### common_assertions
