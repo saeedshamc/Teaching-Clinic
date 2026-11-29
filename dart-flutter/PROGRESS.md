@@ -58,7 +58,7 @@
 - [ ] 44 — سایر ویژگی‌های مدرن
 - [ ] 45 — مهاجرت به Null Safety
 - [ ] 46 — dart:html → package:web
-- [ ] 47 — پروژهٔ مدرن
+- [x] 47 — پروژهٔ مدرن
 
 ## فاز ۴ — Flutter Basics + Layouts (۴۸–۶۴)
 
