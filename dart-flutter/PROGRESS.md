@@ -174,7 +174,7 @@
 ## فاز ۱۰ — Build + Server + Capstone (۱۴۲–۱۵۰)
 
 - [x] 142 — Flavors و Build Modes
-- [ ] 143 — امضای اپ
+- [x] 143 — امضای اپ
 - [ ] 144 — انتشار روی فروشگاه‌ها
 - [ ] 145 — GitHub Actions/GitLab CI
 - [ ] 146 — پروژهٔ انتشار
