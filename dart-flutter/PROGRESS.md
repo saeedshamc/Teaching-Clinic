@@ -88,7 +88,7 @@
 - [x] 69 — Dismissible و Lists
 - [x] 70 — پروژهٔ فرم‌ها
 - [x] 71 — Navigator 1.0 (Legacy)
-- [ ] 72 — Navigator 2.0
+- [x] 72 — Navigator 2.0
 - [ ] 73 — go_router
 - [ ] 74 — Deep Link
 - [ ] 75 — پروژهٔ Navigation
