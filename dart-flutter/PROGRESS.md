@@ -135,7 +135,7 @@
 - [x] 110 — flutter_secure_storage
 - [x] 111 — پروژهٔ ذخیره‌سازی
 
-## فاز ۸ — Firebase + Native + Performance (۱۱۲–۱۲۷)
+## ✅ فاز ۸ — Firebase + Native + Performance (۱۱۲–۱۲۷)
 
 - [x] 112 — راه‌اندازی Firebase
 - [x] 113 — Firebase Auth
