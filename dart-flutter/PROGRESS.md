@@ -51,7 +51,7 @@
 - [x] 37 — compute و IsolateGroup
 - [ ] 38 — پروژهٔ Async
 - [x] 39 — Records
-- [ ] 40 — Patterns و Switch Expressions
+- [x] 40 — Patterns و Switch Expressions
 - [ ] 41 — Sealed Classes
 - [ ] 42 — Class Modifiers
 - [ ] 43 — Extension Types
