@@ -63,7 +63,7 @@
 ## فاز ۴ — Flutter Basics + Layouts (۴۸–۶۴)
 
 - [x] 48 — معماری Flutter و Widget Tree
-- [ ] 49 — StatelessWidget
+- [x] 49 — StatelessWidget
 - [ ] 50 — StatefulWidget و Lifecycle
 - [ ] 51 — ساختار پروژه و pubspec
 - [ ] 52 — Hot Reload و Debug
