@@ -102,7 +102,7 @@
 
 - [x] 81 — setState و Lifted State
 - [x] 82 — InheritedWidget
-- [ ] 83 — Provider
+- [x] 83 — Provider
 - [ ] 84 — Riverpod
 - [ ] 85 — Bloc/Cubit
 - [ ] 86 — GetX
