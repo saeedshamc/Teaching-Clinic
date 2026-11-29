@@ -25,3 +25,9 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Flutter/Dart
+dart-flutter/**/.dart_tool/
+dart-flutter/**/.flutter-plugins
+dart-flutter/**/.flutter-plugins-dependencies
+dart-flutter/**/.packages
