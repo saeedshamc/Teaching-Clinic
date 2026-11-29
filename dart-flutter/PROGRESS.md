@@ -104,7 +104,7 @@
 - [x] 82 — InheritedWidget
 - [x] 83 — Provider
 - [x] 84 — Riverpod
-- [ ] 85 — Bloc/Cubit
+- [x] 85 — Bloc/Cubit
 - [ ] 86 — GetX
 - [ ] 87 — مقایسهٔ روش‌ها
 - [ ] 88 — انتخاب استراتژی
