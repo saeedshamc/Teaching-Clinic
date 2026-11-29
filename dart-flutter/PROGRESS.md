@@ -151,7 +151,7 @@
 - [x] 123 — پروژهٔ Native
 - [x] 124 — Native متفرقه
 - [x] 125 — DevTools و Profiling
-- [ ] 126 — بهینه‌سازی Rebuild/Memory/UI
+- [x] 126 — بهینه‌سازی Rebuild/Memory/UI
 - [ ] 127 — پروژهٔ Performance
 
 ## فاز ۹ — Testing + i18n + Multiplatform (۱۲۸–۱۴۱)
