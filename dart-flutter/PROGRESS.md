@@ -119,7 +119,7 @@
 ## فاز ۷ — Networking + Local Storage (۹۶–۱۱۱)
 
 - [ ] 96 — مبانی شبکه (HTTP/REST/JSON)
-- [ ] 97 — اولین درخواست HTTP
+- [x] 97 — اولین درخواست HTTP
 - [ ] 98 — http package
 - [ ] 99 — Dio و Interceptor
 - [ ] 100 — JSON Serialization
