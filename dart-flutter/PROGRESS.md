@@ -105,7 +105,7 @@
 - [x] 83 — Provider
 - [x] 84 — Riverpod
 - [x] 85 — Bloc/Cubit
-- [ ] 86 — GetX
+- [x] 86 — GetX
 - [ ] 87 — مقایسهٔ روش‌ها
 - [ ] 88 — انتخاب استراتژی
 - [ ] 89 — پروژهٔ State Management
