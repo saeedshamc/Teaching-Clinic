@@ -1,0 +1,23 @@
+name: device_dashboard
+description: "Device hardware info dashboard"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  battery_plus: ^6.2.1
+  device_info_plus: ^11.2.0
+  connectivity_plus: ^6.1.0
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
