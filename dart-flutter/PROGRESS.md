@@ -116,7 +116,7 @@
 - [x] 94 — پروژهٔ معماری
 - [x] 95 — معماری متفرقه
 
-## فاز ۷ — Networking + Local Storage (۹۶–۱۱۱)
+## ✅ فاز ۷ — Networking + Local Storage (۹۶–۱۱۱)
 
 - [ ] 96 — مبانی شبکه (HTTP/REST/JSON)
 - [x] 97 — اولین درخواست HTTP
@@ -133,7 +133,7 @@
 - [x] 108 — Drift
 - [x] 109 — Hive/Isar
 - [x] 110 — flutter_secure_storage
-- [ ] 111 — پروژهٔ ذخیره‌سازی
+- [x] 111 — پروژهٔ ذخیره‌سازی
 
 ## فاز ۸ — Firebase + Native + Performance (۱۱۲–۱۲۷)
 
