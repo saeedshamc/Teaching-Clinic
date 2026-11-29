@@ -1,0 +1,31 @@
+{
+  "@@locale": "en",
+  "appTitle": "My App",
+  "welcomeMessage": "Welcome, {name}!",
+  "@welcomeMessage": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "itemsCount": "{count, plural, =0{No items} =1{1 item} other{{count} items}}",
+  "@itemsCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "settings": "Settings",
+  "profile": "Profile",
+  "logout": "Log Out",
+  "login": "Log In",
+  "save": "Save",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "edit": "Edit",
+  "search": "Search...",
+  "noResults": "No results found",
+  "loading": "Loading...",
+  "error": "An error occurred",
+  "retry": "Retry",
+  "today": "Today",
+  "yesterday": "Yesterday"
+}

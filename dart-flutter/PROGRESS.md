@@ -163,7 +163,7 @@
 - [x] 132 — Mock و Mocktail
 - [x] 133 — Lint و dart analyze
 - [x] 134 — پروژهٔ Testing
-- [ ] 135 — Localization و فارسی
+- [x] 135 — Localization و فارسی
 - [ ] 136 — RTL و Accessibility و Semantics
 - [ ] 137 — پروژهٔ i18n
 - [ ] 138 — Flutter Web

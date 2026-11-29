@@ -1,0 +1,7 @@
+analyzer:
+  exclude:
+    - build/**
+include: package:flutter_lints/flutter.yaml
+
+# l10n.yaml را هم می‌توانید اینجا یا جداگانه داشته باشید
+# اینجا فقط analyzer config است

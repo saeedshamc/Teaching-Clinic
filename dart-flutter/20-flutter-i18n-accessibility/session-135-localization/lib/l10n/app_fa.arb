@@ -1,0 +1,21 @@
+{
+  "@@locale": "fa",
+  "appTitle": "اپلیکیشن من",
+  "welcomeMessage": "خوش آمدید، {name}!",
+  "itemsCount": "{count, plural, =0{هیچ موردی} =1{۱ مورد} other{{count} مورد}}",
+  "settings": "تنظیمات",
+  "profile": "پروفایل",
+  "logout": "خروج",
+  "login": "ورود",
+  "save": "ذخیره",
+  "cancel": "لغو",
+  "delete": "حذف",
+  "edit": "ویرایش",
+  "search": "جستجو...",
+  "noResults": "نتیجه‌ای یافت نشد",
+  "loading": "در حال بارگذاری...",
+  "error": "خطایی رخ داد",
+  "retry": "تلاش مجدد",
+  "today": "امروز",
+  "yesterday": "دیروز"
+}
