@@ -60,7 +60,7 @@
 - [x] 46 — dart:html → package:web
 - [x] 47 — پروژهٔ مدرن
 
-## فاز ۴ — Flutter Basics + Layouts (۴۸–۶۴)
+## ✅ فاز ۴ — Flutter Basics + Layouts (۴۸–۶۴)
 
 - [x] 48 — معماری Flutter و Widget Tree
 - [x] 49 — StatelessWidget
