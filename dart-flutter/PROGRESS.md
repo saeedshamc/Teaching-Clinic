@@ -101,7 +101,7 @@
 ## فاز ۶ — State Management + Architecture (۸۱–۹۵)
 
 - [x] 81 — setState و Lifted State
-- [ ] 82 — InheritedWidget
+- [x] 82 — InheritedWidget
 - [ ] 83 — Provider
 - [ ] 84 — Riverpod
 - [ ] 85 — Bloc/Cubit
