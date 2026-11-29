@@ -120,7 +120,7 @@
 
 - [ ] 96 — مبانی شبکه (HTTP/REST/JSON)
 - [x] 97 — اولین درخواست HTTP
-- [ ] 98 — http package
+- [x] 98 — http package
 - [ ] 99 — Dio و Interceptor
 - [ ] 100 — JSON Serialization
 - [ ] 101 — API Client
