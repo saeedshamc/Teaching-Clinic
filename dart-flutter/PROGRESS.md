@@ -164,7 +164,7 @@
 - [x] 133 — Lint و dart analyze
 - [x] 134 — پروژهٔ Testing
 - [x] 135 — Localization و فارسی
-- [ ] 136 — RTL و Accessibility و Semantics
+- [x] 136 — RTL و Accessibility و Semantics
 - [ ] 137 — پروژهٔ i18n
 - [ ] 138 — Flutter Web
 - [ ] 139 — Windows/Linux/macOS
