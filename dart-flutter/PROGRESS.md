@@ -110,7 +110,7 @@
 - [x] 88 — انتخاب استراتژی
 - [x] 89 — پروژهٔ State Management
 - [x] 90 — Clean Architecture
-- [ ] 91 — MVVM
+- [x] 91 — MVVM
 - [ ] 92 — Repository Pattern
 - [ ] 93 — get_it و DI
 - [ ] 94 — پروژهٔ معماری
