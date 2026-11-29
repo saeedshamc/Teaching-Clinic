@@ -89,7 +89,7 @@
 - [x] 70 — پروژهٔ فرم‌ها
 - [x] 71 — Navigator 1.0 (Legacy)
 - [x] 72 — Navigator 2.0
-- [ ] 73 — go_router
+- [x] 73 — go_router
 - [ ] 74 — Deep Link
 - [ ] 75 — پروژهٔ Navigation
 - [ ] 76 — Implicit Animations
