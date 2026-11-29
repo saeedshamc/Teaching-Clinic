@@ -1,10 +1,34 @@
 # پروژه ۲ — GPS Tracker
 
-ردیابی موقعیت زنده با نقشهٔ تعاملی (OpenStreetMap) و رسم مسیر حرکت.
+## اهداف یادگیری
+- دریافت موقعیت زنده با `geolocator`
+- `getPositionStream` برای tracking مداوم
+- نمایش نقشه با `flutter_map` (OpenStreetMap — بدون API key)
+- رسم مسیر حرکت با `PolylineLayer`
+- درخواست location permission
 
-## سخت‌افزار مورد استفاده
+## پیش‌نیازها
+- `Stream` و `StreamSubscription`
+- آشنایی با widgetهای Flutter
+
+## سخت‌افزار
 - GPS / Location services
-- Live position stream
+
+## تئوری
+
+### Streams
+`Geolocator.getPositionStream` یک `Stream<Position>` برمی‌گرداند که با هر movement به‌روز می‌شود. `distanceFilter`determines حداقل فاصله برای update.
+
+### flutter_map
+برخلاف `google_maps_flutter`، `flutter_map` به API key نیاز ندارد و tile های OpenStreetMap را نشان می‌دهد.
+
+### PolylineLayer
+مسیر حرکت را با لیستی از `LatLng` و `PolylineLayer` رسم می‌کنیم.
+
+## خطاهای رایج
+- `LocationPermission.denied` → باید permission request شود
+- `locationServicesDisabled` → GPS خاموش است
+- `userAgentPackageName` باید در TileLayer ست شود (الزامی OSM)
 
 ## اجرا
 ```bash
@@ -12,8 +36,3 @@ flutter create . --platforms=android,ios
 flutter pub get
 flutter run
 ```
-
-## نکات
-- `geolocator` برای دریافت موقعیت
-- `flutter_map` برای نقشه بدون API key
-- `permission_handler` برای location permission
