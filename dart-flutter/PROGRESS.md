@@ -129,7 +129,7 @@
 - [x] 104 — پروژهٔ شبکه
 - [x] 105 — شبکه متفرقه
 - [x] 106 — shared_preferences
-- [ ] 107 — sqflite
+- [x] 107 — sqflite
 - [ ] 108 — Drift
 - [ ] 109 — Hive/Isar
 - [ ] 110 — flutter_secure_storage
