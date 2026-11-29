@@ -112,7 +112,7 @@
 - [x] 90 — Clean Architecture
 - [x] 91 — MVVM
 - [x] 92 — Repository Pattern
-- [ ] 93 — get_it و DI
+- [x] 93 — get_it و DI
 - [ ] 94 — پروژهٔ معماری
 - [ ] 95 — معماری متفرقه
 
