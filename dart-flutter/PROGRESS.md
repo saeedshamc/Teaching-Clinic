@@ -159,7 +159,7 @@
 - [x] 128 — Unit Tests
 - [x] 129 — Widget Tests
 - [x] 130 — Integration Tests
-- [ ] 131 — Golden Tests
+- [x] 131 — Golden Tests
 - [ ] 132 — Mock و Mocktail
 - [ ] 133 — Lint و dart analyze
 - [ ] 134 — پروژهٔ Testing
