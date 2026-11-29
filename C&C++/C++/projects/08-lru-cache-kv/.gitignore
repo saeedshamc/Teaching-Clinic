@@ -1,0 +1,4 @@
+build/
+*.o
+*.exe
+lru_cache_kv
