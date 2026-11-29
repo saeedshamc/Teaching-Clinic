@@ -36,7 +36,7 @@
 - [x] 25 — کالکشن‌های پیشرفته
 - [x] 26 — Generics
 - [x] 27 — Iterable و Iterator
-- [ ] 28 — Comparable/Comparator
+- [x] 28 — Comparable/Comparator
 - [ ] 29 — Collection if/for/spread
 - [ ] 30 — پروژهٔ OOP
 
