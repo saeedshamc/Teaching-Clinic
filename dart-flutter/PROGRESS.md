@@ -123,7 +123,7 @@
 - [x] 98 — http package
 - [x] 99 — Dio و Interceptor
 - [x] 100 — JSON Serialization
-- [ ] 101 — API Client
+- [x] 101 — API Client
 - [ ] 102 — مدیریت خطا و Retry
 - [ ] 103 — Cache و Offline
 - [ ] 104 — پروژهٔ شبکه
