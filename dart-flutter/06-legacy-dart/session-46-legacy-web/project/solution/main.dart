@@ -81,5 +81,10 @@ class WebMigrator {
 
 void main() async {
   var migrator = WebMigrator();
+  var dir = Directory('lib');
+  if (!dir.existsSync()) {
+    print('Directory "lib" not found. Create it with dart:html files first.');
+    return;
+  }
   await migrator.migrate('lib');
 }
