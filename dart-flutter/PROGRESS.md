@@ -87,7 +87,7 @@
 - [x] 68 — Gesture و Drag
 - [x] 69 — Dismissible و Lists
 - [x] 70 — پروژهٔ فرم‌ها
-- [ ] 71 — Navigator 1.0 (Legacy)
+- [x] 71 — Navigator 1.0 (Legacy)
 - [ ] 72 — Navigator 2.0
 - [ ] 73 — go_router
 - [ ] 74 — Deep Link
