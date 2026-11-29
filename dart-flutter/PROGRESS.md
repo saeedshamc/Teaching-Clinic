@@ -139,7 +139,7 @@
 
 - [x] 112 — راه‌اندازی Firebase
 - [x] 113 — Firebase Auth
-- [ ] 114 — Firestore
+- [x] 114 — Firestore
 - [ ] 115 — Storage و FCM
 - [ ] 116 — Remote Config و Crashlytics
 - [ ] 117 — معرفی Supabase
