@@ -166,10 +166,10 @@
 - [x] 135 — Localization و فارسی
 - [x] 136 — RTL و Accessibility و Semantics
 - [x] 137 — پروژهٔ i18n
-- [ ] 138 — Flutter Web
-- [ ] 139 — Windows/Linux/macOS
-- [ ] 140 — Adaptive UI و Platform Differences
-- [ ] 141 — پروژهٔ چندپلتفرمی
+- [x] 138 — Flutter Web
+- [x] 139 — Windows/Linux/macOS
+- [x] 140 — Adaptive UI و Platform Differences
+- [x] 141 — پروژهٔ چندپلتفرمی
 
 ## فاز ۱۰ — Build + Server + Capstone (۱۴۲–۱۵۰)
 
