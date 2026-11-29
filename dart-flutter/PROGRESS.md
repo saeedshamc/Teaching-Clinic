@@ -98,7 +98,7 @@
 - [x] 79 — Lottie/Rive مقدماتی
 - [x] 80 — پروژهٔ انیمیشن
 
-## فاز ۶ — State Management + Architecture (۸۱–۹۵)
+## ✅ فاز ۶ — State Management + Architecture (۸۱–۹۵)
 
 - [x] 81 — setState و Lifted State
 - [x] 82 — InheritedWidget
@@ -114,7 +114,7 @@
 - [x] 92 — Repository Pattern
 - [x] 93 — get_it و DI
 - [x] 94 — پروژهٔ معماری
-- [ ] 95 — معماری متفرقه
+- [x] 95 — معماری متفرقه
 
 ## فاز ۷ — Networking + Local Storage (۹۶–۱۱۱)
 
