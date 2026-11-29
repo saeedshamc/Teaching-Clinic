@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:session129/main.dart';
+import 'main.dart';
 
 void main() {
   testWidgets('Todo app shows title', (WidgetTester tester) async {
