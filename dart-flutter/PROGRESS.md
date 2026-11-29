@@ -73,7 +73,7 @@
 - [x] 56 — ListView و GridView
 - [x] 57 — Slivers
 - [x] 58 — Material 3 و Theming
-- [ ] 59 — Cupertino و Adaptive
+- [x] 59 — Cupertino و Adaptive
 - [ ] 60 — Responsive Design
 - [ ] 61 — CustomPaint و Drawing
 - [ ] 62 — پروژهٔ Layout
