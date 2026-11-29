@@ -91,7 +91,7 @@
 - [x] 72 — Navigator 2.0
 - [x] 73 — go_router
 - [x] 74 — Deep Link
-- [ ] 75 — پروژهٔ Navigation
+- [x] 75 — پروژهٔ Navigation
 - [ ] 76 — Implicit Animations
 - [ ] 77 — AnimationController
 - [ ] 78 — Hero و Transitions
