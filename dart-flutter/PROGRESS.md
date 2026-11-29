@@ -95,7 +95,7 @@
 - [x] 76 — Implicit Animations
 - [x] 77 — AnimationController
 - [x] 78 — Hero و Transitions
-- [ ] 79 — Lottie/Rive مقدماتی
+- [x] 79 — Lottie/Rive مقدماتی
 - [ ] 80 — پروژهٔ انیمیشن
 
 ## فاز ۶ — State Management + Architecture (۸۱–۹۵)
