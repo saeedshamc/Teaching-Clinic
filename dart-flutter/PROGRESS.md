@@ -86,7 +86,7 @@
 - [x] 67 — Form و Validation
 - [x] 68 — Gesture و Drag
 - [x] 69 — Dismissible و Lists
-- [ ] 70 — پروژهٔ فرم‌ها
+- [x] 70 — پروژهٔ فرم‌ها
 - [ ] 71 — Navigator 1.0 (Legacy)
 - [ ] 72 — Navigator 2.0
 - [ ] 73 — go_router
