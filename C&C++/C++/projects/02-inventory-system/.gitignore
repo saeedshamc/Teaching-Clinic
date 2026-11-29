@@ -1,0 +1,3 @@
+build/
+*.exe
+inventory_data.txt
