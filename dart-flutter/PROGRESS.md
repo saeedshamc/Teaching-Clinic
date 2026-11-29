@@ -126,7 +126,7 @@
 - [x] 101 — API Client
 - [x] 102 — مدیریت خطا و Retry
 - [x] 103 — Cache و Offline
-- [ ] 104 — پروژهٔ شبکه
+- [x] 104 — پروژهٔ شبکه
 - [ ] 105 — شبکه متفرقه
 - [ ] 106 — shared_preferences
 - [ ] 107 — sqflite
