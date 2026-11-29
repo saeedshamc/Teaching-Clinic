@@ -1,12 +1,29 @@
-# پروژه ۲۱ — Indoor Navigator
+# پروژه ۲۱ — Indoor Navigator (پیشرفته)
 
-ناوبری داخلی بدون GPS با استفاده از pedometer + compass.
+## اهداف یادگیری
+- Pedestrian dead reckoning با accelerometer + magnetometer
+- Step counting + heading → position estimation
+- Floor plan mapping با CustomPainter
+- Drift compensation و calibration
+
+## پیش‌نیازها
+- projects ۲، ۷، ۱۲
+- Trigonometry و coordinate systems
 
 ## سخت‌افزار
-- Accelerometer (tilt/heading)
-- Magnetometer (compass)
-- Pedometer (step counting)
-- SharedPreferences (position persistence)
+- Accelerometer + Magnetometer + Gyroscope (IMU)
+
+## تئوری
+- Step detection: accelerometer magnitude peaks
+- Step length: ~0.7m (average) یا calibrated
+- Heading: magnetometer → degrees
+- Position: `x += stepLength * sin(heading)`, `y += stepLength * cos(heading)`
+- Drift: بدون GPS correction، error accumulates → need landmarks
+
+## نکات
+- Magnetic interference در buildings → calibration مهم است
+- Step length varies by person → calibration walk
+- `flutter_map` برای floor plan (custom tiles یا SVG overlay)
 
 ## اجرا
 ```bash
