@@ -131,7 +131,7 @@
 - [x] 106 — shared_preferences
 - [x] 107 — sqflite
 - [x] 108 — Drift
-- [ ] 109 — Hive/Isar
+- [x] 109 — Hive/Isar
 - [ ] 110 — flutter_secure_storage
 - [ ] 111 — پروژهٔ ذخیره‌سازی
 
