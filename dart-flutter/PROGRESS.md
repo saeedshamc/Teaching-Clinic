@@ -68,7 +68,7 @@
 - [x] 51 — ساختار پروژه و pubspec
 - [x] 52 — Hot Reload و Debug
 - [x] 53 — اولین اپ Flutter
-- [ ] 54 — Row و Column
+- [x] 54 — Row و Column
 - [ ] 55 — Stack و Flex
 - [ ] 56 — ListView و GridView
 - [ ] 57 — Slivers
