@@ -67,7 +67,7 @@
 - [x] 50 — StatefulWidget و Lifecycle
 - [x] 51 — ساختار پروژه و pubspec
 - [x] 52 — Hot Reload و Debug
-- [ ] 53 — اولین اپ Flutter
+- [x] 53 — اولین اپ Flutter
 - [ ] 54 — Row و Column
 - [ ] 55 — Stack و Flex
 - [ ] 56 — ListView و GridView
