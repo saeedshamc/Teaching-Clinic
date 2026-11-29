@@ -128,7 +128,7 @@
 - [x] 103 — Cache و Offline
 - [x] 104 — پروژهٔ شبکه
 - [x] 105 — شبکه متفرقه
-- [ ] 106 — shared_preferences
+- [x] 106 — shared_preferences
 - [ ] 107 — sqflite
 - [ ] 108 — Drift
 - [ ] 109 — Hive/Isar
