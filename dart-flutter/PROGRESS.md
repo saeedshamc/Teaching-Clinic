@@ -64,7 +64,7 @@
 
 - [x] 48 — معماری Flutter و Widget Tree
 - [x] 49 — StatelessWidget
-- [ ] 50 — StatefulWidget و Lifecycle
+- [x] 50 — StatefulWidget و Lifecycle
 - [ ] 51 — ساختار پروژه و pubspec
 - [ ] 52 — Hot Reload و Debug
 - [ ] 53 — اولین اپ Flutter
