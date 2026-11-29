@@ -52,7 +52,7 @@
 - [ ] 38 — پروژهٔ Async
 - [x] 39 — Records
 - [x] 40 — Patterns و Switch Expressions
-- [ ] 41 — Sealed Classes
+- [x] 41 — Sealed Classes
 - [ ] 42 — Class Modifiers
 - [ ] 43 — Extension Types
 - [ ] 44 — سایر ویژگی‌های مدرن
