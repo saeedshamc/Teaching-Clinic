@@ -22,7 +22,7 @@
 - [x] 14 — متفرقه: ternary/cascade/assert
 - [x] 15 — پروژهٔ مبانی
 
-## فاز ۲ — OOP + Collections/Generics (۱۶–۳۰)
+## ✅ فاز ۲ — OOP + Collections/Generics (۱۶–۳۰)
 
 - [x] 16 — کلاس و آبجکت
 - [x] 17 — سازنده‌ها و Encapsulation
@@ -38,7 +38,7 @@
 - [x] 27 — Iterable و Iterator
 - [x] 28 — Comparable/Comparator
 - [x] 29 — Collection if/for/spread
-- [ ] 30 — پروژهٔ OOP
+- [x] 30 — پروژهٔ OOP
 
 ## فاز ۳ — Async + Modern + Legacy (۳۱–۴۷)
 
