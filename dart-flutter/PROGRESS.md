@@ -103,7 +103,7 @@
 - [x] 81 — setState و Lifted State
 - [x] 82 — InheritedWidget
 - [x] 83 — Provider
-- [ ] 84 — Riverpod
+- [x] 84 — Riverpod
 - [ ] 85 — Bloc/Cubit
 - [ ] 86 — GetX
 - [ ] 87 — مقایسهٔ روش‌ها
