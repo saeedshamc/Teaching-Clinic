@@ -34,7 +34,7 @@
 - [x] 23 — Enum پیشرفته
 - [x] 24 — Extension Methods
 - [x] 25 — کالکشن‌های پیشرفته
-- [ ] 26 — Generics
+- [x] 26 — Generics
 - [ ] 27 — Iterable و Iterator
 - [ ] 28 — Comparable/Comparator
 - [ ] 29 — Collection if/for/spread
