@@ -82,7 +82,7 @@
 
 ## فاز ۵ — Input + Navigation + Animations (۶۵–۸۰)
 
-- [ ] 66 — TextField و Input
+- [x] 66 — TextField و Input
 - [ ] 67 — Form و Validation
 - [ ] 68 — Gesture و Drag
 - [ ] 69 — Dismissible و Lists
