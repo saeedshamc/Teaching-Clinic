@@ -108,7 +108,7 @@
 - [x] 86 — GetX
 - [x] 87 — مقایسهٔ روش‌ها
 - [x] 88 — انتخاب استراتژی
-- [ ] 89 — پروژهٔ State Management
+- [x] 89 — پروژهٔ State Management
 - [ ] 90 — Clean Architecture
 - [ ] 91 — MVVM
 - [ ] 92 — Repository Pattern
