@@ -165,7 +165,7 @@
 - [x] 134 — پروژهٔ Testing
 - [x] 135 — Localization و فارسی
 - [x] 136 — RTL و Accessibility و Semantics
-- [ ] 137 — پروژهٔ i18n
+- [x] 137 — پروژهٔ i18n
 - [ ] 138 — Flutter Web
 - [ ] 139 — Windows/Linux/macOS
 - [ ] 140 — Adaptive UI و Platform Differences
