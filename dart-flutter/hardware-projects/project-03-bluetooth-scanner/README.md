@@ -1,10 +1,28 @@
 # پروژه ۳ — Bluetooth Scanner
 
-اسکن و اتصال به دستگاه‌های Bluetooth Low Energy اطراف.
+## اهداف یادگیری
+- اسکن دستگاه‌های BLE با `flutter_blue_plus`
+- `scanResults` stream و RSSI
+- اتصال به دستگاه (`device.connect()`)
+- مدیریت permission بلوتوث
 
-## سخت‌افزار مورد استفاده
+## پیش‌نیازها
+- Streams و StreamSubscription
+- ListView و state management
+
+## سخت‌افزار
 - Bluetooth LE radio
-- RSSI (قدرت سیگنال)
+
+## تئوری
+- `FlutterBluePlus.startScan(timeout:)` اسکن را شروع می‌کند
+- `scanResults` استریم نتایج زنده را می‌دهد
+- `device.connect()` اتصال GATT را برقرار می‌کند
+- RSSI = قدرت سیگنال (dBm، هرچه نزدیک‌تر به 0 بهتر)
+
+## خطاهای رایج
+- روی Android اسکن BLE به location permission هم نیاز دارد
+- iOS: `NSBluetoothAlwaysUsageDescription` باید در Info.plist باشد
+- فراموش کردن `stopScan()` → مصرف باتری
 
 ## اجرا
 ```bash
@@ -12,8 +30,3 @@ flutter create . --platforms=android,ios
 flutter pub get
 flutter run
 ```
-
-## نکات
-- `flutter_blue_plus` برای BLE
-- روی iOS باید `NSBluetoothAlwaysUsageDescription` در Info.plist باشد
-- روی Android به location permission هم نیاز است (برای BLE scan)
