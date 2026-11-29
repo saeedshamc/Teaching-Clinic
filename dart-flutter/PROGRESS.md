@@ -84,7 +84,7 @@
 
 - [x] 66 — TextField و Input
 - [x] 67 — Form و Validation
-- [ ] 68 — Gesture و Drag
+- [x] 68 — Gesture و Drag
 - [ ] 69 — Dismissible و Lists
 - [ ] 70 — پروژهٔ فرم‌ها
 - [ ] 71 — Navigator 1.0 (Legacy)
