@@ -80,7 +80,7 @@
 - [x] 63 — پروژهٔ مبانی Flutter
 - [x] 64 — UI متفرقه
 
-## فاز ۵ — Input + Navigation + Animations (۶۵–۸۰)
+## ✅ فاز ۵ — Input + Navigation + Animations (۶۵–۸۰)
 
 - [x] 66 — TextField و Input
 - [x] 67 — Form و Validation
@@ -96,7 +96,7 @@
 - [x] 77 — AnimationController
 - [x] 78 — Hero و Transitions
 - [x] 79 — Lottie/Rive مقدماتی
-- [ ] 80 — پروژهٔ انیمیشن
+- [x] 80 — پروژهٔ انیمیشن
 
 ## فاز ۶ — State Management + Architecture (۸۱–۹۵)
 
