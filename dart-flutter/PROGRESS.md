@@ -94,7 +94,7 @@
 - [x] 75 — پروژهٔ Navigation
 - [x] 76 — Implicit Animations
 - [x] 77 — AnimationController
-- [ ] 78 — Hero و Transitions
+- [x] 78 — Hero و Transitions
 - [ ] 79 — Lottie/Rive مقدماتی
 - [ ] 80 — پروژهٔ انیمیشن
 
