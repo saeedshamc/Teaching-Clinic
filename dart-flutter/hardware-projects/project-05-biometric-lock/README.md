@@ -1,10 +1,26 @@
 # پروژه ۵ — Biometric Lock
 
-قفل بیومتریک با اثر انگشت یا تشخیص چهره.
+## اهداف یادگیری
+- `local_auth` برای اثر انگشت/Face ID
+- `canCheckBiometrics` و `isDeviceSupported`
+- `authenticate(localizedReason:, options:)`
+- `AuthenticationOptions` (biometricOnly, stickyAuth)
 
-## سخت‌افزار مورد استفاده
-- Fingerprint sensor / Face ID
-- Secure hardware enclave
+## پیش‌نیازها
+- async/await و try/catch
+
+## سخت‌افزار
+- Fingerprint sensor / Face ID / Secure Enclave
+
+## تئوری
+- `local_auth` روی Android از BiometricPrompt و روی iOS از LAContext استفاده می‌کند
+- `biometricOnly: false` اجازهٔ PIN/pattern fallback می‌دهد
+- `stickyAuth: true` صفحه را روی prompt نگه می‌دارد
+
+## خطاها
+- Android: `USE_BIOMETRIC` permission در Manifest
+- iOS: `NSFaceIDUsageDescription` در Info.plist
+- `PlatformException` وقتی کاربر cancel می‌کند
 
 ## اجرا
 ```bash
@@ -12,8 +28,3 @@ flutter create . --platforms=android,ios
 flutter pub get
 flutter run
 ```
-
-## نکات
-- `local_auth` برای biometric authentication
-- روی Android باید `USE_BIOMETRIC` permission باشد
-- روی iOS باید `NSFaceIDUsageDescription` در Info.plist باشد
