@@ -59,7 +59,7 @@ class UsersPage extends StatefulWidget {
 }
 
 class _UsersPageState extends State<UsersPage> {
-  late Future<List<User>> _future = fetchUsers();
+  final Future<List<User>> _future = fetchUsers();
   @override
   Widget build(BuildContext context) {
     return Scaffold(

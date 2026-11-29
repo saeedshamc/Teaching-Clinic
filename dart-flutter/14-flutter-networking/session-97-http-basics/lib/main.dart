@@ -56,7 +56,7 @@ class UsersPage extends StatefulWidget {
 
 class _UsersPageState extends State<UsersPage> {
   // Created ONCE in initState — never inside build().
-  late final Future<List<User>> _usersFuture = fetchUsers();
+  late Future<List<User>> _usersFuture = fetchUsers();
 
   @override
   Widget build(BuildContext context) {
