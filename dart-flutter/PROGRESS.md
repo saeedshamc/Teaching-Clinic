@@ -145,7 +145,7 @@
 - [x] 117 — معرفی Supabase
 - [x] 118 — پروژهٔ Firebase
 - [x] 119 — Platform Channels
-- [ ] 120 — FFI
+- [x] 120 — FFI
 - [ ] 121 — دوربین و نقشه و Permissions
 - [ ] 122 — ساخت پکیج و پلاگین
 - [ ] 123 — پروژهٔ Native
