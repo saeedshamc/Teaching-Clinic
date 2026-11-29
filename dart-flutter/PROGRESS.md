@@ -162,7 +162,7 @@
 - [x] 131 — Golden Tests
 - [x] 132 — Mock و Mocktail
 - [x] 133 — Lint و dart analyze
-- [ ] 134 — پروژهٔ Testing
+- [x] 134 — پروژهٔ Testing
 - [ ] 135 — Localization و فارسی
 - [ ] 136 — RTL و Accessibility و Semantics
 - [ ] 137 — پروژهٔ i18n
