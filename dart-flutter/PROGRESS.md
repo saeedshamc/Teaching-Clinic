@@ -40,7 +40,7 @@
 - [x] 29 — Collection if/for/spread
 - [x] 30 — پروژهٔ OOP
 
-## فاز ۳ — Async + Modern + Legacy (۳۱–۴۷) ✅
+## ✅ فاز ۳ — Async + Modern + Legacy (۳۱–۴۷)
 
 - [x] 31 — Future
 - [x] 32 — async/await
