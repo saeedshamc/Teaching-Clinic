@@ -161,7 +161,7 @@
 - [x] 130 — Integration Tests
 - [x] 131 — Golden Tests
 - [x] 132 — Mock و Mocktail
-- [ ] 133 — Lint و dart analyze
+- [x] 133 — Lint و dart analyze
 - [ ] 134 — پروژهٔ Testing
 - [ ] 135 — Localization و فارسی
 - [ ] 136 — RTL و Accessibility و Semantics
