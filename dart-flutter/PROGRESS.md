@@ -70,7 +70,7 @@
 - [x] 53 — اولین اپ Flutter
 - [x] 54 — Row و Column
 - [x] 55 — Stack و Flex
-- [ ] 56 — ListView و GridView
+- [x] 56 — ListView و GridView
 - [ ] 57 — Slivers
 - [ ] 58 — Material 3 و Theming
 - [ ] 59 — Cupertino و Adaptive
