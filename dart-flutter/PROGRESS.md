@@ -157,7 +157,7 @@
 ## فاز ۹ — Testing + i18n + Multiplatform (۱۲۸–۱۴۱)
 
 - [x] 128 — Unit Tests
-- [ ] 129 — Widget Tests
+- [x] 129 — Widget Tests
 - [ ] 130 — Integration Tests
 - [ ] 131 — Golden Tests
 - [ ] 132 — Mock و Mocktail
