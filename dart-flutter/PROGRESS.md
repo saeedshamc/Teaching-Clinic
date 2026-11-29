@@ -113,7 +113,7 @@
 - [x] 91 — MVVM
 - [x] 92 — Repository Pattern
 - [x] 93 — get_it و DI
-- [ ] 94 — پروژهٔ معماری
+- [x] 94 — پروژهٔ معماری
 - [ ] 95 — معماری متفرقه
 
 ## فاز ۷ — Networking + Local Storage (۹۶–۱۱۱)
