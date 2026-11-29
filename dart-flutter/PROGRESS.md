@@ -137,7 +137,7 @@
 
 ## فاز ۸ — Firebase + Native + Performance (۱۱۲–۱۲۷)
 
-- [ ] 112 — راه‌اندازی Firebase
+- [x] 112 — راه‌اندازی Firebase
 - [ ] 113 — Firebase Auth
 - [ ] 114 — Firestore
 - [ ] 115 — Storage و FCM
