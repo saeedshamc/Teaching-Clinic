@@ -44,7 +44,7 @@
 
 - [x] 31 — Future
 - [x] 32 — async/await
-- [ ] 33 — Stream
+- [x] 33 — Stream
 - [ ] 34 — StreamController
 - [ ] 35 — مدیریت خطای Async
 - [ ] 36 — Isolate
