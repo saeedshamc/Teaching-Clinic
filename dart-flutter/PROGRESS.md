@@ -154,7 +154,7 @@
 - [x] 126 — بهینه‌سازی Rebuild/Memory/UI
 - [x] 127 — پروژهٔ Performance
 
-## فاز ۹ — Testing + i18n + Multiplatform (۱۲۸–۱۴۱)
+## ✅ فاز ۹ — Testing + i18n + Multiplatform (۱۲۸–۱۴۱)
 
 - [x] 128 — Unit Tests
 - [x] 129 — Widget Tests
