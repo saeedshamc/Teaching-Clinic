@@ -69,7 +69,7 @@
 - [x] 52 — Hot Reload و Debug
 - [x] 53 — اولین اپ Flutter
 - [x] 54 — Row و Column
-- [ ] 55 — Stack و Flex
+- [x] 55 — Stack و Flex
 - [ ] 56 — ListView و GridView
 - [ ] 57 — Slivers
 - [ ] 58 — Material 3 و Theming
