@@ -171,14 +171,14 @@
 - [x] 140 — Adaptive UI و Platform Differences
 - [x] 141 — پروژهٔ چندپلتفرمی
 
-## فاز ۱۰ — Build + Server + Capstone (۱۴۲–۱۵۰)
+## ✅ فاز ۱۰ — Build + Server + Capstone (۱۴۲–۱۵۰)
 
 - [x] 142 — Flavors و Build Modes
 - [x] 143 — امضای اپ
-- [ ] 144 — انتشار روی فروشگاه‌ها
-- [ ] 145 — GitHub Actions/GitLab CI
-- [ ] 146 — پروژهٔ انتشار
+- [x] 144 — انتشار روی فروشگاه‌ها
+- [x] 145 — GitHub Actions/GitLab CI
+- [x] 146 — پروژهٔ انتشار
 - [x] 147 — shelf
 - [x] 148 — dart_frog
 - [x] 149 — پروژهٔ سرور
-- [ ] 150 — پروژهٔ نهایی جامع
+- [x] 150 — پروژهٔ نهایی جامع
