@@ -148,7 +148,7 @@
 - [x] 120 — FFI
 - [x] 121 — دوربین و نقشه و Permissions
 - [x] 122 — ساخت پکیج و پلاگین
-- [ ] 123 — پروژهٔ Native
+- [x] 123 — پروژهٔ Native
 - [ ] 124 — Native متفرقه
 - [ ] 125 — DevTools و Profiling
 - [ ] 126 — بهینه‌سازی Rebuild/Memory/UI
