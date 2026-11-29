@@ -76,7 +76,7 @@
 - [x] 59 — Cupertino و Adaptive
 - [x] 60 — Responsive Design
 - [x] 61 — CustomPaint و Drawing
-- [ ] 62 — پروژهٔ Layout
+- [x] 62 — پروژهٔ Layout
 - [ ] 63 — پروژهٔ مبانی Flutter
 - [ ] 64 — UI متفرقه
 
