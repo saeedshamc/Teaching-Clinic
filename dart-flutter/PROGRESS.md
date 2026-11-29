@@ -74,7 +74,7 @@
 - [x] 57 — Slivers
 - [x] 58 — Material 3 و Theming
 - [x] 59 — Cupertino و Adaptive
-- [ ] 60 — Responsive Design
+- [x] 60 — Responsive Design
 - [ ] 61 — CustomPaint و Drawing
 - [ ] 62 — پروژهٔ Layout
 - [ ] 63 — پروژهٔ مبانی Flutter
