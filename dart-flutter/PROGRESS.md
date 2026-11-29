@@ -48,7 +48,7 @@
 - [x] 34 — StreamController
 - [ ] 35 — مدیریت خطای Async
 - [x] 36 — Isolate
-- [ ] 37 — compute و IsolateGroup
+- [x] 37 — compute و IsolateGroup
 - [ ] 38 — پروژهٔ Async
 - [ ] 39 — Records
 - [ ] 40 — Patterns و Switch Expressions
