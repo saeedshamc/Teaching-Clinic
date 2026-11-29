@@ -42,7 +42,7 @@
 
 ## فاز ۳ — Async + Modern + Legacy (۳۱–۴۷)
 
-- [ ] 31 — Future
+- [x] 31 — Future
 - [ ] 32 — async/await
 - [ ] 33 — Stream
 - [ ] 34 — StreamController
