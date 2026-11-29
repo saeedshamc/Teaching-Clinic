@@ -109,7 +109,7 @@
 - [x] 87 — مقایسهٔ روش‌ها
 - [x] 88 — انتخاب استراتژی
 - [x] 89 — پروژهٔ State Management
-- [ ] 90 — Clean Architecture
+- [x] 90 — Clean Architecture
 - [ ] 91 — MVVM
 - [ ] 92 — Repository Pattern
 - [ ] 93 — get_it و DI
