@@ -37,7 +37,7 @@
 - [x] 26 — Generics
 - [x] 27 — Iterable و Iterator
 - [x] 28 — Comparable/Comparator
-- [ ] 29 — Collection if/for/spread
+- [x] 29 — Collection if/for/spread
 - [ ] 30 — پروژهٔ OOP
 
 ## فاز ۳ — Async + Modern + Legacy (۳۱–۴۷)
