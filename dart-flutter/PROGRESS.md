@@ -77,7 +77,7 @@
 - [x] 60 — Responsive Design
 - [x] 61 — CustomPaint و Drawing
 - [x] 62 — پروژهٔ Layout
-- [ ] 63 — پروژهٔ مبانی Flutter
+- [x] 63 — پروژهٔ مبانی Flutter
 - [ ] 64 — UI متفرقه
 
 ## فاز ۵ — Input + Navigation + Animations (۶۵–۸۰)
