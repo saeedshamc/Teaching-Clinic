@@ -150,3 +150,5 @@ gcc -Wall -Wextra -o client 02_tcp_client.c
 - `examples/02_tcp_client.c` — کلاینت ساده
 - `exercises/exercise_01.c` — کلاینت با ورودی کاربر
 - `exercises/exercise_02.c` — echo server
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
