@@ -101,6 +101,30 @@ int height(Node *r) {
 - پیمایش‌های preorder/inorder/postorder.
 - شمارش گره و ارتفاع بازگشتی.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس). برای مثال‌های تعاملی، ورودی نمونه به برنامه داده شده است.
+
+### `examples/01_tree_basics.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_tree_basics.c -o demo && ./demo
+
+پیشوندی (preorder):  1 2 4 5 3
+میانوندی (inorder):  4 2 5 1 3
+پسوندی (postorder):  4 5 2 3 1
+```
+
+### `examples/02_tree_metrics.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_tree_metrics.c -o demo && ./demo
+
+تعداد گره‌ها: 5
+ارتفاع: 3
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
