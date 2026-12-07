@@ -64,24 +64,24 @@
 - [x] ۵۵ مرور OOP
 
 ## فاز ۴ — Stdlib و I/O (۵۶–۷۵)
-- [ ] ۵۶ require و ماژول
-- [ ] ۵۷ ساخت ماژول
-- [ ] ۵۸ package.loaded
-- [ ] ۵۹ io فایل
-- [ ] ۶۰ io.lines
-- [ ] ۶۱ os زمان/تاریخ
-- [ ] ۶۲ string.format
-- [ ] ۶۳ pattern matching
-- [ ] ۶۴ utf8
-- [ ] ۶۵ bitwise
-- [ ] ۶۶ table.sort
-- [ ] ۶۷ debug library
-- [ ] ۶۸ pcall/xpcall
-- [ ] ۶۹ error objects
-- [ ] ۷۰ assert
-- [ ] ۷۱ Capstone: Config parser
-- [ ] ۷۲ Capstone: Log analyzer
-- [ ] ۷۳ Capstone: CSV processor
+- [x] ۵۶ require و ماژول
+- [x] ۵۷ ساخت ماژول
+- [x] ۵۸ package.loaded
+- [x] ۵۹ io فایل
+- [x] ۶۰ io.lines
+- [x] ۶۱ os زمان/تاریخ
+- [x] ۶۲ string.format
+- [x] ۶۳ pattern matching
+- [x] ۶۴ utf8
+- [x] ۶۵ bitwise
+- [x] ۶۶ table.sort
+- [x] ۶۷ debug library
+- [x] ۶۸ pcall/xpcall
+- [x] ۶۹ error objects
+- [x] ۷۰ assert
+- [x] ۷۱ Capstone: Config parser
+- [x] ۷۲ Capstone: Log analyzer
+- [x] ۷۳ Capstone: CSV processor
 - [x] ۷۴ Capstone: JSON parser
 - [x] ۷۵ مرور stdlib
 
@@ -108,18 +108,18 @@
 - [x] ۹۵ مرور performance
 
 ## فاز ۶ — پروژه‌های نهایی (۹۶–۱۱۰)
-- [ ] ۹۶ Task Manager CLI
-- [ ] ۹۷ Markdown→HTML
-- [ ] ۹۸ IRC bot
-- [ ] ۹۹ Static site generator
-- [ ] ۱۰۰ Tower Defense (LÖVE)
-- [ ] ۱۰۱ REST API
-- [ ] ۱۰۲ Neovim plugin
-- [ ] ۱۰۳ OOP framework
-- [ ] ۱۰۴ Bytecode analyzer
-- [ ] ۱۰۵ Redis client
-- [ ] ۱۰۶ WebSocket client
-- [ ] ۱۰۷ TUI
-- [ ] ۱۰۸ Game engine
-- [ ] ۱۰۹ Task queue
-- [ ] ۱۱۰ Capstone: Personal Assistant
+- [x] ۹۶ Task Manager CLI
+- [x] ۹۷ Markdown→HTML
+- [x] ۹۸ IRC bot
+- [x] ۹۹ Static site generator
+- [x] ۱۰۰ Tower Defense (LÖVE)
+- [x] ۱۰۱ REST API
+- [x] ۱۰۲ Neovim plugin
+- [x] ۱۰۳ OOP framework
+- [x] ۱۰۴ Bytecode analyzer
+- [x] ۱۰۵ Redis client
+- [x] ۱۰۶ WebSocket client
+- [x] ۱۰۷ TUI
+- [x] ۱۰۸ Game engine
+- [x] ۱۰۹ Task queue
+- [x] ۱۱۰ Capstone: Personal Assistant
