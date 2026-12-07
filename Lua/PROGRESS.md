@@ -1,0 +1,125 @@
+# پیشرفت دورهٔ Lua
+
+## فاز ۰ — Setup
+- [ ] جلسه ۱ — معرفی Lua و کاربردها
+- [ ] جلسه ۲ — نصب و راه‌اندازی
+- [ ] جلسه ۳ — اولین اسکریپت
+
+## فاز ۱ — مبانی (۴–۲۰)
+- [ ] ۴ انواع داده
+- [ ] ۵ متغیرها و scope
+- [ ] ۶ عملگرها
+- [ ] ۷ Stringها
+- [ ] ۸ String library
+- [ ] ۹ Numberها و math
+- [ ] ۱۰ Boolean و nil
+- [ ] ۱۱ if/else
+- [ ] ۱۲ while/repeat
+- [ ] ۱۳ numeric for
+- [ ] ۱۴ generic for
+- [ ] ۱۵ break/goto
+- [ ] ۱۶ table آرایه
+- [ ] ۱۷ table dictionary
+- [ ] ۱۸ table library
+- [ ] ۱۹ nested tables
+- [ ] ۲۰ Capstone: Book Manager
+
+## فاز ۲ — توابع و Coroutine (۲۱–۳۵)
+- [ ] ۲۱ توابع
+- [ ] ۲۲ چند return
+- [ ] ۲۳ first-class functions
+- [ ] ۲۴ closures
+- [ ] ۲۵ varargs
+- [ ] ۲۶ callbacks
+- [ ] ۲۷ coroutine intro
+- [ ] ۲۸ coroutine API
+- [ ] ۲۹ coroutine.wrap
+- [ ] ۳۰ producer/consumer
+- [ ] ۳۱ coroutine iterator
+- [ ] ۳۲ thread safety
+- [ ] ۳۳ Capstone: Generator
+- [ ] ۳۴ Capstone: Async processor
+- [ ] ۳۵ مرور توابع
+
+## فاز ۳ — OOP با Metatables (۳۶–۵۵)
+- [ ] ۳۶ metatable intro
+- [ ] ۳۷ __index
+- [ ] ۳۸ __newindex
+- [ ] ۳۹ __call
+- [ ] ۴۰ __tostring/__metatable
+- [ ] ۴۱ arithmetic metamethods
+- [ ] ۴۲ comparison metamethods
+- [ ] ۴۳ __pairs/__ipairs
+- [ ] ۴۴ کلاس با metatable
+- [ ] ۴۵ inheritance
+- [ ] ۴۶ polymorphism
+- [ ] ۴۷ encapsulation
+- [ ] ۴۸ abstract class
+- [ ] ۴۹ mixin
+- [ ] ۵۰ Capstone: Shapes
+- [ ] ۵۱ Capstone: Game entities
+- [ ] ۵۲ Capstone: Plugins
+- [ ] ۵۳ الگوهای OO (Factory/Singleton/Observer)
+- [ ] ۵۴ الگوهای OO (Strategy/Decorator/Adapter)
+- [ ] ۵۵ مرور OOP
+
+## فاز ۴ — Stdlib و I/O (۵۶–۷۵)
+- [ ] ۵۶ require و ماژول
+- [ ] ۵۷ ساخت ماژول
+- [ ] ۵۸ package.loaded
+- [ ] ۵۹ io فایل
+- [ ] ۶۰ io.lines
+- [ ] ۶۱ os زمان/تاریخ
+- [ ] ۶۲ string.format
+- [ ] ۶۳ pattern matching
+- [ ] ۶۴ utf8
+- [ ] ۶۵ bitwise
+- [ ] ۶۶ table.sort
+- [ ] ۶۷ debug library
+- [ ] ۶۸ pcall/xpcall
+- [ ] ۶۹ error objects
+- [ ] ۷۰ assert
+- [ ] ۷۱ Capstone: Config parser
+- [ ] ۷۲ Capstone: Log analyzer
+- [ ] ۷۳ Capstone: CSV processor
+- [ ] ۷۴ Capstone: JSON parser
+- [ ] ۷۵ مرور stdlib
+
+## فاز ۵ — اکوسیستم و تست (۷۶–۹۵)
+- [ ] ۷۶ LuaRocks
+- [ ] ۷۶ busted intro
+- [ ] ۷۸ unit tests
+- [ ] ۷۹ mock/stub
+- [ ] ۸۰ integration tests
+- [ ] ۸۱ LÖVE2D intro
+- [ ] ۸۲ LÖVE2D graphics
+- [ ] ۸۳ LÖVE2D input/physics
+- [ ] ۸۴ embedding در C
+- [ ] ۸۵ C API پیشرفته
+- [ ] ۸۶ Capstone: CLI tool
+- [ ] ۸۷ Capstone: REST client
+- [ ] ۸۸ Capstone: Game score
+- [ ] ۸۹ Capstone: Plugin system
+- [ ] ۹۰ Capstone: Text adventure
+- [ ] ۹۱ performance intro
+- [ ] ۹۲ GC و memory
+- [ ] ۹۳ profiling
+- [ ] ۹۴ بهینه‌سازی
+- [ ] ۹۵ مرور performance
+
+## فاز ۶ — پروژه‌های نهایی (۹۶–۱۱۰)
+- [ ] ۹۶ Task Manager CLI
+- [ ] ۹۷ Markdown→HTML
+- [ ] ۹۸ IRC bot
+- [ ] ۹۹ Static site generator
+- [ ] ۱۰۰ Tower Defense (LÖVE)
+- [ ] ۱۰۱ REST API
+- [ ] ۱۰۲ Neovim plugin
+- [ ] ۱۰۳ OOP framework
+- [ ] ۱۰۴ Bytecode analyzer
+- [ ] ۱۰۵ Redis client
+- [ ] ۱۰۶ WebSocket client
+- [ ] ۱۰۷ TUI
+- [ ] ۱۰۸ Game engine
+- [ ] ۱۰۹ Task queue
+- [ ] ۱۱۰ Capstone: Personal Assistant
