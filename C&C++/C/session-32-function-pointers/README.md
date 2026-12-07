@@ -95,3 +95,5 @@ qsort(arr, n, sizeof(int), compare_int);
 - `examples/02_qsort.c` — qsort با مقایسه‌گر
 - `exercises/exercise_01.c` — add/sub/mul
 - `exercises/exercise_02.c` — apply
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
