@@ -1,0 +1,11 @@
+# mini-shell — اسکریپت نمونه
+echo hello from mini-shell
+echo "one two three" | tr ' ' '-'
+seq 1 10 | grep 5 | wc -l
+echo pipeline output > out.txt
+cat out.txt
+wc -c < out.txt
+seq 1 20 | grep '^1' | wc -l
+cd /tmp
+pwd
+no_such_command_xyz
