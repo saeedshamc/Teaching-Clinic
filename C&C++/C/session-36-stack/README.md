@@ -95,3 +95,5 @@ head لیست = بالای پشته؛ push = prepend، pop = حذف head. مزی
 - `examples/02_balance_parentheses.c` — بررسی پرانتزها
 - `exercises/exercise_01.c` — push/pop
 - `exercises/exercise_02.c` — تعادل پرانتز
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
