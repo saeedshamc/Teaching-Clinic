@@ -42,26 +42,26 @@
 - [x] ۳۵ مرور توابع
 
 ## فاز ۳ — OOP با Metatables (۳۶–۵۵)
-- [ ] ۳۶ metatable intro
-- [ ] ۳۷ __index
-- [ ] ۳۸ __newindex
-- [ ] ۳۹ __call
-- [ ] ۴۰ __tostring/__metatable
-- [ ] ۴۱ arithmetic metamethods
-- [ ] ۴۲ comparison metamethods
-- [ ] ۴۳ __pairs/__ipairs
-- [ ] ۴۴ کلاس با metatable
-- [ ] ۴۵ inheritance
-- [ ] ۴۶ polymorphism
-- [ ] ۴۷ encapsulation
-- [ ] ۴۸ abstract class
-- [ ] ۴۹ mixin
-- [ ] ۵۰ Capstone: Shapes
-- [ ] ۵۱ Capstone: Game entities
-- [ ] ۵۲ Capstone: Plugins
-- [ ] ۵۳ الگوهای OO (Factory/Singleton/Observer)
-- [ ] ۵۴ الگوهای OO (Strategy/Decorator/Adapter)
-- [ ] ۵۵ مرور OOP
+- [x] ۳۶ metatable intro
+- [x] ۳۷ __index
+- [x] ۳۸ __newindex
+- [x] ۳۹ __call
+- [x] ۴۰ __tostring/__metatable
+- [x] ۴۱ arithmetic metamethods
+- [x] ۴۲ concat/len/comparison
+- [x] ۴۳ __pairs/__ipairs
+- [x] ۴۴ کلاس با metatable
+- [x] ۴۵ inheritance
+- [x] ۴۶ polymorphism
+- [x] ۴۷ encapsulation
+- [x] ۴۸ abstract class
+- [x] ۴۹ mixins
+- [x] ۵۰ Capstone: Shapes
+- [x] ۵۱ Capstone: Game entities
+- [x] ۵۲ Capstone: Plugins
+- [x] ۵۳ الگوها: Factory/Singleton/Observer
+- [x] ۵۴ الگوها: Strategy/Decorator/Adapter
+- [x] ۵۵ مرور OOP
 
 ## فاز ۴ — Stdlib و I/O (۵۶–۷۵)
 - [ ] ۵۶ require و ماژول
