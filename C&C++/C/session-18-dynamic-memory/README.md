@@ -70,6 +70,28 @@ if (b != NULL) {
 - هر malloc باید free متناظر داشته باشد.
 - نشت حافظه، dangling pointer و double free سه خطای کلاسیک حافظه‌اند.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس). برای مثال‌های تعاملی، ورودی نمونه به برنامه داده شده است.
+
+### `examples/01_malloc_basics.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_malloc_basics.c -o demo && ./demo
+
+10 20 30 40 50
+```
+
+### `examples/02_calloc_realloc.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_calloc_realloc.c -o demo && ./demo
+
+بعد از calloc (همه صفرند): 0 0 0 0 0
+بعد از realloc: 0 2 4 6 8 10 12 14 16 18
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
