@@ -87,3 +87,5 @@ scanf("%d", &age);   // & یعنی آدرس متغیر
 - `examples/02_scanf_basics.c` — خواندن ورودی
 - `exercises/exercise_01.c` — چهار عمل اصلی
 - `exercises/exercise_02.c` — نام و سن
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
