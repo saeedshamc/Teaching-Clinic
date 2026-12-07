@@ -112,3 +112,5 @@ void insertion_sort(int arr[], int n) {
 - `examples/02_all_basic_sorts.c` — هر سه الگوریتم
 - `exercises/exercise_01.c` — سه مرتب‌سازی
 - `exercises/exercise_02.c` — شمارنده
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
