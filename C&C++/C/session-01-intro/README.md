@@ -102,6 +102,32 @@ Hello, World!
 - هر برنامهٔ C با تابع `main` شروع می‌شود.
 - `printf` برای چاپ، `return 0` برای خروج موفق است.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس).
+
+### `examples/01_hello_world.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_hello_world.c -o demo && ./demo
+
+Hello, World!
+```
+
+### `examples/02_printf_escape.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_printf_escape.c -o demo && ./demo
+
+خط اول
+خط دوم
+نام:	علی
+سن:	۲۵
+مسیر: C:\c-course
+می‌گفت: "سلام!"
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
