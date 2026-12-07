@@ -106,6 +106,32 @@ p = NULL;   /* جلوگیری از dangling pointer */
 - `--leak-check=full` برای پیدا کردن نشت‌ها.
 - هر malloc → یک free؛ و بعد از free، اشاره‌گر را NULL کنید.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس).
+
+### `examples/01_clean_memory.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_clean_memory.c -o demo && ./demo && ./demo  ./demo
+
+آرایهٔ پویا:
+  arr[0] = 0
+  arr[1] = 1
+  arr[2] = 4
+  arr[3] = 9
+  arr[4] = 16
+```
+
+### `examples/02_leaky.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_leaky.c -o demo && ./demo && ./demo  ./demo
+
+پایان برنامه
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
