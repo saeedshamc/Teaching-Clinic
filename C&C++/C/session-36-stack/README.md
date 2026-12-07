@@ -79,6 +79,31 @@ head لیست = بالای پشته؛ push = prepend، pop = حذف head. مزی
 - با آرایه (اندازه ثابت) یا لیست پیوندی.
 - مراقب overflow/underflow باشید.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس).
+
+### `examples/01_stack_array.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_stack_array.c -o demo && ./demo && ./demo  ./demo
+
+بالا (peek): 30
+pop: 30 20 10
+```
+
+### `examples/02_balance_parentheses.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_balance_parentheses.c -o demo && ./demo && ./demo  ./demo
+
+(a+b)      → متوازن
+((a+b)*c)  → متوازن
+([)]       → نامتوازن
+(())       → متوازن
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
