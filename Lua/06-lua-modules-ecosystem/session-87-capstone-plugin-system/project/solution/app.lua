@@ -116,22 +116,23 @@ app:registerPlugin({
 
 -- === Load and run ===
 app:loadAll()
+local ctx = app.app
 
 print("\n=== Using plugins ===")
 -- auth
-app.auth.register("admin", "secret123")
-local token = app.auth.login("admin", "secret123")
+ctx.auth.register("admin", "secret123")
+local token = ctx.auth.login("admin", "secret123")
 print("login token:", token)
 
 -- database
-app.db.createTable("users")
-app.db.insert("users", {name="Ali", role="admin"})
-app.db.insert("users", {name="Sara", role="user"})
-print("users:", #app.db.findAll("users"))
+ctx.db.createTable("users")
+ctx.db.insert("users", {name="Ali", role="admin"})
+ctx.db.insert("users", {name="Sara", role="user"})
+print("users:", #ctx.db.findAll("users"))
 
 -- cache
-app.cache.set("config", {theme="dark"}, 30)
-print("cached config:", app.cache.get("config").theme)
+ctx.cache.set("config", {theme="dark"}, 30)
+print("cached config:", ctx.cache.get("config").theme)
 
 -- run for a bit
 for i = 1, 60 do app:update(1/60) end
