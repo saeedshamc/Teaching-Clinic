@@ -95,6 +95,28 @@ int factorial(int n) {
 - `break`/`run`/`next`/`step`/`print`/`bt` شش دستور اصلی‌اند.
 - `bt` بعد از crash، سریع‌ترین راه پیدا کردن محل خطاست.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس).
+
+### `examples/01_gdb_target.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_gdb_target.c -o demo && ./demo && ./demo  ./demo
+
+فاکتوریل 6 = 720
+جمع ۱ تا 6 = 21
+```
+
+### `examples/02_crash_demo.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_crash_demo.c -o demo && ./demo && ./demo  ./demo
+
+*** stack smashing detected ***: terminated
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
