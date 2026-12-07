@@ -10,15 +10,15 @@ print("(mock server — no real connection)\n")
 -- mock server responses
 local mockServer = {
   "PING :irc.server.com",
-  {":alice!user@host JOIN #test"},
-  {":bob!user@host PRIVMSG #test :hello everyone"},
-  {":alice!user@host PRIVMSG #test :!help"},
-  {":bob!user@host PRIVMSG #test :!ping"},
-  {":alice!user@host PRIVMSG #test :!roll"},
-  {":alice!user@host PRIVMSG #test :!8ball will it rain"},
-  {":bob!user@host PRIVMSG #test :!joke"},
-  {":alice!user@host PRIVMSG #test :!time"},
-  {"PING :irc.server.com"},
+  ":alice!user@host JOIN #test",
+  ":bob!user@host PRIVMSG #test :hello everyone",
+  ":alice!user@host PRIVMSG #test :!help",
+  ":bob!user@host PRIVMSG #test :!ping",
+  ":alice!user@host PRIVMSG #test :!roll",
+  ":alice!user@host PRIVMSG #test :!8ball will it rain",
+  ":bob!user@host PRIVMSG #test :!joke",
+  ":alice!user@host PRIVMSG #test :!time",
+  "PING :irc.server.com",
 }
 
 local function createMockClient()
