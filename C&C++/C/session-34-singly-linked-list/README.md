@@ -98,3 +98,5 @@ void free_list(Node *head) {
 - `examples/02_delete_search.c` — حذف و جستجو
 - `exercises/exercise_01.c` — prepend
 - `exercises/exercise_02.c` — find و delete
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
