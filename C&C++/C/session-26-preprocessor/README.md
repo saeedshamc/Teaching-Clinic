@@ -98,3 +98,5 @@
 - `examples/02_conditional_compilation.c` — #ifdef و #ifndef
 - `exercises/exercise_01.c` — مساحت دایره
 - `exercises/exercise_02.c` — ماکرو MAX
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
