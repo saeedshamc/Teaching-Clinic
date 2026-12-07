@@ -89,3 +89,5 @@ perm ^= EXEC;                  // تغییر (toggle)
 - `examples/02_flags.c` — الگوی پرچم
 - `exercises/exercise_01.c` — ضرب و تقسیم با شیفت
 - `exercises/exercise_02.c` — پرچم‌ها
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
