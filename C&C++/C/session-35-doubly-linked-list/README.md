@@ -79,6 +79,28 @@ void delete_node(Node *node) {
 - حلقوی = آخر به اول وصل است.
 - به‌روزرسانی کامل اشاره‌گرها در حذف/درج حیاتی است.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس). برای مثال‌های تعاملی، ورودی نمونه به برنامه داده شده است.
+
+### `examples/01_doubly_linked_list.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_doubly_linked_list.c -o demo && ./demo
+
+رو به جلو: 30 20 10
+رو به عقب: 10 20 30
+```
+
+### `examples/02_circular_list.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_circular_list.c -o demo && ./demo
+
+1 2 3 1 2 3 1 ... (حلقه)
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
