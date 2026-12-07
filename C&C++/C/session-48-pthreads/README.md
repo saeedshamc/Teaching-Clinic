@@ -109,6 +109,31 @@ void *increment(void *arg) {
 - نخ‌ها حافظهٔ مشترک دارند → رقابت ممکن است.
 - `pthread_mutex_lock/unlock` رقابت را حل می‌کند.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس).
+
+### `examples/01_pthread_basics.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_pthread_basics.c -o demo && ./demo && ./demo  ./demo
+
+نخ 1 شروع شد
+نخ 3 شروع شد
+نخ 2 شروع شد
+همهٔ نخ‌ها تمام شدند
+```
+
+### `examples/02_mutex_counter.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_mutex_counter.c -o demo && ./demo && ./demo  ./demo
+
+بدون قفل  : 1797808 (انتظار: 2000000)
+با قفل    : 2000000 (انتظار: 2000000)
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
