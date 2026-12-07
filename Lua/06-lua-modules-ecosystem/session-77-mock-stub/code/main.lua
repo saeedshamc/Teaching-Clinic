@@ -18,24 +18,25 @@ print("stubbed.fetch():", stubbed.fetch())
 -- === Spy: wrap و ثبت فراخوانی ===
 local function makeSpy(fn)
   local calls = {}
-  local spy = function(...)
+  local spy = {
+    calls = calls,
+    callCount = function() return #calls end,
+    wasCalledWith = function(...)
+      local args = {...}
+      for _, call in ipairs(calls) do
+        local match = true
+        for i, a in ipairs(args) do
+          if call[i] ~= a then match = false break end
+        end
+        if match then return true end
+      end
+      return false
+    end
+  }
+  return setmetatable(spy, {__call = function(_, ...)
     table.insert(calls, {...})
     if fn then return fn(...) end
-  end
-  spy.calls = calls
-  spy.callCount = function() return #calls end
-  spy.wasCalledWith = function(...)
-    local args = {...}
-    for _, call in ipairs(calls) do
-      local match = true
-      for i, a in ipairs(args) do
-        if call[i] ~= a then match = false break end
-      end
-      if match then return true end
-    end
-    return false
-  end
-  return spy
+  end})
 end
 
 local real = function(a, b) return a + b end
