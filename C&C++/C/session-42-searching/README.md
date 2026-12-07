@@ -122,3 +122,5 @@ int binary_search_recursive(const int arr[], int low, int high, int target) {
 - `examples/02_binary_search.c` — جستجوی دودویی (تکراری + بازگشتی)
 - `exercises/exercise_01.c` — تمرین دودویی ساده
 - `exercises/exercise_02.c` — اولین رخداد
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
