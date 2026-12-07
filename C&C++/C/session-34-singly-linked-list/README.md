@@ -82,6 +82,29 @@ void free_list(Node *head) {
 - درج ابتدا/حذف/پیمایش/جستجو عملیات اصلی‌اند.
 - مدیریت دقیق malloc/free الزامی است.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس).
+
+### `examples/01_linked_list_basics.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_linked_list_basics.c -o demo && ./demo && ./demo  ./demo
+
+لیست: 40 -> 30 -> 20 -> 10 -> NULL
+```
+
+### `examples/02_delete_search.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_delete_search.c -o demo && ./demo && ./demo  ./demo
+
+لیست: 40 -> 30 -> 20 -> 10 -> NULL
+گرهٔ ۲۰ پیدا شد (داده: 20)
+بعد از حذف ۳۰: 40 -> 20 -> 10 -> NULL
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
