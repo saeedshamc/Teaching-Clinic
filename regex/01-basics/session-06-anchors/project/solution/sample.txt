@@ -1,0 +1,6 @@
+GET /index.html 200
+POST /api/login 401
+GET /api/users 200
+
+ERROR: upstream timeout
+POST /api/save 2001
