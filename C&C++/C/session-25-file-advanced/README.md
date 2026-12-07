@@ -91,3 +91,5 @@ struct دانشجو (نام، سن) را با fwrite در فایل باینری 
 - `examples/02_binary_struct.c` — ذخیرهٔ struct با fwrite/fread
 - `exercises/exercise_01.c` — اندازهٔ فایل
 - `exercises/exercise_02.c` — struct باینری
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
