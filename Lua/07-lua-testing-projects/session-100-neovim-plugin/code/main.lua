@@ -1,6 +1,6 @@
 -- جلسه ۱۰۲ — Neovim Plugin Demo
 local script_dir = arg and arg[0]:match("^(.*)[/\\]") or "."
-package.path = script_dir .. "/?.lua;" .. package.path
+package.path = script_dir .. "/?.lua;" .. script_dir .. "/?/init.lua;" .. package.path
 
 -- vim stub برای اجرای standalone
 _G.vim = dofile(script_dir .. "/vim_stub.lua")
