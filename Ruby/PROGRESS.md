@@ -42,26 +42,26 @@
 - [x] ۳۵ مرور فاز ۲ + Capstone (Data Pipeline)
 
 ## فاز ۳ — OOP (۳۶–۵۵)
-- [ ] ۳۶ Classes و objects
-- [ ] ۳۷ attr_accessor/reader/writer
-- [ ] ۳۸ initialize و new
-- [ ] ۳۹ Inheritance و super
-- [ ] ۴۰ Method lookup و ancestors
-- [ ] ۴۱ Modules و include
-- [ ] ۴۲ extend و prepend
-- [ ] ۴۳ Mixins و concerns
-- [ ] ۴۴ Namespaces و constants
-- [ ] ۴۵ Class methods vs instance methods
-- [ ] ۴۶ method_missing و respond_to?
-- [ ] ۴۷ define_method و send
-- [ ] ۴۸ Comparable و ==, <, >
-- [ ] ۴۹ Enumerable module پیاده‌سازی
-- [ ] ۵۰ Operator overloading
-- [ ] ۵۱ Singleton pattern
-- [ ] ۵۲ Factory و Builder patterns
-- [ ] ۵۳ Decorator و Adapter patterns
-- [ ] ۵۴ Capstone: class hierarchy
-- [ ] ۵۵ مرور OOP و anti-patterns
+- [x] ۳۶ Classes و objects
+- [x] ۳۷ attr_accessor/reader/writer
+- [x] ۳۸ initialize و new
+- [x] ۳۹ Inheritance و super
+- [x] ۴۰ Method lookup و ancestors
+- [x] ۴۱ Modules و include
+- [x] ۴۲ extend و prepend
+- [x] ۴۳ Mixins و concerns
+- [x] ۴۴ Namespaces و constants
+- [x] ۴۵ Class methods vs instance methods
+- [x] ۴۶ method_missing و respond_to?
+- [x] ۴۷ define_method و send
+- [x] ۴۸ Comparable و ==, <, >
+- [x] ۴۹ Enumerable module پیاده‌سازی
+- [x] ۵۰ Operator overloading
+- [x] ۵۱ Singleton pattern
+- [x] ۵۲ Factory و Builder patterns
+- [x] ۵۳ Decorator و Adapter patterns
+- [x] ۵۴ Capstone: class hierarchy (E-commerce)
+- [x] ۵۵ مرور OOP و anti-patterns (Task Management)
 
 ## فاز ۴ — Core و Stdlib پیشرفته (۵۶–۷۵)
 - [ ] ۵۶ Time و Date/DateTime
