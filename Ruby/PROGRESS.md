@@ -25,21 +25,21 @@
 - [x] ۲۰ مرور فاز ۱ + Capstone (Task Manager)
 
 ## فاز ۲ — Blocks و Enumerable پیشرفته (۲۱–۳۵)
-- [ ] ۲۱ yield عمیق و custom iterators
-- [ ] ۲۲ block_given? و pass block
-- [ ] ۲۳ Procs/Lambdas پیشرفته
-- [ ] ۲۴ Closures و binding
-- [ ] ۲۵ curry و partial application
-- [ ] ۲۶ Enumerable module عمیق
-- [ ] ۲۷ map/select/reject/reduce الگوها
-- [ ] ۲۸ find/detect/any/all/none
-- [ ] ۲۹ group_by/partition/chunk_while
-- [ ] ۳۰ sort_by/min_by/max_by
-- [ ] ۳۱ zip/flatten/compact/uniq/tally
-- [ ] ۳۲ each_with_index/each_with_object
-- [ ] ۳۳ Lazy enumerators
-- [ ] ۳۴ fibers و generators
-- [ ] ۳۵ مرور enumeration + capstone
+- [x] ۲۱ yield عمیق و custom iterators
+- [x] ۲۲ block passing و block arity
+- [x] ۲۳ Procs/Lambdas پیشرفته
+- [x] ۲۴ Closures و binding
+- [x] ۲۵ curry و partial application
+- [x] ۲۶ Enumerable module عمیق
+- [x] ۲۷ map/select/reject/reduce الگوها
+- [x] ۲۸ find/detect/any/all/none
+- [x] ۲۹ group_by/partition/chunk_while
+- [x] ۳۰ sort_by/min_by/max_by
+- [x] ۳۱ zip/flatten/compact/uniq/tally
+- [x] ۳۲ each_with_index/each_with_object
+- [x] ۳۳ Lazy enumerators
+- [x] ۳۴ Fibers
+- [x] ۳۵ مرور فاز ۲ + Capstone (Data Pipeline)
 
 ## فاز ۳ — OOP (۳۶–۵۵)
 - [ ] ۳۶ Classes و objects
