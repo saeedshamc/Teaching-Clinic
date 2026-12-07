@@ -1,3 +1,8 @@
+/* پرچم POSIX برای strtok_r؛ داخل منبع تا کامپایل مستقیم با gcc هم کار کند. */
+#ifndef _POSIX_C_SOURCE
+#define _POSIX_C_SOURCE 200809L
+#endif
+
 #include "vm.h"
 
 #include <ctype.h>

@@ -1,3 +1,9 @@
+/* پرچم POSIX داخل خود منبع تعریف می‌شود تا کامپایل مستقیم با gcc هم کار کند
+ * (به‌علاوهٔ فلگ Makefile). */
+#ifndef _POSIX_C_SOURCE
+#define _POSIX_C_SOURCE 200809L
+#endif
+
 #include "shell.h"
 
 #include <errno.h>

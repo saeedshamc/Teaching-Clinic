@@ -73,6 +73,13 @@ static void count_word(const char *key, void *value, void *ctx)
     (void)darray_push(out, &wc);
 }
 
+static void free_count(const char *key, void *value, void *ctx)
+{
+    (void)key;
+    (void)ctx;
+    free(value);
+}
+
 int main(void)
 {
     DArray  ints;
@@ -218,6 +225,8 @@ int main(void)
 
     darray_free(&ints);
     darray_free(&people);
+    /* مقادیر شمارنده‌ها مال همین دمو هستند، پس قبل از آزادکردن جدول آزاد می‌شوند. */
+    hm_visit(map, free_count, NULL);
     hm_free(map);
     printf("همهٔ حافظه آزاد شد.\n");
     return (checks_passed == checks_run) ? EXIT_SUCCESS : EXIT_FAILURE;

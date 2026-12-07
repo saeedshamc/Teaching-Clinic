@@ -1,3 +1,8 @@
+/* پرچم POSIX داخل خود منبع، تا کامپایل مستقیم با gcc هم کار کند. */
+#ifndef _POSIX_C_SOURCE
+#define _POSIX_C_SOURCE 200809L
+#endif
+
 #include "http.h"
 
 #include <arpa/inet.h>
