@@ -92,3 +92,5 @@ struct برای نقطهٔ مختصات (x, y) بسازید و تابعی بنو
 - `examples/02_struct_functions.c` — struct در تابع
 - `exercises/exercise_01.c` — struct کتاب
 - `exercises/exercise_02.c` — فاصلهٔ دو نقطه
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
