@@ -1,0 +1,92 @@
+# پیشرفت دورهٔ Regex
+
+وضعیت هر جلسه بعد از تکمیل و اجرای موفق تست‌ها تیک می‌خورد.
+
+## فاز ۱ — شروع و مبانی (۱۰ جلسه)
+
+- [ ] session-01 — Regex چیست و کجا استفاده می‌شود
+- [ ] session-02 — نصب و راه‌اندازی ابزارها
+- [ ] session-03 — متن ثابت، متاکاراکتر و escape
+- [ ] session-04 — کلاس کاراکتر، بازه و نقیض
+- [ ] session-05 — کلاس‌های کوتاه `\d` `\w` `\s` و نسخهٔ POSIX
+- [ ] session-06 — لنگرها `^` `$` `\A` `\z`
+- [ ] session-07 — مرز واژه `\b` و `\B`
+- [ ] session-08 — کمیت‌سنج‌های پایه
+- [ ] session-09 — نقطه و escape کردن متاکاراکترها
+- [ ] session-10 — ترکیب مبانی برای نیاز واقعی
+
+## فاز ۲ — گروه‌ها، گزینه‌ها و کمیت‌های پیشرفته (۱۱ جلسه)
+
+- [ ] session-11 — گروه‌های capturing
+- [ ] session-12 — گروه‌های non-capturing
+- [ ] session-13 — گروه‌های نام‌دار
+- [ ] session-14 — backreference
+- [ ] session-15 — alternation
+- [ ] session-16 — تله‌های alternation
+- [ ] session-17 — حریص و تنبل
+- [ ] session-18 — کمیت‌سنج possessive
+- [ ] session-19 — گروه اتمیک
+- [ ] session-20 — حالت‌های حدی کمیت‌سنج
+- [ ] session-21 — دستورهای آماده و تله‌های حریصی
+
+## فاز ۳ — Lookaround، Flagها، یونیکد و موتورها (۱۲ جلسه)
+
+- [ ] session-22 — lookahead
+- [ ] session-23 — lookbehind
+- [ ] session-24 — ترکیب lookaround
+- [ ] session-25 — flagها
+- [ ] session-26 — Unicode و propertyها
+- [ ] session-27 — متن فارسی/عربی و RTL
+- [ ] session-28 — PCRE
+- [ ] session-29 — JavaScript
+- [ ] session-30 — Python `re` و `regex`
+- [ ] session-31 — Java و .NET
+- [ ] session-32 — Go (RE2) و Rust
+- [ ] session-33 — POSIX BRE/ERE
+
+## فاز ۴ — Regex در زبان‌ها و ابزارها (۱۱ جلسه)
+
+- [ ] session-34 — JavaScript API
+- [ ] session-35 — Python API
+- [ ] session-36 — PHP
+- [ ] session-37 — Java
+- [ ] session-38 — Go
+- [ ] session-39 — Bash: grep/sed/awk
+- [ ] session-40 — ripgrep
+- [ ] session-41 — Find & Replace در ویرایشگرها
+- [ ] session-42 — regex101 و RegExr
+- [ ] session-43 — دیباگ و backtracking
+- [ ] session-44 — تست و مستندسازی الگوها
+
+## فاز ۵ — الگوهای دنیای واقعی (۸ جلسه)
+
+- [ ] session-45 — ایمیل
+- [ ] session-46 — URL
+- [ ] session-47 — تلفن و تاریخ
+- [ ] session-48 — IP و MAC
+- [ ] session-49 — رمز عبور
+- [ ] session-50 — پارس لاگ
+- [ ] session-51 — CSV و متن جداشده
+- [ ] session-52 — استخراج داده و پاک‌سازی متن
+
+## فاز ۶ — کارایی، امنیت و پروژه‌های نهایی (۸ جلسه)
+
+- [ ] session-53 — هزینهٔ backtracking
+- [ ] session-54 — backtracking فاجعه‌بار
+- [ ] session-55 — ReDoS و دفاع
+- [ ] session-56 — بهینه‌سازی
+- [ ] session-57 — اعتبارسنجی امن و RE2
+- [ ] session-58 — پروژهٔ نهایی: پارسر لاگ
+- [ ] session-59 — پروژهٔ نهایی: ابزار پاک‌سازی متن
+- [ ] session-60 — پروژهٔ نهایی: کتابخانهٔ الگو با تست
+
+## وضعیت فازها
+
+| فاز | وضعیت |
+|---|---|
+| ۱ | ⏳ در جریان |
+| ۲ | ⬜ شروع نشده |
+| ۳ | ⬜ شروع نشده |
+| ۴ | ⬜ شروع نشده |
+| ۵ | ⬜ شروع نشده |
+| ۶ | ⬜ شروع نشده |
