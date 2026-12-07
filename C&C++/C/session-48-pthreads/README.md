@@ -125,3 +125,5 @@ void *increment(void *arg) {
 - `examples/02_mutex_counter.c` — حل race با mutex
 - `exercises/exercise_01.c` — چهار نخ ساده
 - `exercises/exercise_02.c` — شمارنده با و بدون قفل
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
