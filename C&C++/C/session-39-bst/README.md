@@ -107,3 +107,5 @@ Node *find_min(Node *root) {
 - `examples/02_bst_delete.c` — حذف سه حالته
 - `exercises/exercise_01.c` — درج و مرتب
 - `exercises/exercise_02.c` — مجموع
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
