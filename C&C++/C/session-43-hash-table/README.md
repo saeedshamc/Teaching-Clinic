@@ -77,6 +77,49 @@ unsigned hash(const char *key, int table_size) {
 - برخورد طبیعی است؛ زنجیره‌سازی آن را مدیریت می‌کند.
 - جدول هش خوب: insert/search/delete تقریباً O(1).
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس). برای مثال‌های تعاملی، ورودی نمونه به برنامه داده شده است.
+
+### `examples/01_hash_function.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_hash_function.c -o demo && ./demo
+
+جدول ایندکس‌ها برای اندازهٔ 7:
+  ali      -> 0
+  sara     -> 0
+  reza     -> 5
+  mina     -> 3
+  navid    -> 0
+  hani     -> 0
+
+بررسی یکسانی هش:
+  hash("ali") = 0 , hash("ali") = 0
+
+اگر دو نام در یک ایندکس افتادند = برخورد (collision)
+```
+
+### `examples/02_hash_table_chaining.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_hash_table_chaining.c -o demo && ./demo
+
+محتوای جدول:
+[0] -> hani -> navid -> sara -> ali
+[1]
+[2]
+[3] -> mina
+[4]
+[5] -> reza
+[6]
+
+جستجو:
+  sara -> پیدا شد
+  amir -> پیدا نشد
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
