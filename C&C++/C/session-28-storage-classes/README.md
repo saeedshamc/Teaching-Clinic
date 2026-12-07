@@ -68,6 +68,28 @@ extern int global_counter; // اعلام: در جای دیگر تعریف شده
 - static محلی فقط یک بار مقداردهی می‌شود.
 - متغیر سراسری در هدر تعریف نمی‌شود.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس). برای مثال‌های تعاملی، ورودی نمونه به برنامه داده شده است.
+
+### `examples/01_static_local.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_static_local.c -o demo && ./demo
+
+static: 1 2 3 4 5
+normal: 1 1 1 1 1
+```
+
+### `examples/02_static_global.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_static_global.c -o demo && ./demo
+
+شمارنده: 3
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
