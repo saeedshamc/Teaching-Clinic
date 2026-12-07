@@ -109,3 +109,4 @@ CFLAGS = -Wall -Wextra -g   # پرچم‌های کامپایل
 - `examples/Makefile` — Makefile کامل این جلسه
 - `exercises/exercise_01.c` — تمرین ساده
 - `exercises/exercise_02.c` — تمرین متوسط
+- `exercises/solution/` — راه‌حل هر دو تمرین (پروژهٔ چندفایلی)
