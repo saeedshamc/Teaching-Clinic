@@ -103,3 +103,4 @@ gcc -Wall -Wextra -o program main.c math_utils.c
 
 - `examples/main.c`، `examples/math_utils.c`، `examples/math_utils.h` — نمونهٔ کامل
 - `exercises/` — تمرین‌ها
+- `exercises/solution/` — راه‌حل هر دو تمرین (پروژهٔ چندفایلی)
