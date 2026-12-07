@@ -84,3 +84,5 @@ cleanup:
 - `examples/02_goto_cleanup.c` — خروج چندلایه با goto
 - `exercises/exercise_01.c` — فیلتر و توقف
 - `exercises/exercise_02.c` — اعداد اول
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
