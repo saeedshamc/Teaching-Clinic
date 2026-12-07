@@ -81,6 +81,31 @@ head = front (dequeue)، tail = rear (enqueue). هر دو عملیات O(1) با
 - آرایهٔ حلقوی برای اندازهٔ ثابت، لیست پیوندی برای نامحدود.
 - مدیریت count و mod حیاتی است.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس). برای مثال‌های تعاملی، ورودی نمونه به برنامه داده شده است.
+
+### `examples/01_circular_queue.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_circular_queue.c -o demo && ./demo
+
+صف پر است! (60)
+dequeue: 10
+dequeue: 20
+باقی‌مانده: 30 40 50 60 70
+```
+
+### `examples/02_queue_linked.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_queue_linked.c -o demo && ./demo
+
+dequeue: 1
+باقی‌مانده: 2 3 4
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
