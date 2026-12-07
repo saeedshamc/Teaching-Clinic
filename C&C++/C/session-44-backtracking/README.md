@@ -129,3 +129,5 @@ N-Queen را برای N=4 پیاده‌سازی کنید و همهٔ راه‌ح
 - `examples/02_maze_solver.c` — پیدا کردن مسیر در لابیرنت
 - `exercises/exercise_01.c` — همهٔ راه‌حل‌های N=4
 - `exercises/exercise_02.c` — چاپ مسیر روی نقشه
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
