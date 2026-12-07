@@ -9,7 +9,7 @@ print("(mock server — no real connection)\n")
 
 -- mock server responses
 local mockServer = {
-  {"PING :irc.server.com"},
+  "PING :irc.server.com",
   {":alice!user@host JOIN #test"},
   {":bob!user@host PRIVMSG #test :hello everyone"},
   {":alice!user@host PRIVMSG #test :!help"},

@@ -82,7 +82,7 @@ function Bot:tick()
   
   -- parse PRIVMSG
   local sender, channel, message = self:parsePrivmsg(line)
-  if not sender then return end
+  if not sender or not message then return end
   
   -- track users
   self.users[sender] = true
