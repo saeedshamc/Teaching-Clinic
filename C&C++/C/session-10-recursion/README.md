@@ -83,3 +83,5 @@ factorial(4) = 4 * factorial(3)
 - `examples/02_fibonacci.c` — فیبوناچی (بازگشتی و حلقوی)
 - `exercises/exercise_01.c` — مجموع بازگشتی
 - `exercises/exercise_02.c` — توان بازگشتی
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
