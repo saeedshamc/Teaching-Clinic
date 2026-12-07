@@ -102,3 +102,5 @@ struct Address (خیابان، شهر، کدپستی) داخل struct Person ب�
 - `examples/02_array_of_structs.c` — آرایهٔ struct و ->
 - `exercises/exercise_01.c` — آدرس داخل شخص
 - `exercises/exercise_02.c` — میانگین معدل‌ها
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
