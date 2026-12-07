@@ -74,6 +74,37 @@ void print_matrix(int m[][COLS], int rows) {
 - آرایهٔ ۲ بعدی = جدول سطر/ستون؛ پیمایش با حلقهٔ تودرتو.
 - در تابع، تعداد ستون‌ها باید مشخص باشد.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس). برای مثال‌های تعاملی، ورودی نمونه به برنامه داده شده است.
+
+### `examples/01_matrix_basics.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_matrix_basics.c -o demo && ./demo
+
+ماتریس:
+1 2 3
+4 5 6
+7 8 9
+عنصر [1][2] = 6
+مجموع همهٔ عناصر = 45
+```
+
+### `examples/02_matrix_to_function.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_matrix_to_function.c -o demo && ./demo
+
+قبل:
+1 2 3
+4 5 6
+بعد از صفر کردن:
+0 0 0
+0 0 0
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
