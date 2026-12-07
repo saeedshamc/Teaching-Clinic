@@ -71,6 +71,32 @@ struct Value {
 - با tag همراه می‌شود تا نوع درست مشخص باشد.
 - اندازه = بزرگ‌ترین عضو.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس). برای مثال‌های تعاملی، ورودی نمونه به برنامه داده شده است.
+
+### `examples/01_union_basics.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_union_basics.c -o demo && ./demo
+
+اندازهٔ union Number: 4 بایت (بزرگ‌ترین عضو)
+اندازهٔ int: 4، اندازهٔ float: 4
+n.i = 42
+بعد از نوشتن n.f، مقدار n.i: 1078523331 (خرب شده!)
+n.f = 3.140000
+```
+
+### `examples/02_tagged_union.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_tagged_union.c -o demo && ./demo
+
+عدد صحیح: 42
+عدد اعشاری: 3.140000
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
