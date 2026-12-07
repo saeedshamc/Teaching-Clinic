@@ -73,6 +73,52 @@ do {
 - `for` برای تعداد معلوم، `while` برای شرط، `do-while` برای حداقل یک بار اجرا.
 - از بی‌نهایت شدن ناخواسته و خطای off-by-one بپرهیزید.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس). برای مثال‌های تعاملی، ورودی نمونه به برنامه داده شده است.
+
+### `examples/01_for_while.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_for_while.c -o demo && ./demo
+
+اعداد ۰ تا ۴: 0 1 2 3 4
+مجموع ۱ تا ۱۰ = 55
+```
+
+### `examples/02_do_while_menu.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_do_while_menu.c -o demo && ./demo
+
+منو:
+1) چای
+2) قهوه
+3) خروج
+انتخاب: قهوه آماده شد!
+منو:
+1) چای
+2) قهوه
+3) خروج
+انتخاب: خداحافظ!
+```
+
+### `examples/03_nested_loops.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/03_nested_loops.c -o demo && ./demo
+
+* * * *
+* * * *
+* * * *
+* * * *
+*
+**
+***
+****
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
