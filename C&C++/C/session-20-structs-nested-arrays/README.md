@@ -86,6 +86,32 @@ if (p != NULL) {
 - اشاره‌گر به struct: `p->member`.
 - struct پویا با malloc/free.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس). برای مثال‌های تعاملی، ورودی نمونه به برنامه داده شده است.
+
+### `examples/01_nested_struct.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_nested_struct.c -o demo && ./demo
+
+نام: Ali
+تولد: 2005/3/15
+```
+
+### `examples/02_array_of_structs.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_array_of_structs.c -o demo && ./demo
+
+لیست دانشجویان:
+1) Ali — 20 ساله — معدل 17.50
+2) Sara — 22 ساله — معدل 18.25
+3) Mina — 21 ساله — معدل 16.75
+سن سارا بعد از تغییر: 23
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
