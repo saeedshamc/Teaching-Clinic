@@ -75,3 +75,5 @@ if (strcmp(a, b) == 0) {
 - `examples/02_strcat_safe.c` — الحاق امن
 - `exercises/exercise_01.c` — مقایسه با strcmp
 - `exercises/exercise_02.c` — الحاق با strcat
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
