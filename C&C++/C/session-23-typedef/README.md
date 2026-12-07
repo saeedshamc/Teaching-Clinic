@@ -68,6 +68,31 @@ typedef struct Student {
 - پرکاربردترین مورد: `typedef struct {...} Name;`
 - کد را کوتاه، خوانا و قابل حمل می‌کند.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس). برای مثال‌های تعاملی، ورودی نمونه به برنامه داده شده است.
+
+### `examples/01_typedef_basics.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_typedef_basics.c -o demo && ./demo
+
+جمعیت: 8000000000
+دمای بدن: 37.0
+```
+
+### `examples/02_typedef_struct.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_typedef_struct.c -o demo && ./demo
+
+دانشجو: Ali، 20 ساله
+1) Ali
+2) Sara
+3) Mina
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
