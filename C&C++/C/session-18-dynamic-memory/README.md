@@ -86,3 +86,5 @@ if (b != NULL) {
 - `examples/02_calloc_realloc.c` — calloc و realloc
 - `exercises/exercise_01.c` — آرایهٔ پویا
 - `exercises/exercise_02.c` — realloc
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
