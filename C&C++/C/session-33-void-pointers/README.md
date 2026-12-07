@@ -92,3 +92,5 @@ memcpy(dest, src, count * sizeof(type));
 - `examples/02_memcpy_memset.c` — توابع حافظه
 - `exercises/exercise_01.c` — print_any
 - `exercises/exercise_02.c` — swap جنریک
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
