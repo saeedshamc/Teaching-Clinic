@@ -16,6 +16,9 @@ for i = 1, 2 do
   local w = Worker.new({id="w"..i, queue=queue})
   w.onTask = function(task)
     print(string.format("  [%s] %s -> %s", w.id, task.name, task.data.action or "process"))
+    if task.handler then
+      return task:execute()
+    end
     return true, "ok"
   end
   w:start()
