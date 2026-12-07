@@ -62,6 +62,33 @@ for (int i = 0; i < 5; i++) {
 - پیمایش با حلقهٔ for انجام می‌شود.
 - بیرون از محدوده نروید — undefined behavior!
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس). برای مثال‌های تعاملی، ورودی نمونه به برنامه داده شده است.
+
+### `examples/01_arrays_basics.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_arrays_basics.c -o demo && ./demo
+
+اولین نمره: 90
+آخرین نمره: 88
+نمرهٔ سوم بعد از تغییر: 80
+همهٔ نمره‌ها: 90 85 80 92 88
+تعداد عناصر: 5
+```
+
+### `examples/02_array_stats.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_array_stats.c -o demo && ./demo
+
+مجموع: 157
+میانگین: 26.17
+بیشینه: 67
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
