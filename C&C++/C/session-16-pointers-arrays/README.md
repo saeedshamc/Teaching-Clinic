@@ -91,3 +91,5 @@ for (int *q = arr; q < arr + 5; q++) {
 - `examples/02_pointer_arithmetic.c` — اشاره‌گر حسابی
 - `exercises/exercise_01.c` — مجموع با اشاره‌گر
 - `exercises/exercise_02.c` — تابع مجموع
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
