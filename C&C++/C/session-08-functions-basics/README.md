@@ -96,3 +96,5 @@ void say_hello(void) {
 - `examples/02_prototype_and_void.c` — اعلان و void
 - `exercises/exercise_01.c` — مربع
 - `exercises/exercise_02.c` — زوج/فرد
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
