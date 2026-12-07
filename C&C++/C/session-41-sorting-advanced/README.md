@@ -136,6 +136,29 @@ void quick_sort(int arr[], int low, int high) {
 - Merge Sort: تقسیم ساده + ادغام هوشمندانه → همیشه O(n log n)، پایدار، حافظهٔ O(n).
 - Quick Sort: پارتیشن‌بندی حول محور → میانگین O(n log n)، ناپایدار، حافظهٔ کم.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس). برای مثال‌های تعاملی، ورودی نمونه به برنامه داده شده است.
+
+### `examples/01_merge_sort.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_merge_sort.c -o demo && ./demo
+
+قبل: 38 27 43 3 9 82 10
+بعد: 3 9 10 27 38 43 82
+```
+
+### `examples/02_quick_sort.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_quick_sort.c -o demo && ./demo
+
+قبل: 10 7 8 9 1 5
+بعد: 1 5 7 8 9 10
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
