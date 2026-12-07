@@ -25,21 +25,21 @@
 - [x] ۲۰ Capstone: Book Manager
 
 ## فاز ۲ — توابع و Coroutine (۲۱–۳۵)
-- [ ] ۲۱ توابع
-- [ ] ۲۲ چند return
-- [ ] ۲۳ first-class functions
-- [ ] ۲۴ closures
-- [ ] ۲۵ varargs
-- [ ] ۲۶ callbacks
-- [ ] ۲۷ coroutine intro
-- [ ] ۲۸ coroutine API
-- [ ] ۲۹ coroutine.wrap
-- [ ] ۳۰ producer/consumer
-- [ ] ۳۱ coroutine iterator
-- [ ] ۳۲ thread safety
-- [ ] ۳۳ Capstone: Generator
-- [ ] ۳۴ Capstone: Async processor
-- [ ] ۳۵ مرور توابع
+- [x] ۲۱ توابع
+- [x] ۲۲ چند return
+- [x] ۲۳ first-class functions
+- [x] ۲۴ closures
+- [x] ۲۵ varargs
+- [x] ۲۶ callbacks
+- [x] ۲۷ coroutine intro
+- [x] ۲۸ coroutine API
+- [x] ۲۹ coroutine.wrap
+- [x] ۳۰ producer/consumer
+- [x] ۳۱ coroutine iterator
+- [x] ۳۲ thread safety
+- [x] ۳۳ Capstone: Generator
+- [x] ۳۴ Capstone: Async processor
+- [x] ۳۵ مرور توابع
 
 ## فاز ۳ — OOP با Metatables (۳۶–۵۵)
 - [ ] ۳۶ metatable intro
