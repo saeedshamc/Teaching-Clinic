@@ -87,3 +87,5 @@ struct Value با tag بسازید که می‌تواند int یا float باش�
 - `examples/02_tagged_union.c` — union با tag
 - `exercises/exercise_01.c` — union ساده
 - `exercises/exercise_02.c` — tagged union
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
