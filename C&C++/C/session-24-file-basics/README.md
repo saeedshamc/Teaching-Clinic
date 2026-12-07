@@ -69,6 +69,34 @@ fputs(line, fp);                      // نوشتن یک خط
 - fprintf/fscanf متن‌محور، fgets/fputs خط‌محورند.
 - چک کردن NULL و بستن فایل اجباری است.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس). برای مثال‌های تعاملی، ورودی نمونه به برنامه داده شده است.
+
+### `examples/01_write_read_file.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_write_read_file.c -o demo && ./demo
+
+فایل نوشته شد.
+محتویات فایل:
+خط اول: سلام
+خط دوم: این یک فایل متنی است.
+عدد: 42
+```
+
+### `examples/02_read_lines.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_read_lines.c -o demo && ./demo
+
+سطر 1: سطر ۱
+سطر 2: سطر ۲
+سطر 3: سطر ۳
+تعداد کل سطرها: 3
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
