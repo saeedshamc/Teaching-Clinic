@@ -91,3 +91,5 @@ switch (متغیر) {
 - `examples/02_switch.c` — منوی switch
 - `exercises/exercise_01.c` — مثبت/منفی/صفر
 - `exercises/exercise_02.c` — درجه‌بندی نمره
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
