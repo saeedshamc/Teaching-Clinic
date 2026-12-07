@@ -84,3 +84,5 @@ extern int global_counter; // اعلام: در جای دیگر تعریف شده
 - `examples/02_static_global.c` — static سراسری
 - `exercises/exercise_01.c` — شمارنده
 - `exercises/` — تمرین دو فایلی
+- `exercises/exercise_01_solution.c` — راه‌حل شمارندهٔ static
+- `exercises/solution/exercise_02/` — راه‌حل دو فایلی extern
