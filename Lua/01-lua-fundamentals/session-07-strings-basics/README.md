@@ -25,9 +25,9 @@ local s6 = "tab\there"
 
 ```lua
 local s = "hello"
-print(#s)        -- 5
-print(s[1])      -- 104 (h در ASCII)
-print(s[5])      -- 111 (o)
+print(#s)           -- 5
+print(s:byte(1))    -- 104 (h در ASCII)
+print(s:byte(5))    -- 111 (o)
 print(string.char(104))  -- "h"
 ```
 
