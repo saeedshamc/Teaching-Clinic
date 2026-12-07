@@ -90,3 +90,5 @@ void print_matrix(int m[][COLS], int rows) {
 - `examples/02_matrix_to_function.c` — عبور ماتریس به تابع
 - `exercises/exercise_01.c` — مجموع قطر اصلی
 - `exercises/exercise_02.c` — جمع دو ماتریس
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
