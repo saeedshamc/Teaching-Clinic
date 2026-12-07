@@ -127,3 +127,5 @@ valgrind --leak-check=full ./mini_shell
 - `examples/Makefile` — ساخت هر دو پروژه
 - `exercises/exercise_01.c` — تمرین echo
 - `exercises/exercise_02.c` — تمرین search
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
