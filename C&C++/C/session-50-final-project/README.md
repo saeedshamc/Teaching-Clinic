@@ -110,6 +110,30 @@ valgrind --leak-check=full ./mini_shell
 - دیتابیس فایلی = fopen + fprintf + fgets.
 - این پروژه ترکیبی از تمام مفاهیم ۵۰ جلسه است — حالا می‌توانید پروژه‌های واقعی C بسازید!
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس). برای مثال‌های تعاملی، ورودی نمونه به برنامه داده شده است.
+
+### `examples/01_mini_shell.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_mini_shell.c -o demo && ./demo
+
+mini-sh> hello
+mini-sh> /tmp/coutputs/session-50-final-project
+mini-sh>```
+
+### `examples/02_file_db.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_file_db.c -o demo && ./demo
+
+دیتابیس فایلی — دستورها: add <text> | list | clear | exit
+db> ذخیره شد
+db> 1. خرید نان
+db>```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
