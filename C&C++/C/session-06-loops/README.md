@@ -90,3 +90,5 @@ do {
 - `examples/03_nested_loops.c` — حلقهٔ تودرتو
 - `exercises/exercise_01.c` — اعداد ۱ تا ۱۰ و مجموع
 - `exercises/exercise_02.c` — جدول ضرب
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
