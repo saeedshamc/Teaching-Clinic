@@ -86,3 +86,5 @@ void print(const int *p) {
 - `examples/02_const_pointers.c` — const و چند خروجی
 - `exercises/exercise_01.c` — swap
 - `exercises/exercise_02.c` — stats با خروجی‌های اشاره‌گری
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
