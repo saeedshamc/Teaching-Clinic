@@ -152,3 +152,5 @@ Quick Sort را برای یک آرایهٔ ۱۰ عنصری پیاده‌سازی
 - `examples/02_quick_sort.c` — مرتب‌سازی سریع کامل
 - `exercises/exercise_01.c` — تمرین Quick Sort
 - `exercises/exercise_02.c` — تمرین qsort روی struct
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
