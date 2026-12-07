@@ -30,11 +30,21 @@ local function countedFib(n)
   if n <= 1 then return n end
   return countedFib(n-1) + countedFib(n-2)
 end
-local fastFib = Lib.memoize(countedFib)
-print("slow fib(25):", countedFib(25))
-local before = fibCalls
+local t1 = os.clock()
+countedFib(25)
+local t2 = os.clock()
+
+local fastFib
+fastFib = Lib.memoize(function(n)
+  fibCalls = fibCalls + 1
+  if n <= 1 then return n end
+  return fastFib(n-1) + fastFib(n-2)
+end)
+local t3 = os.clock()
 fastFib(25)
-print("memo fib(25) extra calls:", fibCalls - before)
+local t4 = os.clock()
+print("slow fib(25):", string.format("%.4f", t2-t1))
+print("memo fib(25):", string.format("%.4f", t4-t3))
 
 -- Pool
 local pool = Lib.Pool.new(
