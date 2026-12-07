@@ -79,6 +79,31 @@ qsort(arr, n, sizeof(int), compare_int);
 - callback ها انعطاف و جداسازی می‌دهند.
 - qsort با مقایسه‌گر کار می‌کند.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس). برای مثال‌های تعاملی، ورودی نمونه به برنامه داده شده است.
+
+### `examples/01_function_pointer.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_function_pointer.c -o demo && ./demo
+
+op(3, 4) = 7
+op(3, 4) = 12
+apply_binary(sub, 10, 4) = 6
+apply_binary(add, 10, 4) = 14
+```
+
+### `examples/02_qsort.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_qsort.c -o demo && ./demo
+
+صعودی: 1 3 7 19 42 88
+نزولی: 88 42 19 7 3 1
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
