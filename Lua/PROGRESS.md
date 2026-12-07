@@ -1,28 +1,28 @@
 # پیشرفت دورهٔ Lua
 
 ## فاز ۰ — Setup
-- [ ] جلسه ۱ — معرفی Lua و کاربردها
-- [ ] جلسه ۲ — نصب و راه‌اندازی
-- [ ] جلسه ۳ — اولین اسکریپت
+- [x] جلسه ۱ — معرفی Lua و کاربردها
+- [x] جلسه ۲ — نصب و راه‌اندازی
+- [x] جلسه ۳ — اولین اسکریپت
 
 ## فاز ۱ — مبانی (۴–۲۰)
-- [ ] ۴ انواع داده
-- [ ] ۵ متغیرها و scope
-- [ ] ۶ عملگرها
-- [ ] ۷ Stringها
-- [ ] ۸ String library
-- [ ] ۹ Numberها و math
-- [ ] ۱۰ Boolean و nil
-- [ ] ۱۱ if/else
-- [ ] ۱۲ while/repeat
-- [ ] ۱۳ numeric for
-- [ ] ۱۴ generic for
-- [ ] ۱۵ break/goto
-- [ ] ۱۶ table آرایه
-- [ ] ۱۷ table dictionary
-- [ ] ۱۸ table library
-- [ ] ۱۹ nested tables
-- [ ] ۲۰ Capstone: Book Manager
+- [x] ۴ انواع داده
+- [x] ۵ متغیرها و scope
+- [x] ۶ عملگرها
+- [x] ۷ Stringها
+- [x] ۸ String library
+- [x] ۹ Numberها و math
+- [x] ۱۰ Boolean و nil
+- [x] ۱۱ if/else
+- [x] ۱۲ while/repeat
+- [x] ۱۳ numeric for
+- [x] ۱۴ generic for
+- [x] ۱۵ break/goto
+- [x] ۱۶ table آرایه
+- [x] ۱۷ table dictionary
+- [x] ۱۸ table library
+- [x] ۱۹ nested tables
+- [x] ۲۰ Capstone: Book Manager
 
 ## فاز ۲ — توابع و Coroutine (۲۱–۳۵)
 - [ ] ۲۱ توابع
