@@ -91,6 +91,30 @@ Node *find_min(Node *root) {
 - درج/جستجو O(log n)؛ حذف سه حالت دارد.
 - inorder مرتب است؛ درخت نامتعادل = O(n).
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس). برای مثال‌های تعاملی، ورودی نمونه به برنامه داده شده است.
+
+### `examples/01_bst_insert_search.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_bst_insert_search.c -o demo && ./demo
+
+پیمایش مرتب: 20 30 40 50 60 70 80
+جستجوی ۴۰: یافت شد
+جستجوی ۹۹: یافت نشد
+```
+
+### `examples/02_bst_delete.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_bst_delete.c -o demo && ./demo
+
+قبل: 20 30 40 50 60 70 80
+بعد از حذف ۲۰، ۳۰، ۵۰: 40 60 70 80
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
