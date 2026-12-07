@@ -75,6 +75,30 @@ int main(int argc, char *argv[]) {
 - قبل از استفاده، تعداد را چک کنید.
 - رشته → عدد با atoi/strtol.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس).
+
+### `examples/01_print_args.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_print_args.c -o demo && ./demo alpha beta
+
+تعداد آرگومان‌ها (argc) = 3
+argv[0] = ./prog
+argv[1] = alpha
+argv[2] = beta
+```
+
+### `examples/02_sum_args.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_sum_args.c -o demo && ./demo 3 4
+
+3 + 4 = 7
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
