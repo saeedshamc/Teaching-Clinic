@@ -106,6 +106,30 @@ int binary_search_recursive(const int arr[], int low, int high, int target) {
 - دودویی: فقط روی آرایهٔ مرتب، O(log n) — فوق‌العاده سریع.
 - دقت در مرزها (`low <= high` و `mid + 1`/`mid - 1`) حیاتی است.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس). برای مثال‌های تعاملی، ورودی نمونه به برنامه داده شده است.
+
+### `examples/01_linear_search.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_linear_search.c -o demo && ./demo
+
+78 در ایندکس 3 پیدا شد
+100 پیدا نشد
+```
+
+### `examples/02_binary_search.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_binary_search.c -o demo && ./demo
+
+23 در ایندکس 5 پیدا شد (تکراری: 5، بازگشتی: 5)
+1 پیدا نشد
+91 در ایندکس 9 پیدا شد (تکراری: 9، بازگشتی: 9)
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
