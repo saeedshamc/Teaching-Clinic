@@ -78,3 +78,5 @@ const double PI = 3.14159;
 - `examples/02_const_and_sizeof.c` — ثابت‌ها و sizeof
 - `exercises/exercise_01.c` — تمرین مساحت
 - `exercises/exercise_01_solution.c` — راه‌حل
+- `exercises/exercise_02.c` — تمرین ۲
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
