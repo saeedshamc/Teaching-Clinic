@@ -59,6 +59,33 @@ if (strcmp(a, b) == 0) {
 - مقایسهٔ درست فقط با `strcmp`.
 - `strcpy`/`strcat` بدون مراقبت = سرریز بافر.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس). برای مثال‌های تعاملی، ورودی نمونه به برنامه داده شده است.
+
+### `examples/01_string_functions.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_string_functions.c -o demo && ./demo
+
+طول 'C Programming' = 13
+کپی شده: C Programming
+dest و src برابرند
+strcmp(dest, other) = -33
+حرف P در ایندکس 2 پیدا شد
+زیررشته یافت شد: 'ogramming'
+```
+
+### `examples/02_strcat_safe.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_strcat_safe.c -o demo && ./demo
+
+نام کامل: Ali Mohammadi
+خوش آمدید، Ali Mohammadi! سن شما: 25
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
