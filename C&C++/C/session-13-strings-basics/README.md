@@ -61,6 +61,32 @@ fgets(buffer, 20, stdin);       // خواندن کل خط (امن‌تر)
 - برای n حرف به n+1 خانه نیاز است.
 - `fgets` امن‌تر از `scanf("%s")` است.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس). برای مثال‌های تعاملی، ورودی نمونه به برنامه داده شده است.
+
+### `examples/01_strings_basics.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_strings_basics.c -o demo && ./demo
+
+سلام به Ali
+greeting = Salam
+حروف greeting: S a l a m
+اندازهٔ آرایهٔ greeting = 6 بایت
+تعداد حروف (تا کاراکتر پایانی \0) = 5
+word = CAT
+```
+
+### `examples/02_fgets_input.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_fgets_input.c -o demo && ./demo
+
+نام خود را وارد کنید: سلام علی رضایی!
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
