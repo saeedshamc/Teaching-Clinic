@@ -82,6 +82,32 @@
 - ماکرو با آرگومان نیاز به پرانتز دارد.
 - #ifdef/#ifndef برای کد شرطی و گارد هدر.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس). برای مثال‌های تعاملی، ورودی نمونه به برنامه داده شده است.
+
+### `examples/01_macros.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_macros.c -o demo && ./demo
+
+PI = 3.141590
+SQUARE(5) = 25
+SQUARE(2+3) = 25
+MAX(7, 3) = 7
+MAX(x, 15) = 15
+```
+
+### `examples/02_conditional_compilation.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_conditional_compilation.c -o demo && ./demo
+
+ثبت رویدادها فعال است.
+سلام دنیا!
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
