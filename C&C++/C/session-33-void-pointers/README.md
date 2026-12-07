@@ -76,6 +76,30 @@ memcpy(dest, src, count * sizeof(type));
 - استفاده: cast به نوع درست + دسترسی.
 - memcpy/memset/memcmp توابع حافظهٔ عمومی‌اند.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس). برای مثال‌های تعاملی، ورودی نمونه به برنامه داده شده است.
+
+### `examples/01_void_pointer.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_void_pointer.c -o demo && ./demo
+
+مقدار int: 10
+مقدار double: 3.14
+```
+
+### `examples/02_memcpy_memset.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_memcpy_memset.c -o demo && ./demo
+
+بعد از memcpy: 1 2 3 4 5
+بعد از memset با صفر: 0 0 0 0 0
+memcmp(a, b) = -1 (غیرصفر یعنی متفاوت)
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
