@@ -90,3 +90,5 @@ add(3, 4);                      // 3 و 4 آرگومان‌اند
 - `examples/02_return_value.c` — گرفتن نتیجه با return
 - `exercises/exercise_01.c` — تابع swap اشتباه
 - `exercises/exercise_02.c` — مجموع و حاصل‌ضرب با اشاره‌گر
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
