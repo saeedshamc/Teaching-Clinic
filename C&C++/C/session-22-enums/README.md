@@ -59,6 +59,31 @@ enum State { IDLE, RUNNING, STOPPED } state = RUNNING;   // واضح!
 - کد را خوانا و منطق را امن‌تر می‌کند.
 - در switch و tag union کاربرد دارد.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس). برای مثال‌های تعاملی، ورودی نمونه به برنامه داده شده است.
+
+### `examples/01_enum_basics.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_enum_basics.c -o demo && ./demo
+
+مقدار WED = 4
+0 1 2 3 4 5 6
+OK = 0، ERROR = -1، WARNING = 1
+عملیات موفق بود.
+```
+
+### `examples/02_enum_switch.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_enum_switch.c -o demo && ./demo
+
+برو!
+ایست!
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
