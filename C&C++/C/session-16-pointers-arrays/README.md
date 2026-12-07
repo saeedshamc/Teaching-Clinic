@@ -75,6 +75,38 @@ for (int *q = arr; q < arr + 5; q++) {
 - اشاره‌گر حسابی بر اساس اندازهٔ عنصر است.
 - آرایه در تابع به اشاره‌گر نزول می‌کند.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس). برای مثال‌های تعاملی، ورودی نمونه به برنامه داده شده است.
+
+### `examples/01_array_pointer.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_array_pointer.c -o demo && ./demo
+
+arr[2] = 30
+*(arr + 2) = 30
+p[2] = 30
+*(p + 2) = 30
+پیمایش با اشاره‌گر: 10 20 30 40 50
+sizeof(arr) = 20 بایت
+sizeof(p) = 8 بایت
+```
+
+### `examples/02_pointer_arithmetic.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_pointer_arithmetic.c -o demo && ./demo
+
+اولین: 1
+سومی (p+2): 3
+آخرین (p+4): 5
+وسط: 3
+فاصلهٔ mid و اول: 2
+بعد از تغییر: arr[2] = 99
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
