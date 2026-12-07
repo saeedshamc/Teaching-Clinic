@@ -95,3 +95,5 @@ void delete_node(Node *node) {
 - `examples/02_circular_list.c` — لیست حلقوی
 - `exercises/exercise_01.c` — پیمایش دوطرفه
 - `exercises/exercise_02.c` — حذف گره
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
