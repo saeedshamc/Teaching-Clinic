@@ -82,30 +82,30 @@
 - [ ] ۷۱ Capstone: Config parser
 - [ ] ۷۲ Capstone: Log analyzer
 - [ ] ۷۳ Capstone: CSV processor
-- [ ] ۷۴ Capstone: JSON parser
-- [ ] ۷۵ مرور stdlib
+- [x] ۷۴ Capstone: JSON parser
+- [x] ۷۵ مرور stdlib
 
 ## فاز ۵ — اکوسیستم و تست (۷۶–۹۵)
-- [ ] ۷۶ LuaRocks
-- [ ] ۷۶ busted intro
-- [ ] ۷۸ unit tests
-- [ ] ۷۹ mock/stub
-- [ ] ۸۰ integration tests
-- [ ] ۸۱ LÖVE2D intro
-- [ ] ۸۲ LÖVE2D graphics
-- [ ] ۸۳ LÖVE2D input/physics
-- [ ] ۸۴ embedding در C
-- [ ] ۸۵ C API پیشرفته
-- [ ] ۸۶ Capstone: CLI tool
-- [ ] ۸۷ Capstone: REST client
-- [ ] ۸۸ Capstone: Game score
-- [ ] ۸۹ Capstone: Plugin system
-- [ ] ۹۰ Capstone: Text adventure
-- [ ] ۹۱ performance intro
-- [ ] ۹۲ GC و memory
-- [ ] ۹۳ profiling
-- [ ] ۹۴ بهینه‌سازی
-- [ ] ۹۵ مرور performance
+- [x] ۷۶ LuaRocks
+- [x] ۷۷ busted intro
+- [x] ۷۸ unit tests
+- [x] ۷۹ mock/stub
+- [x] ۸۰ integration tests
+- [x] ۸۱ LÖVE2D intro
+- [x] ۸۲ LÖVE2D graphics
+- [x] ۸۳ LÖVE2D input/physics
+- [x] ۸۴ embedding در C
+- [x] ۸۵ C API پیشرفته
+- [x] ۸۶ Capstone: CLI tool
+- [x] ۸۷ Capstone: REST client
+- [x] ۸۸ Capstone: Game score
+- [x] ۸۹ Capstone: Plugin system
+- [x] ۹۰ Capstone: Text adventure
+- [x] ۹۱ performance intro
+- [x] ۹۲ GC و memory
+- [x] ۹۳ profiling
+- [x] ۹۴ بهینه‌سازی
+- [x] ۹۵ مرور performance
 
 ## فاز ۶ — پروژه‌های نهایی (۹۶–۱۱۰)
 - [ ] ۹۶ Task Manager CLI
