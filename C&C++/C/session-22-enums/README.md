@@ -75,3 +75,5 @@ enum برای وضعیت‌های چراغ راهنمایی (RED، YELLOW، GREE
 - `examples/02_enum_switch.c` — enum در switch
 - `exercises/exercise_01.c` — ماه‌های بهار
 - `exercises/exercise_02.c` — چراغ راهنمایی
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
