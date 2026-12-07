@@ -111,3 +111,5 @@ int factorial(int n) {
 - `examples/02_crash_demo.c` — برنامهٔ عمداً خراب برای پیدا کردن با bt
 - `exercises/exercise_01.c` — تمرین ساده
 - `exercises/exercise_02.c` — تمرین متوسط
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
