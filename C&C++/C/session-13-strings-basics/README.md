@@ -77,3 +77,5 @@ fgets(buffer, 20, stdin);       // خواندن کل خط (امن‌تر)
 - `examples/02_fgets_input.c` — خواندن امن با fgets
 - `exercises/exercise_01.c` — طول رشته با حلقه
 - `exercises/exercise_02.c` — شمارش حرف
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
