@@ -149,6 +149,16 @@ end
 
 -- === CLI ===
 function TaskManager:execute(args)
+  -- flatten nested tables (tags)
+  local flat = {}
+  for _, a in ipairs(args) do
+    if type(a) == "table" then
+      for _, v in ipairs(a) do table.insert(flat, v) end
+    else
+      table.insert(flat, a)
+    end
+  end
+  args = flat
   local cmd = args[1]
   
   if cmd == "add" then
