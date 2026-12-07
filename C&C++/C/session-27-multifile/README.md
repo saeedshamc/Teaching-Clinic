@@ -89,6 +89,21 @@ gcc -Wall -Wextra -o program main.c math_utils.c
 - گارد هدر از include تکراری جلوگیری می‌کند.
 - همهٔ .cها در یک دستور gcc داده می‌شوند.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس).
+
+### `examples/main.c` + `examples/math_utils.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic -Iexamples examples/main.c examples/math_utils.c -o demo -lm && ./demo
+
+add(3, 4) = 7
+multiply(3, 4) = 12
+divide(10, 4) = 2.50
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
