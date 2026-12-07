@@ -93,3 +93,5 @@ unsigned hash(const char *key, int table_size) {
 - `examples/02_hash_table_chaining.c` — جدول هش کامل با زنجیره‌سازی
 - `exercises/exercise_01.c` — تمرین جدول هش ساده
 - `exercises/exercise_02.c` — شمارندهٔ تکرار کلمات
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
