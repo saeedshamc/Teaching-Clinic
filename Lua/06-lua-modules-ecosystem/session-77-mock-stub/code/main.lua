@@ -52,16 +52,16 @@ print("wasCalledWith(10,10):", spy.wasCalledWith(10, 10))
 local function makeMock(name)
   local m = { _name = name, _calls = {}, _returns = nil, _expects = nil }
   m.expects = function(self, method)
-    return {
-      with = function(_, ...)
-        self._expects = {...}
-        return self
-      end,
-      returns = function(_, val)
-        self._returns = val
-        return self
-      end
-    }
+    local exp = {}
+    exp.with = function(...)
+      self._expects = {...}
+      return exp
+    end
+    exp.returns = function(val)
+      self._returns = val
+      return exp
+    end
+    return exp
   end
   m.__index = function(t, k)
     if not rawget(t, k) then
