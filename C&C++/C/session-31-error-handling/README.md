@@ -76,6 +76,30 @@ fclose(fp);
 - چک کردن بازگشتی تابع‌ها اجباری است.
 - هنگام خطا منابع را آزاد کنید.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس). برای مثال‌های تعاملی، ورودی نمونه به برنامه داده شده است.
+
+### `examples/01_errno_perror.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_errno_perror.c -o demo && ./demo
+
+پیام ما (perror): No such file or directory
+errno = 2
+strerror: Invalid argument
+```
+
+### `examples/02_cleanup_on_error.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_cleanup_on_error.c -o demo && ./demo
+
+داده نوشته شد.
+پایان (منابع آزاد شد).
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
