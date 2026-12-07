@@ -85,3 +85,5 @@ fputs(line, fp);                      // نوشتن یک خط
 - `examples/02_read_lines.c` — خواندن خط‌به‌خط تا EOF
 - `exercises/exercise_01.c` — نوشتن و بازخوانی
 - `exercises/exercise_02.c` — دفترچهٔ تلفن ساده
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
