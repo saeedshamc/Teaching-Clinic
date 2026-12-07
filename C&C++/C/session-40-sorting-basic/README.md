@@ -96,6 +96,30 @@ void insertion_sort(int arr[], int n) {
 - هر کدام ایدهٔ متفاوتی دارند: حباب کردن، انتخاب کمینه، فرو کردن.
 - برای دادهٔ بزرگ از Merge/Quick Sort استفاده کنید.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس). برای مثال‌های تعاملی، ورودی نمونه به برنامه داده شده است.
+
+### `examples/01_bubble_sort.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_bubble_sort.c -o demo && ./demo
+
+قبل: 64 34 25 12 22 11 90
+بعد: 11 12 22 25 34 64 90
+```
+
+### `examples/02_all_basic_sorts.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_all_basic_sorts.c -o demo && ./demo
+
+حبابی: 11 12 22 25 34 64 90
+انتخابی: 11 12 22 25 34 64 90
+درجی: 11 12 22 25 34 64 90
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
