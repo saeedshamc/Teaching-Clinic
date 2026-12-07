@@ -74,6 +74,31 @@ add(3, 4);                      // 3 و 4 آرگومان‌اند
 - برای گرفتن نتیجه از `return` استفاده کنید.
 - تغییر واقعی متغیر بیرونی نیاز به اشاره‌گر دارد (جلسهٔ ۱۷).
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس).
+
+### `examples/01_pass_by_value.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_pass_by_value.c -o demo && ./demo && ./demo  ./demo
+
+قبل: n = 5
+داخل تابع: x = 6
+بعد از صدا زدن: n = 5
+```
+
+### `examples/02_return_value.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_return_value.c -o demo && ./demo && ./demo  ./demo
+
+n بعد از increment = 6
+factorial(5) = 120
+factorial(7) = 5040
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
