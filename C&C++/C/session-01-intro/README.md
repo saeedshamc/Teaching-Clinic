@@ -122,3 +122,5 @@ C
 - `examples/02_printf_escape.c` — شخصیت‌های فرار (escape) در printf
 - `exercises/exercise_01.c` — تمرین ناقص
 - `exercises/exercise_01_solution.c` — راه‌حل تمرین
+- `exercises/exercise_02.c` — تمرین ۲
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
