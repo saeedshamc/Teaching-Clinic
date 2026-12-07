@@ -24,23 +24,22 @@ map:delete("version")
 print("after delete:", map:count())
 
 -- Memoize
-local function slowFib(n)
+local fibCalls = 0
+local function countedFib(n)
+  fibCalls = fibCalls + 1
   if n <= 1 then return n end
-  return slowFib(n-1) + slowFib(n-2)
+  return countedFib(n-1) + countedFib(n-2)
 end
-local fastFib = Lib.memoize(slowFib)
-local t1 = os.clock()
-slowFib(25)
-local t2 = os.clock()
+local fastFib = Lib.memoize(countedFib)
+print("slow fib(25):", countedFib(25))
+local before = fibCalls
 fastFib(25)
-local t3 = os.clock()
-print("slow fib:", string.format("%.4f", t2-t1))
-print("memo fib:", string.format("%.4f", t3-t2))
+print("memo fib(25) extra calls:", fibCalls - before)
 
 -- Pool
 local pool = Lib.Pool.new(
   function(x) return {x=x, y=0} end,
-  function(obj) obj.x = 0; obj.y = 0 end
+  function(obj, x) obj.x = x or 0; obj.y = 0 end
 )
 local o1 = pool:get(10)
 local o2 = pool:get(20)
