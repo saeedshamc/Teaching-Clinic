@@ -92,3 +92,5 @@ fclose(fp);
 - `examples/02_cleanup_on_error.c` — مدیریت خطا با goto cleanup
 - `exercises/exercise_01.c` — باز کردن فایل ناموجود
 - `exercises/exercise_02.c` — EINVAL
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
