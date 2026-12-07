@@ -91,3 +91,5 @@ int main(int argc, char *argv[]) {
 - `examples/02_sum_args.c` — جمع اعداد خط فرمان
 - `exercises/exercise_01.c` — چاپ آرگومان‌ها
 - `exercises/exercise_02.c` — بزرگ‌ترین عدد
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
