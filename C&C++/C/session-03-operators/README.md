@@ -96,3 +96,5 @@
 - `examples/02_logical_comparison.c` — عملگرهای منطقی و مقایسه‌ای
 - `exercises/exercise_01.c` — تمرین حدس خروجی
 - `exercises/exercise_02.c` — تمرین جداسازی ارقام
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
