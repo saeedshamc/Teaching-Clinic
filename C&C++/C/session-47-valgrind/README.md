@@ -122,3 +122,5 @@ p = NULL;   /* جلوگیری از dangling pointer */
 - `examples/02_leaky.c` — برنامهٔ عمداً نشت‌دار برای تمرین
 - `exercises/exercise_01.c` — رفع نشت برنامهٔ نمونه
 - `exercises/exercise_02.c` — تمرین نشت در مسیر خطا
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
