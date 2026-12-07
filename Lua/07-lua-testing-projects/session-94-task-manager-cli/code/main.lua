@@ -22,7 +22,15 @@ local commands = {
 }
 
 for _, cmd in ipairs(commands) do
-  print("\n> task " .. table.concat(cmd, " "))
+  local parts = {}
+  for _, a in ipairs(cmd) do
+    if type(a) == "table" then
+      for _, t in ipairs(a) do table.insert(parts, t) end
+    else
+      table.insert(parts, tostring(a))
+    end
+  end
+  print("\n> task " .. table.concat(parts, " "))
   tm:execute(cmd)
 end
 
