@@ -64,18 +64,18 @@
 - [x] ۵۵ مرور OOP و anti-patterns (Task Management)
 
 ## فاز ۴ — Core و Stdlib پیشرفته (۵۶–۷۵)
-- [ ] ۵۶ Time و Date/DateTime
-- [ ] ۵۷ String scanning و sub/gsub عمیق
-- [ ] ۵۶b Marshal و serialization *(ترتیب اصلاح شد)*
-- [ ] ۶۷ Exception handling عمیق (پیشرفته از جلسه ۱۶)
-- [ ] ۶۸ Custom exceptions پیشرفته
-- [ ] ۶۹ raise/catch/throw الگوها
-- [ ] ۷۰ Benchmark و profiling
-- [ ] ۷۱ Debug با byebug/pry
-- [ ] ۷۲ Capstone: config parser
-- [ ] ۷۳ Capstone: log analyzer
-- [ ] ۷۴ Capstone: CSV + JSON processor
-- [ ] ۷۵ مرور stdlib
+- [x] ۵۶ Time و Date/DateTime
+- [x] ۵۷ String scanning و sub/gsub عمیق
+- [x] ۵۶b Marshal و serialization *(ترتیب اصلاح شد)*
+- [x] ۶۷ Exception handling عمیق (پیشرفته از جلسه ۱۶)
+- [x] ۶۸ Custom exceptions پیشرفته
+- [x] ۶۹ raise/catch/throw الگوها
+- [x] ۷۰ Benchmark و profiling
+- [x] ۷۱ Debug با byebug/pry
+- [x] ۷۲ Capstone: config parser
+- [x] ۷۳ Capstone: log analyzer
+- [x] ۷۴ Capstone: CSV + JSON processor
+- [x] ۷۵ مرور stdlib
 
 ## فاز ۵ — اکوسیستم و تست (۷۶–۹۵)
 - [ ] ۷۶ Bundler و Gemfile
