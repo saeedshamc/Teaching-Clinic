@@ -84,3 +84,5 @@ typedef struct Student {
 - `examples/02_typedef_struct.c` — typedef برای struct
 - `exercises/exercise_01.c` — Point
 - `exercises/exercise_02.c` — Meter و Second
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
