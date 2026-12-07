@@ -75,6 +75,28 @@ fwrite(&s, sizeof(s), 1, fp);   // کل struct یک‌جا نوشته می‌ش�
 - fread/fwrite برای باینری؛ struct یک‌جا ذخیره می‌شود.
 - حالت‌های rb/wb برای باینری.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس). برای مثال‌های تعاملی، ورودی نمونه به برنامه داده شده است.
+
+### `examples/01_fseek_ftell.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_fseek_ftell.c -o demo && ./demo
+
+اندازهٔ فایل: 11 بایت
+کاراکتر بایت ۲: 2
+```
+
+### `examples/02_binary_struct.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_binary_struct.c -o demo && ./demo
+
+خوانده شد: Ali، 20 ساله، معدل 17.50
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
