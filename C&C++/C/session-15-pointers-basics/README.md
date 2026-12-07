@@ -80,3 +80,5 @@ p  (خانهٔ 0x200) :  0x100   ← آدرس x
 - `examples/02_pointer_errors.c` — null check و اشتباهات
 - `exercises/exercise_01.c` — تغییر مقدار از طریق اشاره‌گر
 - `exercises/exercise_02.c` — آدرس و اندازهٔ اشاره‌گرها
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
