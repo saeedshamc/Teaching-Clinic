@@ -117,3 +117,5 @@ int height(Node *r) {
 - `examples/02_tree_metrics.c` — شمارش گره و ارتفاع
 - `exercises/exercise_01.c` — شمارش گره‌ها
 - `exercises/exercise_02.c` — ارتفاع
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
