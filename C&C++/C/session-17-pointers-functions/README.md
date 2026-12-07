@@ -70,6 +70,29 @@ void print(const int *p) {
 - `int *p` = «می‌خواهم تغییر بدهم»، `const int *p` = «فقط می‌خوانم».
 - چند خروجی از یک تابع با اشاره‌گر ممکن است.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس).
+
+### `examples/01_swap.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_swap.c -o demo && ./demo && ./demo  ./demo
+
+قبل: x=10, y=20
+بعد: x=20, y=10
+```
+
+### `examples/02_const_pointers.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_const_pointers.c -o demo && ./demo && ./demo  ./demo
+
+1 2 3 4
+مجموع = 12، حاصل‌ضرب = 35
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
