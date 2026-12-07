@@ -76,6 +76,32 @@ void print_student(struct Student s) {
 - دسترسی به اعضا با `.`.
 - می‌توان با مقدار پاس داد/برگرداند.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس). برای مثال‌های تعاملی، ورودی نمونه به برنامه داده شده است.
+
+### `examples/01_struct_basics.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_struct_basics.c -o demo && ./demo
+
+دانشجو ۱: Ali، 20 ساله، معدل 17.50
+دانشجو ۲: Sara، 22 ساله، معدل 18.25
+کپی s1: Ali
+معدل s3 جدید: 19.00 (s1 دست‌نخورده: 17.50)
+```
+
+### `examples/02_struct_functions.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_struct_functions.c -o demo && ./demo
+
+Mina، 21 ساله، معدل 16.00
+بعد از افزایش معدل:
+Mina، 21 ساله، معدل 17.50
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
