@@ -1,0 +1,4 @@
+*.o
+kv_store
+store.kv
+store.kv.tmp
