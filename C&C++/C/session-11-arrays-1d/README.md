@@ -78,3 +78,5 @@ for (int i = 0; i < 5; i++) {
 - `examples/02_array_stats.c` — مجموع، میانگین، بیشینه
 - `exercises/exercise_01.c` — مجموع و میانگین
 - `exercises/exercise_02.c` — بیشینه و کمینه
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
