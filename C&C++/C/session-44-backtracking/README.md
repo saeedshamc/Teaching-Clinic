@@ -113,6 +113,42 @@ int solve_maze(int maze[][COLS], int visited[][COLS], int r, int c) {
 - N-Queen و Maze دو مثال کلاسیک هستند.
 - `visited` و لغو انتخاب، دو ابزار ضروری این الگوریتم‌اند.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس).
+
+### `examples/01_nqueens.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_nqueens.c -o demo && ./demo && ./demo  ./demo
+
+یک راه‌حل برای 8 وزیر:
+
+Q . . . . . . .
+. . . . Q . . .
+. . . . . . . Q
+. . . . . Q . .
+. . Q . . . . .
+. . . . . . Q .
+. Q . . . . . .
+. . . Q . . . .
+```
+
+### `examples/02_maze_solver.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_maze_solver.c -o demo && ./demo && ./demo  ./demo
+
+مسیر پیدا شد (ستاره‌ها = خانه‌های پیموده‌شده):
+
+* # * * *
+* # * # *
+* * * # *
+# # * # *
+* * * # .
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
