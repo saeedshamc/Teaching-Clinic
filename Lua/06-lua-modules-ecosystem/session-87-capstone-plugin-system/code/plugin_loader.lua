@@ -70,6 +70,17 @@ function PluginLoader:loadAll()
     self:resolveDependencies(self.plugins[name], visited)
   end
   
+  -- dedupe (dependency ممکن است چند بار اضافه شود)
+  local seen = {}
+  local deduped = {}
+  for _, p in ipairs(self.loaded) do
+    if not seen[p.name] then
+      seen[p.name] = true
+      table.insert(deduped, p)
+    end
+  end
+  self.loaded = deduped
+  
   -- init همه
   local initialized = {}
   for _, plugin in ipairs(self.loaded) do
