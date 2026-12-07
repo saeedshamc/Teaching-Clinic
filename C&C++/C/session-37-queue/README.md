@@ -97,3 +97,5 @@ head = front (dequeue)، tail = rear (enqueue). هر دو عملیات O(1) با
 - `examples/02_queue_linked.c` — صف با لیست پیوندی
 - `exercises/exercise_01.c` — صف حلقوی
 - `exercises/exercise_02.c` — صف لیست پیوندی
+- `exercises/exercise_01_solution.c` — راه‌حل تمرین ۱
+- `exercises/exercise_02_solution.c` — راه‌حل تمرین ۲
