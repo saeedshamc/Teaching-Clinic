@@ -80,6 +80,31 @@ void say_hello(void) {
 - اعلان یعنی بدون بدنه؛ تعریف یعنی با بدنه.
 - `return` مقدار را برمی‌گرداند؛ `void` یعنی بدون مقدار.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس). برای مثال‌های تعاملی، ورودی نمونه به برنامه داده شده است.
+
+### `examples/01_first_functions.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_first_functions.c -o demo && ./demo
+
+سلام! به جلسهٔ توابع خوش آمدید.
+add(10, 20) = 30
+add(5, 7) = 12
+```
+
+### `examples/02_prototype_and_void.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_prototype_and_void.c -o demo && ./demo
+
+--------------------
+بزرگ‌ترین ۳ و ۷ و ۵: 7
+----------
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
