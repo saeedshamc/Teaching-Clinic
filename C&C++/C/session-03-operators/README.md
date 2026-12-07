@@ -80,6 +80,45 @@
 - تقسیم صحیح در C بدون اعشار است.
 - پرانتز بالاترین اولویت را دارد و ابهام را از بین می‌برد.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس).
+
+### `examples/01_arithmetic.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_arithmetic.c -o demo && ./demo && ./demo  ./demo
+
+a + b = 13
+a - b = 7
+a * b = 30
+a / b = 3
+a % b = 1
+a / 3.0 = 3.33
+x = 5
+x++ = 5
+بعد از x++ مقدار x = 6
+++x = 7
+total = 125
+total = 25
+```
+
+### `examples/02_logical_comparison.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_logical_comparison.c -o demo && ./demo && ./demo  ./demo
+
+age > 18 ? 1
+age == 20 ? 1
+age != 21 ? 1
+(age > 18 && has_ticket) ? 1
+(age < 18 || has_ticket) ? 1
+(!has_ticket) ? 0
+1 + 2 * 3 = 7
+(1 + 2) * 3 = 9
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
