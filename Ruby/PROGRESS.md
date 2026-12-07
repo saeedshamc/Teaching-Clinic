@@ -1,125 +1,117 @@
 # پیشرفت دورهٔ Ruby
 
 ## فاز ۰ — Setup (۱–۳)
-- [ ] ۱ معرفی Ruby
-- [ ] ۲ نصب Ruby
-- [ ] ۳ اولین اسکریپت
+- [x] ۱ معرفی Ruby
+- [x] ۲ نصب Ruby
+- [x] ۳ اولین اسکریپت
 
-## فاز ۱ — مبانی (۴–۲۰)
-- [ ] ۴ Types
-- [ ] ۵ Strings
-- [ ] ۶ Symbols
-- [ ] ۷ Numbers
-- [ ] ۸ Conditionals
-- [ ] ۹ Loops
-- [ ] ۱۰ Arrays ایجاد
-- [ ] ۱۱ Arrays متدها
-- [ ] ۱۲ Hashes ایجاد
-- [ ] ۱۳ Hashes متدها
-- [ ] ۱۴ Ranges
-- [ ] ۱۵ Methods
-- [ ] ۱۶ Methods پیشرفته
-- [ ] ۱۷ Blocks مقدماتی
-- [ ] ۱۸ each/map/select/reject
-- [ ] ۱۹ Array/Hash عمیق
-- [ ] ۲۰ مرور مبانی
+## فاز ۱ — مبانی و Core (۴–۲۰)
+- [x] ۴ Types
+- [x] ۵ Strings
+- [x] ۶ Symbols
+- [x] ۷ Arrays
+- [x] ۸ Hashes
+- [x] ۹ Ranges
+- [x] ۱۰ Conditionals
+- [x] ۱۱ Loops
+- [x] ۱۲ Methods
+- [x] ۱۳ Procs و Lambdas
+- [x] ۱۴ Blocks
+- [x] ۱۵ Enumerables
+- [x] ۱۶ Exceptions
+- [x] ۱۷ Regex
+- [x] ۱۸ IO
+- [x] ۱۹ JSON/YAML/CSV
+- [x] ۲۰ مرور فاز ۱ + Capstone (Task Manager)
 
-## فاز ۲ — Blocks و Enumerable (۲۱–۳۵)
-- [ ] ۲۱ yield
-- [ ] ۲۲ block_given?
-- [ ] ۲۳ Procs و Lambdas
-- [ ] ۲۴ Closures
-- [ ] ۲۵ curry
-- [ ] ۲۶ Enumerable
-- [ ] ۲۷ map/select/reduce عمیق
-- [ ] ۲۸ find/any/all
-- [ ] ۲۹ group_by/partition
+## فاز ۲ — Blocks و Enumerable پیشرفته (۲۱–۳۵)
+- [ ] ۲۱ yield عمیق و custom iterators
+- [ ] ۲۲ block_given? و pass block
+- [ ] ۲۳ Procs/Lambdas پیشرفته
+- [ ] ۲۴ Closures و binding
+- [ ] ۲۵ curry و partial application
+- [ ] ۲۶ Enumerable module عمیق
+- [ ] ۲۷ map/select/reject/reduce الگوها
+- [ ] ۲۸ find/detect/any/all/none
+- [ ] ۲۹ group_by/partition/chunk_while
 - [ ] ۳۰ sort_by/min_by/max_by
-- [ ] ۳۱ zip/flatten/compact/uniq
-- [ ] ۳۲ each_with_index/object
+- [ ] ۳۱ zip/flatten/compact/uniq/tally
+- [ ] ۳۲ each_with_index/each_with_object
 - [ ] ۳۳ Lazy enumerators
-- [ ] ۳۴ fibers
-- [ ] ۳۵ مرور enumeration
+- [ ] ۳۴ fibers و generators
+- [ ] ۳۵ مرور enumeration + capstone
 
 ## فاز ۳ — OOP (۳۶–۵۵)
-- [ ] ۳۶ Classes
-- [ ] ۳۷ attr_*
-- [ ] ۳۸ initialize/new
-- [ ] ۳۹ Inheritance/super
-- [ ] ۴۰ Method lookup
-- [ ] ۴۱ Modules/include
-- [ ] ۴۲ extend/prepend
-- [ ] ۴۳ Mixins
-- [ ] ۴۴ Namespaces
-- [ ] ۴۵ Class vs instance methods
-- [ ] ۴۶ method_missing
-- [ ] ۴۷ define_method/send
-- [ ] ۴۸ Comparable
-- [ ] ۴۹ Enumerable پیاده‌سازی
+- [ ] ۳۶ Classes و objects
+- [ ] ۳۷ attr_accessor/reader/writer
+- [ ] ۳۸ initialize و new
+- [ ] ۳۹ Inheritance و super
+- [ ] ۴۰ Method lookup و ancestors
+- [ ] ۴۱ Modules و include
+- [ ] ۴۲ extend و prepend
+- [ ] ۴۳ Mixins و concerns
+- [ ] ۴۴ Namespaces و constants
+- [ ] ۴۵ Class methods vs instance methods
+- [ ] ۴۶ method_missing و respond_to?
+- [ ] ۴۷ define_method و send
+- [ ] ۴۸ Comparable و ==, <, >
+- [ ] ۴۹ Enumerable module پیاده‌سازی
 - [ ] ۵۰ Operator overloading
-- [ ] ۵۱ Singleton
-- [ ] ۵۲ Factory/Builder
-- [ ] ۵۳ Decorator/Adapter
-- [ ] ۵۴ Capstone: hierarchy
-- [ ] ۵۵ مرور OOP
+- [ ] ۵۱ Singleton pattern
+- [ ] ۵۲ Factory و Builder patterns
+- [ ] ۵۳ Decorator و Adapter patterns
+- [ ] ۵۴ Capstone: class hierarchy
+- [ ] ۵۵ مرور OOP و anti-patterns
 
-## فاز ۴ — Core و Stdlib (۵۶–۷۵)
-- [ ] ۵۶ IO
-- [ ] ۵۷ File
-- [ ] ۵۸ FileUtils
-- [ ] ۵۹ Dir/globbing
-- [ ] ۶۰ Time/Date
-- [ ] ۶۱ JSON
-- [ ] ۶۲ YAML
-- [ ] ۶۳ CSV
-- [ ] ۶۴ Regexp عمیق
-- [ ] ۶۵ String scanning
-- [ ] ۶۶ Marshal
-- [ ] ۶۷ Exception handling
-- [ ] ۶۸ Custom exceptions
-- [ ] ۶۹ raise/catch/throw
-- [ ] ۷۰ Benchmark
-- [ ] ۷۱ Debug
+## فاز ۴ — Core و Stdlib پیشرفته (۵۶–۷۵)
+- [ ] ۵۶ Time و Date/DateTime
+- [ ] ۵۷ String scanning و sub/gsub عمیق
+- [ ] ۵۶b Marshal و serialization *(ترتیب اصلاح شد)*
+- [ ] ۶۷ Exception handling عمیق (پیشرفته از جلسه ۱۶)
+- [ ] ۶۸ Custom exceptions پیشرفته
+- [ ] ۶۹ raise/catch/throw الگوها
+- [ ] ۷۰ Benchmark و profiling
+- [ ] ۷۱ Debug با byebug/pry
 - [ ] ۷۲ Capstone: config parser
 - [ ] ۷۳ Capstone: log analyzer
-- [ ] ۷۴ Capstone: CSV+JSON
+- [ ] ۷۴ Capstone: CSV + JSON processor
 - [ ] ۷۵ مرور stdlib
 
 ## فاز ۵ — اکوسیستم و تست (۷۶–۹۵)
-- [ ] ۷۶ Bundler
-- [ ] ۷۷ Gems
+- [ ] ۷۶ Bundler و Gemfile
+- [ ] ۷۷ Gems و rubygems
 - [ ] ۷۸ Minitest intro
 - [ ] ۷۹ Minitest assertions
-- [ ] ۸۰ Minitest mocks
+- [ ] ۸۰ Minitest mocks/stubs
 - [ ] ۸۱ RSpec intro
-- [ ] ۸۲ RSpec describe/context
+- [ ] ۸۲ RSpec describe/context/it
 - [ ] ۸۳ RSpec matchers
-- [ ] ۸۴ RSpec mocks
+- [ ] ۸۴ RSpec mocks/doubles
 - [ ] ۸۵ Sinatra intro
-- [ ] ۸۶ Sinatra routes
-- [ ] ۸۷ Rails intro
-- [ ] ۸۸ Rails models
-- [ ] ۸۹ Rails controllers
+- [ ] ۸۶ Sinatra routes و params
+- [ ] ۸۷ Rails intro (MVC)
+- [ ] ۸۸ Rails models و ActiveRecord
+- [ ] ۸۹ Rails controllers و views
 - [ ] ۹۰ Metaprogramming: define_method
 - [ ] ۹۱ Metaprogramming: method_missing
 - [ ] ۹۲ Metaprogramming: instance_eval
-- [ ] ۹۳ Performance
-- [ ] ۹۴ Capstone: CLI tool
+- [ ] ۹۳ Performance و optimization
+- [ ] ۹۴ Capstone: CLI tool با gems
 - [ ] ۹۵ مرور اکوسیستم
 
 ## فاز ۶ — پروژه‌های نهایی (۹۶–۱۱۰)
-- [ ] ۹۶ Task Manager CLI
-- [ ] ۹۷ Markdown→HTML
-- [ ] ۹۸ IRC bot
-- [ ] ۹۹ Static site generator
-- [ ] ۱۰۰ Game (terminal)
-- [ ] ۱۰۱ REST API (Sinatra)
-- [ ] ۱۰۲ Ruby gem structure
-- [ ] ۱۰۳ DSL builder
-- [ ] ۱۰۴ Parser generator
-- [ ] ۱۰۵ Redis client
-- [ ] ۱۰۶ WebSocket client
-- [ ] ۱۰۷ TUI (curses)
-- [ ] ۱۰۸ Game engine core
-- [ ] ۱۰۹ Task queue
-- [ ] ۱۱۰ Capstone: Personal Assistant
+- [ ] ۹۶ پروژه ۱: Task Manager CLI
+- [ ] ۹۷ پروژه ۲: Markdown→HTML converter
+- [ ] ۹۸ پروژه ۳: IRC bot
+- [ ] ۹۹ پروژه ۴: Static site generator
+- [ ] ۱۰۰ پروژه ۵: Game (terminal-based)
+- [ ] ۱۰۱ پروژه ۶: REST API با Sinatra
+- [ ] ۱۰۲ پروژه ۷: Ruby gem structure
+- [ ] ۱۰۳ پروژه ۸: DSL builder
+- [ ] ۱۰۴ پروژه ۹: Parser generator
+- [ ] ۱۰۵ پروژه ۱۰: Redis client (socket)
+- [ ] ۱۰۶ پروژه ۱۱: WebSocket client
+- [ ] ۱۰۷ پروژه ۱۲: TUI با curses
+- [ ] ۱۰۸ پروژه ۱۳: Game engine core
+- [ ] ۱۰۹ پروژه ۱۴: Distributed task queue
+- [ ] ۱۱۰ پروژه ۱۵: Capstone نهایی — Personal Assistant

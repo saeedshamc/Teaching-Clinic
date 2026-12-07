@@ -28,26 +28,26 @@ session-XX-name/
 | ۲ | نصب Ruby (Windows/Linux/Mac) |
 | ۳ | اولین اسکریپت و irb |
 
-### فاز ۱ — مبانی (جلسات ۴–۲۰، ۱۷ جلسه)
+### فاز ۱ — مبانی و Core (جلسات ۴–۲۰، ۱۷ جلسه)
 | جلسه | موضوع |
 |---|---|
-| ۴ | Types: nil, true/false, Integer, Float |
+| ۴ | Types: nil, true/false, Integer, Float, String, Symbol, Array, Hash, Range |
 | ۵ | Strings و interpolation |
 | ۶ | Symbols و frozen |
-| ۷ | Numbers و operators |
-| ۸ | Conditionals: if, unless, case, ternary |
-| ۹ | Loops: while, until, times, upto |
-| ۱۰ | Arrays — ایجاد و دسترسی |
-| ۱۱ | Arrays — متدها و iteration |
-| ۱۲ | Hashes — ایجاد و دسترسی |
-| ۱۳ | Hashes — متدها و iteration |
-| ۱۴ | Ranges و flip-flop |
-| ۱۵ | Methods — تعریف و فراخوانی |
-| ۱۶ | Methods — default args, splat, kwargs |
-| ۱۷ | Blocks مقدماتی |
-| ۱۸ | each, map, select, reject |
-| ۱۹ | Array/Hash methods عمیق |
-| ۲۰ | مرور مبانی + capstone کوچک |
+| ۷ | Arrays — ایجاد و دسترسی |
+| ۸ | Hashes — ایجاد و دسترسی |
+| ۹ | Ranges — inclusive/exclusive/endless |
+| ۱۰ | Conditionals: if, unless, case, ternary |
+| ۱۱ | Loops: while, until, times, upto, step |
+| ۱۲ | Methods — تعریف و فراخوانی |
+| ۱۳ | Procs و Lambdas |
+| ۱۴ | Blocks — yield، &block، custom iterators |
+| ۱۵ | Enumerables — include Enumerable |
+| ۱۶ | Exceptions — raise/rescue/ensure |
+| ۱۷ | Regex — match، capture، lookahead |
+| ۱۸ | IO — File، Dir، STDIN/OUT/ERR |
+| ۱۹ | JSON، YAML، CSV |
+| ۲۰ | مرور فاز ۱ + capstone (Task Manager CLI) |
 
 ### فاز ۲ — Blocks و Enumerable (جلسات ۲۱–۳۵، ۱۵ جلسه)
 | جلسه | موضوع |
@@ -92,28 +92,29 @@ session-XX-name/
 | ۵۴ | Capstone: class hierarchy |
 | ۵۵ | مرور OOP و anti-patterns |
 
-### فاز ۴ — Core و Stdlib (جلسات ۵۶–۷۵، ۲۰ جلسه)
+### فاز ۴ — Core و Stdlib پیشرفته (جلسات ۵۶–۷۵، ۲۰ جلسه)
+*توجه: IO، File، JSON، YAML، CSV، Regex و Exceptions مقدماتی در جلسات ۱۶–۱۹ پوشش داده شدند.*
 | جلسه | موضوع |
 |---|---|
-| ۵۶ | IO و puts/print/gets |
-| ۵۷ | File read/write |
-| ۵۸ | FileUtils و directories |
-| ۵۹ | Dir و globbing |
-| ۶۰ | Time و Date/DateTime |
-| ۶۱ | JSON parse/generate |
-| ۶۲ | YAML |
-| ۶۳ | CSV |
-| ۶۴ | Regexp عمیق |
-| ۶۵ | String scanning و sub/gsub |
-| ۶۶ | Marshal و serialization |
-| ۶۷ | Exception handling عمیق |
-| ۶۸ | Custom exceptions |
-| ۶۹ | raise, catch/throw |
-| ۷۰ | Benchmark و profiling |
-| ۷۱ | Debug با byebug/pry |
-| ۷۲ | Capstone: config parser |
-| ۷۳ | Capstone: log analyzer |
-| ۷۴ | Capstone: CSV + JSON processor |
+| ۵۶ | Time و Date/DateTime |
+| ۵۷ | String scanning و sub/gsub عمیق |
+| ۵۸ | Marshal و serialization |
+| ۵۹ | Exception handling عمیق و error patterns |
+| ۶۰ | Custom exceptions پیشرفته |
+| ۶۱ | raise, catch/throw الگوها |
+| ۶۲ | Benchmark و profiling |
+| ۶۳ | Debug با byebug/pry |
+| ۶۴ | FileUtils و directories عمیق |
+| ۶۵ | Dir و globbing عمیق |
+| ۶۶ | ENV و ARGV و CLI args |
+| ۶۷ | Logger و logging |
+| ۶۸ | Capstone: config parser |
+| ۶۹ | Capstone: log analyzer |
+| ۷۰ | Capstone: CSV + JSON processor |
+| ۷۱ | Capstone: URL shortener backend |
+| ۷۲ | Capstone: markdown parser |
+| ۷۳ | Capstone: JSONPath/query |
+| ۷۴ | Capstone: mini ORM |
 | ۷۵ | مرور stdlib |
 
 ### فاز ۵ — اکوسیستم و تست (جلسات ۷۶–۹۵، ۲۰ جلسه)
