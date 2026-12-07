@@ -68,6 +68,30 @@ cleanup:
 - `break`: خروج از حلقه/switch. `continue`: رد شدن به تکرار بعدی.
 - `goto`: ابزار قدرتمند اما خطرناک؛ فقط برای موارد خاص.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس). برای مثال‌های تعاملی، ورودی نمونه به برنامه داده شده است.
+
+### `examples/01_break_continue.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_break_continue.c -o demo && ./demo
+
+اعداد فرد ۱ تا ۱۰: 1 3 5 7 9
+تا ۵ ادامه: 0 1 2 3 4
+اولین مضرب ۷: 7
+```
+
+### `examples/02_goto_cleanup.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_goto_cleanup.c -o demo && ./demo
+
+پیدا شد: i=0, j=7
+پایان برنامه
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
