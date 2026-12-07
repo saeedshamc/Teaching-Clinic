@@ -65,12 +65,12 @@ app:registerPlugin({
       ctx.db.tables[name] = true
       ctx.db.data[name] = {}
     end
-    ctx.db.insert = function(table, row)
-      table.insert(ctx.db.data[table], row)
-      return #ctx.db.data[table]
+    ctx.db.insert = function(tbl, row)
+      table.insert(ctx.db.data[tbl], row)
+      return #ctx.db.data[tbl]
     end
-    ctx.db.findAll = function(table)
-      return ctx.db.data[table] or {}
+    ctx.db.findAll = function(tbl)
+      return ctx.db.data[tbl] or {}
     end
     print("database plugin initialized")
   end,
