@@ -73,6 +73,37 @@ perm ^= EXEC;                  // تغییر (toggle)
 - الگوی پرچم: ست (|=)، پاک (&=~)، تغییر (^=)، بررسی (&).
 - `&&` منطقی است، `&` بیتی!
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0، لینوکس).
+
+### `examples/01_bitwise_ops.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/01_bitwise_ops.c -o demo && ./demo 
+
+a & b  = 8
+a | b  = 14
+a ^ b  = 6
+~a     = 4294967285
+5 << 3 = 40 (ضرب در ۸)
+40 >> 2 = 10 (تقسیم بر ۴)
+بیت دوم ست است؟ 0
+```
+
+### `examples/02_flags.c`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic examples/02_flags.c -o demo && ./demo 
+
+مجوز اولیه: 3 (READ|WRITE)
+مجوز خواندن دارد.
+بعد از پاک کردن WRITE: 1
+بعد از toggle EXEC: 5
+ارزش نهایی: 5
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
