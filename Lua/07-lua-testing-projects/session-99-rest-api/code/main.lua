@@ -46,7 +46,7 @@ local requests = {
 for _, req in ipairs(requests) do
   print("\n" .. req.method .. " " .. req.path)
   if req.body then
-    print("  body: " .. api:encodeJSON(req.body))
+    print("  body: " .. encodeJSON(req.body))
   end
   
   local response = router:handle(req)
