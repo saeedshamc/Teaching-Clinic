@@ -92,6 +92,43 @@ CFLAGS = -Wall -Wextra -g   # پرچم‌های کامپایل
 - سه بخش هر قانون: هدف، وابستگی، recipe (با Tab).
 - متغیرها و pattern rules کد را تمیز نگه می‌دارند.
 
+## خروجی اجرای مثال‌ها
+
+خروجی زیر از اجرای واقعی روی همین سیستم گرفته شده است (gcc 15.2.0 و make، لینوکس).
+
+### `$ make` در پوشهٔ `examples/`
+
+```text
+gcc -Wall -Wextra -g -c 01_simple_make.c -o 01_simple_make.o
+gcc -Wall -Wextra -g -o simple_make 01_simple_make.o
+```
+
+### `examples/01_simple_make.c` (ساخته‌شده با make)
+
+```text
+$ make && ./simple_make
+
+1! = 1
+2! = 2
+3! = 6
+4! = 24
+5! = 120
+6! = 720
+7! = 5040
+```
+
+### `examples/02_multi_file/`
+
+```text
+$ gcc -std=c17 -Wall -Wextra -Wpedantic 02_multi_file/main.c 02_multi_file/utils.c -o multi && ./multi
+
+12 + 8 = 20
+12 - 8 = 4
+12 * 8 = 96
+12 / 8 = 1
+```
+
+
 ## تمرین‌ها
 
 ### تمرین ۱ (ساده)
