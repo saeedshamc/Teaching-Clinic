@@ -1,0 +1,15 @@
+<h1>All Posts</h1>
+<% flash.each do |type, message| %>
+  <div class="flash flash-<%= type %>"><%= message %></div>
+<% end %>
+
+<% @posts.each do |post| %>
+  <div class="post-card">
+    <h2><%= link_to post.title, post %></h2>
+    <p><%= post_excerpt(post) %></p>
+    <%= post_status_badge(post) %>
+    <small>Created: <%= post.created_at.strftime("%Y-%m-%d") %></small>
+  </div>
+<% end %>
+
+<%= link_to "New Post", new_post_path, class: "btn" %>

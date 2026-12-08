@@ -1,0 +1,11 @@
+<h1>Blog Posts</h1>
+<% flash.each do |type, msg| %>
+  <div class="flash <%= type %>"><%= msg %></div>
+<% end %>
+<% @posts.each do |post| %>
+  <div class="post">
+    <h2><%= link_to post.title, post %></h2>
+    <p>by <%= post.user.name %> — <%= post.comments.size %> comments</p>
+  </div>
+<% end %>
+<%= link_to "New Post", new_post_path %>

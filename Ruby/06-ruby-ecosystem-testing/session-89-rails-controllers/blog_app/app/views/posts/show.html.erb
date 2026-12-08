@@ -1,0 +1,15 @@
+<h1><%= @post.title %></h1>
+<p>by <%= @post.user.name %></p>
+<div><%= simple_format(@post.body) %></div>
+
+<h3>Comments</h3>
+<% @comments.each do |comment| %>
+  <div class="comment">
+    <strong><%= comment.user.name %></strong>: <%= comment.body %>
+  </div>
+<% end %>
+
+<%= form_with model: [@post, Comment.new] do |f| %>
+  <%= f.text_area :body %>
+  <%= f.submit "Add Comment" %>
+<% end %>
