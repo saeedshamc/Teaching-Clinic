@@ -78,32 +78,32 @@
 - [x] ۷۵ مرور stdlib
 
 ## فاز ۵ — اکوسیستم و تست (۷۶–۹۵)
-- [ ] ۷۶ Bundler و Gemfile
-- [ ] ۷۷ Gems و rubygems
-- [ ] ۷۸ Minitest intro
-- [ ] ۷۹ Minitest assertions
-- [ ] ۸۰ Minitest mocks/stubs
-- [ ] ۸۱ RSpec intro
-- [ ] ۸۲ RSpec describe/context/it
-- [ ] ۸۳ RSpec matchers
-- [ ] ۸۴ RSpec mocks/doubles
-- [ ] ۸۵ Sinatra intro
-- [ ] ۸۶ Sinatra routes و params
-- [ ] ۸۷ Rails intro (MVC)
-- [ ] ۸۸ Rails models و ActiveRecord
-- [ ] ۸۹ Rails controllers و views
-- [ ] ۹۰ Metaprogramming: define_method
-- [ ] ۹۱ Metaprogramming: method_missing
-- [ ] ۹۲ Metaprogramming: instance_eval
-- [ ] ۹۳ Performance و optimization
-- [ ] ۹۴ Capstone: CLI tool با gems
-- [ ] ۹۵ مرور اکوسیستم
+- [x] ۷۶ Bundler و Gemfile
+- [x] ۷۷ Gems و rubygems
+- [x] ۷۸ Minitest intro
+- [x] ۷۹ Minitest assertions
+- [x] ۸۰ Minitest mocks/stubs
+- [x] ۸۱ RSpec intro
+- [x] ۸۲ RSpec describe/context/it
+- [x] ۸۳ RSpec matchers
+- [x] ۸۴ RSpec mocks/doubles
+- [x] ۸۵ Sinatra intro
+- [x] ۸۶ Sinatra routes و params
+- [x] ۸۷ Rails intro (MVC)
+- [x] ۸۸ Rails models و ActiveRecord
+- [x] ۸۹ Rails controllers و views
+- [x] ۹۰ Metaprogramming: define_method
+- [x] ۹۱ Metaprogramming: method_missing
+- [x] ۹۲ Metaprogramming: instance_eval
+- [x] ۹۳ Performance و optimization
+- [x] ۹۴ Capstone: CLI tool با gems
+- [x] ۹۵ مرور اکوسیستم
 
 ## فاز ۶ — پروژه‌های نهایی (۹۶–۱۱۰)
-- [ ] ۹۶ پروژه ۱: Task Manager CLI
-- [ ] ۹۷ پروژه ۲: Markdown→HTML converter
-- [ ] ۹۸ پروژه ۳: IRC bot
-- [ ] ۹۹ پروژه ۴: Static site generator
+- [x] ۹۶ پروژه ۱: Task Manager CLI
+- [x] ۹۷ پروژه ۲: Markdown→HTML converter
+- [x] ۹۸ پروژه ۳: IRC bot
+- [x] ۹۹ پروژه ۴: Static site generator
 - [ ] ۱۰۰ پروژه ۵: Game (terminal-based)
 - [ ] ۱۰۱ پروژه ۶: REST API با Sinatra
 - [ ] ۱۰۲ پروژه ۷: Ruby gem structure
