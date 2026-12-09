@@ -26,7 +26,7 @@
 - [x] ۲۱ invoke/handle
 - [x] ۲۲ IPC تایپ‌دار
 - [x] ۲۳ MessagePort و MessageChannel
-- [ ] ۲۴ امنیت IPC + Capstone
+- [x] ۲۴ امنیت IPC + Capstone
 
 ## فاز ۳ — رابط کاربری رندرر (۲۵–۳۲)
 - [ ] ۲۵ HTML/CSS در رندرر
