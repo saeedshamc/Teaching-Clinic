@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Deep Link</title>
+<style>body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;text-align:center}.card{background:#313244;padding:20px;border-radius:12px;max-width:600px;margin:20px auto}#log{font-family:monospace;font-size:.85rem;text-align:left;max-height:300px;overflow-y:auto;background:#1e1e2e;padding:15px;border-radius:8px;margin-top:15px}code{background:#45475a;padding:2px 6px;border-radius:4px}</style>
+</head><body>
+<h1>🔗 Deep Link Demo</h1>
+<div class="card">
+  <p>برای تست، این URL را در browser یا terminal باز کنید:</p>
+  <p><code>myapp://open/file?path=test.txt&action=view</code></p>
+  <p style="color:#6c7086;font-size:.85rem;margin-top:10px">یا: <code>myapp://settings?tab=general</code></p>
+</div>
+<div class="card"><h3>Received Links</h3><div id="log">Waiting...</div></div>
+<script>
+const log=document.getElementById('log');
+function add(d){
+  log.innerHTML=`<div style="margin-bottom:10px;padding:8px;background:#313244;border-radius:6px"><b>Action:</b> ${d.action}<br><b>Params:</b> ${JSON.stringify(d.params)}<br><b>URL:</b> ${d.url}<br><b>Time:</b> ${new Date(d.ts).toLocaleTimeString()}</div>`+log.innerHTML;
+}
+window.deeplink.onReceived(add);
+window.deeplink.getPending().then(links=>links.forEach(add));
+</script>
+</body></html>

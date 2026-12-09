@@ -47,7 +47,7 @@
 - [x] ۳۸ Global Shortcut
 - [x] ۳۹ Drag & Drop فایل
 - [x] ۴۰ shell و Utility
-- [ ] ۴۱ Protocol و Deep Link
+- [x] ۴۱ Protocol و Deep Link
 - [ ] ۴۲ مدیریت چند پنجره
 
 ## فاز ۵ — ذخیره‌سازی و شبکه (۴۳–۵۳)
