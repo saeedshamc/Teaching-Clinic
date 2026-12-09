@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Contacts</title>
+<style>body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;text-align:center}.card{background:#313244;padding:20px;border-radius:12px;max-width:700px;margin:20px auto}input{width:100%;padding:10px;border-radius:8px;border:1px solid #45475a;background:#1e1e2e;color:#cdd6f4;margin:5px 0;box-sizing:border-box}button{background:#89b4fa;border:none;padding:10px 20px;border-radius:8px;margin:4px;cursor:pointer;font-weight:600}.btn-sec{background:#45475a;color:#cdd6f4}table{width:100%;border-collapse:collapse;font-size:.85rem}th,td{padding:10px;text-align:left;border-bottom:1px solid #45475a}th{color:#6c7086}#search{margin-bottom:15px}</style>
+</head><body>
+<h1>👥 Contacts (SQLite)</h1>
+<div class="card">
+  <input id="search" placeholder="Search..." oninput="search()">
+  <table><thead><tr><th>Name</th><th>Email</th><th>Phone</th><th></th></tr></thead><tbody id="list"></tbody></table>
+</div>
+<div class="card">
+  <h3>Add Contact</h3>
+  <input id="name" placeholder="Name"><input id="email" placeholder="Email"><input id="phone" placeholder="Phone">
+  <button onclick="add()">Add</button>
+</div>
+<script>
+async function load(){
+  const contacts=await window.db.list();
+  render(contacts);
+}
+function render(contacts){
+  document.getElementById('list').innerHTML=contacts.map(c=>`<tr><td>${c.name}</td><td>${c.email||''}</td><td>${c.phone||''}</td><td><button class="btn-sec" onclick="del(${c.id})">✕</button></td></tr>`).join('');
+}
+async function add(){
+  const name=document.getElementById('name').value;
+  if(!name)return;
+  await window.db.insert({name,email:document.getElementById('email').value,phone:document.getElementById('phone').value});
+  document.getElementById('name').value='';document.getElementById('email').value='';document.getElementById('phone').value='';
+  load();
+}
+async function del(id){await window.db.del(id);load();}
+async function search(){
+  const q=document.getElementById('search').value;
+  if(q.length>1){render(await window.db.search(q));}else{load();}
+}
+load();
+</script>
+</body></html>
