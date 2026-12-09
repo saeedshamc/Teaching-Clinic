@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Window Manager</title>
+<style>body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;text-align:center}.card{background:#313244;padding:20px;border-radius:12px;max-width:600px;margin:20px auto}button{background:#89b4fa;border:none;padding:10px 20px;border-radius:8px;margin:4px;cursor:pointer;font-weight:600}.btn-sec{background:#45475a;color:#cdd6f4}input{padding:10px;border-radius:8px;border:1px solid #45475a;background:#1e1e2e;color:#cdd6f4;margin:4px}#win-list{font-family:monospace;font-size:.85rem;text-align:left;max-height:200px;overflow-y:auto;background:#1e1e2e;padding:15px;border-radius:8px;margin-top:10px}#log{font-family:monospace;font-size:.8rem;text-align:left;max-height:120px;overflow-y:auto;background:#1e1e2e;padding:10px;border-radius:8px;margin-top:10px}</style>
+</head><body>
+<h1>🪟 Window Manager</h1>
+<div class="card">
+  <input id="win-id" placeholder="Window ID" value="win1">
+  <input id="win-title" placeholder="Title" value="New Window">
+  <button onclick="create()">Create Window</button>
+  <button class="btn-sec" onclick="broadcast()">Broadcast Message</button>
+</div>
+<div class="card"><h3>Windows</h3><div id="win-list"></div></div>
+<div class="card"><h3>Log</h3><div id="log"></div></div>
+<script>
+const params=new URLSearchParams(location.search);
+const myId=params.get('id')||'main';
+function log(t){document.getElementById('log').innerHTML=`<div>[${new Date().toLocaleTimeString()}] ${t}</div>`+document.getElementById('log').innerHTML;}
+async function create(){
+  const id=document.getElementById('win-id').value;
+  const title=document.getElementById('win-title').value;
+  await window.wm.create(id,{title});
+  setTimeout(refresh,500);
+}
+async function broadcast(){
+  await window.wm.broadcast('wm:message',{from:myId,text:'Hello from '+myId,ts:Date.now()});
+  log('Broadcast sent');
+}
+async function refresh(){
+  const list=await window.wm.list();
+  document.getElementById('win-list').innerHTML=list.map(w=>`<div>#${w.id}: ${w.title} ${w.focuse

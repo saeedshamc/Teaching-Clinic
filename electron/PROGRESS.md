@@ -48,7 +48,7 @@
 - [x] ۳۹ Drag & Drop فایل
 - [x] ۴۰ shell و Utility
 - [x] ۴۱ Protocol و Deep Link
-- [ ] ۴۲ مدیریت چند پنجره
+- [x] ۴۲ مدیریت چند پنجره
 
 ## فاز ۵ — ذخیره‌سازی و شبکه (۴۳–۵۳)
 - [ ] ۴۳ electron-store
