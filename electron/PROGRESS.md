@@ -4,7 +4,7 @@
 - [x] ۱ Electron چیست + نصب Node.js
 - [x] ۲ VS Code + Electron Forge + اولین پروژه
 - [x] ۳ Git و GitHub
-- [ ] ۴ JavaScript مدرن
+- [x] ۴ JavaScript مدرن
 - [ ] ۵ TypeScript
 - [ ] ۶ Async/Await و Promises
 - [ ] ۷ npm و package.json

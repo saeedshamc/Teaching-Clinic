@@ -1,0 +1,9 @@
+{
+  "name": "session-04-js-modern",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/modern.js",
+    "modules": "node src/app.mjs"
+  }
+}
