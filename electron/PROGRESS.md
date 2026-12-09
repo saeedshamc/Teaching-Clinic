@@ -57,7 +57,7 @@
 - [x] ۴۶ فایل و safeStorage
 - [x] ۴۷ JSON/Config storage
 - [x] ۴۸ مرور Storage + Capstone
-- [ ] ۴۹ fetch و net module
+- [x] ۴۹ fetch و net module
 - [ ] ۵۰ WebSocket client
 - [ ] ۵۱ سرور محلی (Express)
 - [ ] ۵۲ REST و Offline

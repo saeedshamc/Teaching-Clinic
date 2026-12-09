@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Fetch & Net</title>
+<style>body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;text-align:center}.card{background:#313244;padding:20px;border-radius:12px;max-width:700px;margin:20px auto}input{width:100%;padding:10px;border-radius:8px;border:1px solid #45475a;background:#1e1e2e;color:#cdd6f4;margin:5px 0;box-sizing:border-box}button{background:#89b4fa;border:none;padding:10px 20px;border-radius:8px;margin:4px;cursor:pointer;font-weight:600}.btn-sec{background:#45475a;color:#cdd6f4}pre{background:#1e1e2e;padding:15px;border-radius:8px;overflow-x:auto;font-size:.8rem;text-align:left;max-height:300px;overflow-y:auto}</style>
+</head><body>
+<h1>🌐 Fetch & Net Module</h1>
+<div class="card">
+  <input id="url" placeholder="https://api.example.com/data" value="https://jsonplaceholder.typicode.com/todos/1">
+  <button onclick="fetchViaMain()">Fetch via Main (net)</button>
+  <button class="btn-sec" onclick="fetchViaRenderer()">Fetch via Renderer</button>
+  <button class="btn-sec" onclick="getJoke()">Random Joke</button>
+</div>
+<div class="card"><h3>Response</h3><pre id="output">Click a button...</pre></div>
+<script>
+function show(data){document.getElementById('output').textContent=typeof data==='string'?data:JSON.stringify(data,null,2);}
+async function fetchViaMain(){
+  const url=document.getElementById('url').value;
+  show('Loading via net.fetch...');
+  const r=await window.api.get(url);
+  show(r.ok?r.data:{error:r.error});
+}
+async function fetchViaRenderer(){
+  const url=document.getElementById('url').value;
+  show('Loading via renderer fetch...');
+  try{
+    const res=await fetch(url);
+    const data=await res.json();
+    show(data);
+  }catch(e){show('CORS or network error: '+e.message);}
+}
+async function getJoke(){
+  show('Loading joke...');
+  const joke=await window.api.joke();
+  show(joke);
+}
+</script>
+</body></html>
