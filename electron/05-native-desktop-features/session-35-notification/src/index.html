@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Notifications</title>
+<style>body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;text-align:center}.card{background:#313244;padding:20px;border-radius:12px;max-width:500px;margin:20px auto}input,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #45475a;background:#1e1e2e;color:#cdd6f4;margin:5px 0;box-sizing:border-box}button{background:#89b4fa;border:none;padding:10px 20px;border-radius:8px;margin:4px;cursor:pointer;font-weight:600}.btn-sec{background:#45475a;color:#cdd6f4}</style>
+</head><body>
+<h1>🔔 Notifications</h1>
+<div class="card">
+  <input id="title" placeholder="Title"><textarea id="body" placeholder="Body" rows="2"></textarea>
+  <button onclick="sendMain()">Send via Main Process</button>
+  <button class="btn-sec" onclick="sendRenderer()">Send via Web API</button>
+  <p id="status" style="margin-top:10px;color:#a6e3a1"></p>
+</div>
+<script>
+async function sendMain(){
+  const t=document.getElementById('title').value||'Test',b=document.getElementById('body').value||'Hello';
+  const ok=await window.notify.send(t,b);
+  document.getElementById('status').textContent=ok?'Sent via main':'Not supported';
+}
+function sendRenderer(){
+  if('Notification' in window){
+    const n=new Notification(document.getElementById('title').value||'Test',{body:document.getElementById('body').value||'Hello'});
+    n.onclick=()=>window.focus();
+  }
+}
+window.notify.isSupported().then(s=>{if(!s)document.getElementById('status').textContent='Notifications not supported on this platform';});
+</script>
+</body></html>

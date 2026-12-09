@@ -41,7 +41,7 @@
 ## فاز ۴ — قابلیت‌های بومی دسکتاپ (۳۳–۴۲)
 - [x] ۳۳ Menu
 - [x] ۳۴ Tray
-- [ ] ۳۵ Notification
+- [x] ۳۵ Notification
 - [ ] ۳۶ Dialog
 - [ ] ۳۷ Clipboard
 - [ ] ۳۸ Global Shortcut
