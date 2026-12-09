@@ -50,7 +50,7 @@
 - [x] ۴۱ Protocol و Deep Link
 - [x] ۴۲ مدیریت چند پنجره
 
-## فاز ۵ — ذخیره‌سازی و شبکه (۴۳–۵۳)
+## فاز ۵ ✅ — ذخیره‌سازی و شبکه (۴۳–۵۳)
 - [x] ۴۳ electron-store
 - [x] ۴۴ SQLite با better-sqlite3
 - [x] ۴۵ IndexedDB در رندرر
