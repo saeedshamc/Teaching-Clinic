@@ -66,7 +66,7 @@
 ## فاز ۶ — ماژول‌های بومی و امنیت (۵۴–۶۷)
 - [x] ۵۴ child_process
 - [x] ۵۵ Worker Threads
-- [ ] ۵۶ utilityProcess
+- [x] ۵۶ utilityProcess
 - [ ] ۵۷ Native Addons N-API
 - [ ] ۵۸ Sidecar با Python
 - [ ] ۵۹ Sidecar با Go/Rust + SerialPort

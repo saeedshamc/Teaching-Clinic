@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Utility Process</title>
+<style>body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;text-align:center}.card{background:#313244;padding:20px;border-radius:12px;max-width:700px;margin:20px auto}button{background:#89b4fa;border:none;padding:10px 20px;border-radius:8px;margin:4px;cursor:pointer;font-weight:600}.btn-sec{background:#45475a;color:#cdd6f4}#log{font-family:monospace;font-size:.8rem;text-align:left;max-height:250px;overflow-y:auto;background:#1e1e2e;padding:10px;border-radius:8px;margin-top:10px}</style>
+</head><body>
+<h1>🔧 Utility Process</h1>
+<div class="card">
+  <button onclick="createUtil()">+ Create Utility</button>
+  <button class="btn-sec" onclick="processAll()">Process All (1M pixels)</button>
+</div>
+<div class="card"><div id="utils"></div></div>
+<div class="card"><h3>Log</h3><div id="log"></div></div>
+<script>
+let utils=[];
+const log=document.getElementById('log');
+function addLog(t){log.innerHTML=`<div>[${new Date().toLocaleTimeString()}] ${t}</div>`+log.innerHTML;}
+async function createUtil(){
+  const r=await window.utility.create();
+  utils.push(r.id);
+  render();
+  addLog('Utility '+r.id+' created (PID: '+r.pid+')');
+}
+function render(){
+  document.getElementById('utils').innerHTML=utils.map(id=>`<div>Utility #${id} <button class="btn-sec" onclick="process(${id})">Process</button> <button class="btn-sec" onclick="kill(${id})">Kill</button></div>`).join('')||'No utilities';
+}
+async function process(id){
+  const data=new Uint8Array(1000000).map((_,i)=>i%256);
+  await window.utility.process(id,[...data]);
+  addLog('Process sent to utility '+id);
+}
+async function processAll(){for(const id of utils)await process(id);}
+async function kill(id){await window.utility.kill(id);utils=utils.filter(u=>u!==id);render();addLog('Utility '+id+' killed');}
+window.utility.onMessage(d=>{if(d.type==='result')addLog(`Utility ${d.id}: ${d.pixels} pixels, checksum ${d.checksum} (${d.duration}ms)`);else addLog(`Utility ${d.id}: ${JSON.stringify(d)}`);});
+window.utility.onExit(d=>addLog(`Utility ${d.id} exited: ${d.code}`));
+</script>
+</body></html>
