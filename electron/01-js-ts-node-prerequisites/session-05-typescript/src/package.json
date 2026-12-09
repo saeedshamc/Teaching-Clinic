@@ -1,0 +1,10 @@
+{
+  "name": "session-05-typescript",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "types": "node src/types.ts",
+    "generics": "node src/generics.ts",
+    "narrowing": "node src/narrowing.ts"
+  }
+}

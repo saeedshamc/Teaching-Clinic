@@ -5,7 +5,7 @@
 - [x] ۲ VS Code + Electron Forge + اولین پروژه
 - [x] ۳ Git و GitHub
 - [x] ۴ JavaScript مدرن
-- [ ] ۵ TypeScript
+- [x] ۵ TypeScript
 - [ ] ۶ Async/Await و Promises
 - [ ] ۷ npm و package.json
 - [ ] ۸ Node.js: fs، path، process
