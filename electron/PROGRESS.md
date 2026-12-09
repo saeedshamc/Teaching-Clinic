@@ -53,7 +53,7 @@
 ## فاز ۵ — ذخیره‌سازی و شبکه (۴۳–۵۳)
 - [x] ۴۳ electron-store
 - [x] ۴۴ SQLite با better-sqlite3
-- [ ] ۴۵ IndexedDB در رندرر
+- [x] ۴۵ IndexedDB در رندرر
 - [ ] ۴۶ فایل و safeStorage
 - [ ] ۴۷ JSON/Config storage
 - [ ] ۴۸ مرور Storage + Capstone
