@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Menu Demo</title>
+<style>body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;text-align:center}.card{background:#313244;padding:20px;border-radius:12px;max-width:500px;margin:20px auto}button{background:#89b4fa;border:none;padding:10px 20px;border-radius:8px;margin:4px;cursor:pointer;font-weight:600}</style>
+</head><body>
+<h1>📋 Menu Demo</h1>
+<div class="card">
+  <p>از منوی بالا استفاده کنید:</p>
+  <ul style="text-align:right;margin-top:15px">
+    <li><b>File → New Window</b> (Ctrl+N)</li>
+    <li><b>File → Save</b> (Ctrl+S) — رویداد به renderer می‌فرستد</li>
+    <li><b>Edit</b> — roles استاندارد</li>
+    <li><b>View → Toggle DevTools</b> (F12)</li>
+  </ul>
+  <p id="saved" style="color:#a6e3a1;margin-top:15px"></p>
+</div>
+<script>
+window.menu.onSave(() => {
+  document.getElementById('saved').textContent = '✓ Save triggered at ' + new Date().toLocaleTimeString();
+});
+</script>
+</body></html>
