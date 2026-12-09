@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head><meta charset="UTF-8"><title>Theme System</title>
+<style>
+  :root {
+    --bg: #ffffff; --surface: #f8f9fa; --fg: #1a1a2e; --muted: #6c757d;
+    --accent: #89b4fa; --border: #e9ecef;
+  }
+  .dark {
+    --bg: #1e1e2e; --surface: #313244; --fg: #cdd6f4; --muted: #6c7086;
+    --accent: #89b4fa; --border: #45475a;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: system-ui; background: var(--bg); color: var(--fg); padding: 30px; transition: all .3s; }
+  .container { max-width: 700px; margin: auto; }
+  h1 { margin-bottom: 24px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 24px; margin-bottom: 16px; }
+  .btn-group { display: flex; gap: 8px; margin-top: 12px; }
+  button { padding: 10px 20px; border: none; border-radius: 8px; cursor: pointer; font-weight: 600; }
+  .btn-primary { background: var(--accent); color: var(--bg); }
+  .btn-secondary { background: var(--surface); color: var(--fg); border: 1px solid var(--border); }
+  .btn.active { outline: 2px solid var(--accent); }
+  .color-picker { display: flex; gap: 8px; margin-top: 12px; }
+  .swatch { width: 36px; height: 36px; border-radius: 8px; cursor: pointer; border: 2px solid transparent; }
+  .swatch.active { border-color: var(--fg); }
+  label { font-size: .85rem; color: var(--muted); display: block; margin-bottom: 8px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>🎨 Theme System</h1>
+  <div class="card">
+    <label>Theme Mode</label>
+    <div class="btn-group">
+      <button class="btn-secondary" data-mode="system" onclick="setTheme('system')">System</button>
+      <button class="btn-secondary" data-mode="light" onclick="setTheme('light')">Light</button>
+      <button class="btn-secondary" data-mode="dark" onclick="setTheme('dark')">Dark</button>
+    </div>
+  </div>
+  <div class="card">
+    <label>Accent Color</label>
+    <div class="color-picker">
+      <div class="swatch" style="background:#89b4fa" onclick="setAccent('#89b4fa')"></div>
+      <div class="swatch" style="background:#a6e3a1" onclick="setAccent('#a6e3a1')"></div>
+      <div class="swatch" style="background:#f9e2af" onclick="setAccent('#f9e2af')"></div>
+      <div class="swatch" style="background:#f38ba8" onclick="setAccent('#f38ba8')"></div>
+      <div class="swatch" style="background:#cba6f7" onclick="setAccent('#cba6f7')"></div>
+    </div>
+  </div>
+  <div class="card">
+    <h3>Preview</h3>
+    <p style="margin: 12px 0; color: var(--muted)">This card uses CSS variables that change with theme.</p>
+    <button class="btn-primary">Primary Button</button>
+    <button class="btn-secondary" style="margin-left:8px">Secondary</button>
+  </div>
+</div>
+<script>
+async function init() {
+  const t = await window.theme.get();
+  applyTheme(t.isDark);
+  document.querySelectorAll("[data-mode]").forEach(b => {
+    b.classList.toggle("active", b.dataset.mode === t.mode);
+  });
+  document.querySelectorAll(".swatch").forEach(s => {
+    s.classList.toggle("active", s.style.background.includes(t.accent.slice(1)));
+  });
+}
+function applyTheme(isDark) {
+  document.documentElement.classList.toggle("dark", isDark);
+}
+async function setTheme(mode) {
+  await window.theme.set(mode);
+  const t = await window.theme.get();
+  applyTheme(t.isDark);
+  document.querySelectorAll("[data-mode]").forEach(b => b.classList.toggle("active", b.dataset.mode === mode));
+}
+async function setAccent(color) {
+  await window.theme.setAccent(color);
+  document.documentElement.style.setProperty("--accent", color);
+}
+window.theme.onUpdate(applyTheme);
+init();
+</script>
+</body>
+</html>

@@ -34,7 +34,7 @@
 - [x] ۲۷ React در Electron
 - [x] ۲۸ Vue در Electron
 - [x] ۲۹ Tailwind CSS
-- [ ] ۳۰ Dark Mode و Theme
+- [x] ۳۰ Dark Mode و Theme
 - [ ] ۳۱ Frameless Window و Titlebar
 - [ ] ۳۲ RTL و رابط فارسی + مرور
 
