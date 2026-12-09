@@ -31,7 +31,7 @@
 
 ## فاز ۳ — Lookaround، Flagها، یونیکد و موتورها (۱۲ جلسه)
 
-- [ ] session-22 — lookahead
+- [x] session-22 — lookahead
 - [ ] session-23 — lookbehind
 - [ ] session-24 — ترکیب lookaround
 - [ ] session-25 — flagها
@@ -86,7 +86,7 @@
 |---|---|
 | ۱ | ✅ کامل — گزارش: [`PHASE-1-REPORT.md`](PHASE-1-REPORT.md) |
 | ۲ | ✅ کامل — گزارش: [`PHASE-2-REPORT.md`](PHASE-2-REPORT.md) |
-| ۳ | ⬜ شروع نشده |
+| ۳ | 🚧 در حال انجام — ۱ از ۱۲ |
 | ۴ | ⬜ شروع نشده |
 | ۵ | ⬜ شروع نشده |
 | ۶ | ⬜ شروع نشده |
