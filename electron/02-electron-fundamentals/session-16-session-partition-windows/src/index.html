@@ -1,0 +1,17 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Multi Window</title>
+<style>body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:25px}button{background:#89b4fa;border:none;padding:8px 16px;border-radius:6px;margin:3px;cursor:pointer;font-weight:600}#list{background:#313244;padding:12px;border-radius:8px;font-family:monospace;font-size:.85rem;margin-top:10px}</style>
+</head><body>
+<h1>🪟 Multi Window Demo</h1>
+<button onclick="create()">+ New Window</button>
+<button onclick="create('persist:work')">+ Work Window</button>
+<button onclick="broadcast()">📢 Broadcast</button>
+<div id="list"></div>
+<script>
+const params=new URLSearchParams(location.search);const myId=params.get('id');
+document.title=`Window ${myId}`;
+async function refresh(){const ws=await window.multi.listWindows();document.getElementById('list').textContent=ws.map(w=>`#${w.id}: ${w.title}`).join('\n');}
+async function create(p){await window.multi.createWindow(p);setTimeout(refresh,500);}
+async function broadcast(){await window.multi.broadcast('msg',{from:`win-${myId}`,time:Date.now()});}
+window.multi.onMessage(d=>{document.title=`[MSG] ${d.from}`;});
+refresh();setInterval(refresh,3000);
+</script></body></html>

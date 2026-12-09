@@ -18,7 +18,7 @@
 - [x] ۱۳ ساختار پروژه و DevTools
 - [x] ۱۴ Process Model
 - [x] ۱۵ webContents و navigation
-- [ ] ۱۶ Session/Partition و چند پنجره
+- [x] ۱۶ Session/Partition و چند پنجره
 - [ ] ۱۷ مرور + Capstone مبانی
 - [ ] ۱۸ Preload و contextBridge
 - [ ] ۱۹ ipcRenderer.send/on
