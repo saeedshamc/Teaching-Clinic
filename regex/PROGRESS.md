@@ -21,7 +21,7 @@
 - [x] session-12 — گروه‌های non-capturing
 - [x] session-13 — گروه‌های نام‌دار
 - [x] session-14 — backreference
-- [ ] session-15 — alternation
+- [x] session-15 — alternation
 - [ ] session-16 — تله‌های alternation
 - [ ] session-17 — حریص و تنبل
 - [ ] session-18 — کمیت‌سنج possessive
