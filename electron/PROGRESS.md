@@ -2,7 +2,7 @@
 
 ## فاز ۱ — Setup و پیش‌نیازها (۱–۹)
 - [x] ۱ Electron چیست + نصب Node.js
-- [ ] ۲ VS Code + Electron Forge + اولین پروژه
+- [x] ۲ VS Code + Electron Forge + اولین پروژه
 - [ ] ۳ Git و GitHub
 - [ ] ۴ JavaScript مدرن
 - [ ] ۵ TypeScript
