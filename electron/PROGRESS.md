@@ -61,7 +61,7 @@
 - [x] ۵۰ WebSocket client
 - [x] ۵۱ سرور محلی (Express)
 - [x] ۵۲ REST و Offline
-- [ ] ۵۳ مرور Networking + Capstone
+- [x] ۵۳ مرور Networking + Capstone
 
 ## فاز ۶ — ماژول‌های بومی و امنیت (۵۴–۶۷)
 - [ ] ۵۴ child_process
