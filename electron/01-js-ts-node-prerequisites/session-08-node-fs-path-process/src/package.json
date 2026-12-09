@@ -1,0 +1,11 @@
+{
+  "name": "session-08-node-fs-path-process",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "fs": "node src/fs-demo.js",
+    "path": "node src/path-demo.js",
+    "process": "node src/process-demo.js",
+    "stream": "node src/stream-demo.js"
+  }
+}
