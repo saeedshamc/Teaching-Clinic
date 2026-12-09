@@ -33,7 +33,7 @@
 
 - [x] session-22 — lookahead
 - [x] session-23 — lookbehind
-- [ ] session-24 — ترکیب lookaround
+- [x] session-24 — ترکیب lookaround
 - [ ] session-25 — flagها
 - [ ] session-26 — Unicode و propertyها
 - [ ] session-27 — متن فارسی/عربی و RTL
@@ -86,7 +86,7 @@
 |---|---|
 | ۱ | ✅ کامل — گزارش: [`PHASE-1-REPORT.md`](PHASE-1-REPORT.md) |
 | ۲ | ✅ کامل — گزارش: [`PHASE-2-REPORT.md`](PHASE-2-REPORT.md) |
-| ۳ | 🚧 در حال انجام — ۲ از ۱۲ |
+| ۳ | 🚧 در حال انجام — ۳ از ۱۲ |
 | ۴ | ⬜ شروع نشده |
 | ۵ | ⬜ شروع نشده |
 | ۶ | ⬜ شروع نشده |
