@@ -25,7 +25,7 @@
 - [x] session-16 — تله‌های alternation
 - [x] session-17 — حریص و تنبل
 - [x] session-18 — کمیت‌سنج possessive
-- [ ] session-19 — گروه اتمیک
+- [x] session-19 — گروه اتمیک
 - [ ] session-20 — حالت‌های حدی کمیت‌سنج
 - [ ] session-21 — دستورهای آماده و تله‌های حریصی
 
