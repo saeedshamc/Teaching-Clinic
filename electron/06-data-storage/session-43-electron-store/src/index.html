@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Settings</title>
+<style>body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;text-align:center}.card{background:#313244;padding:20px;border-radius:12px;max-width:600px;margin:20px auto}select,input{width:100%;padding:10px;border-radius:8px;border:1px solid #45475a;background:#1e1e2e;color:#cdd6f4;margin:5px 0;box-sizing:border-box}button{background:#89b4fa;border:none;padding:10px 20px;border-radius:8px;margin:4px;cursor:pointer;font-weight:600}.btn-sec{background:#45475a;color:#cdd6f4}label{display:block;text-align:left;margin:10px 0 4px;font-size:.85rem;color:#6c7086}</style>
+</head><body>
+<h1>⚙️ Settings</h1>
+<div class="card">
+  <label>Theme</label>
+  <select id="theme" onchange="save('theme',this.value)"><option value="dark">Dark</option><option value="light">Light</option><option value="system">System</option></select>
+  <label>Font Size</label>
+  <input type="range" id="fontSize" min="8" max="32" value="14" oninput="save('fontSize',parseInt(this.value))"><span id="fs-val">14</span>
+  <label>Language</label>
+  <select id="lang" onchange="save('language',this.value)"><option value="fa">فارسی</option><option value="en">English</option></select>
+  <label>Notifications</label>
+  <input type="checkbox" id="notif" onchange="save('notifications',this.checked)">
+  <button class="btn-sec" onclick="reset()">Reset All</button>
+</div>
+<div id="status" style="margin-top:15px;color:#a6e3a1"></div>
+<script>
+async function load(){
+  const s=await window.settings.getAll();
+  document.getElementById('theme').value=s.theme;
+  document.getElementById('fontSize').value=s.fontSize;
+  document.getElementById('fs-val').textContent=s.fontSize;
+  document.getElementById('lang').value=s.language;
+  document.getElementById('notif').checked=s.notifications;
+}
+async function save(k,v){
+  await window.settings.set(k,v);
+  document.getElementById('status').textContent=`Saved ${k}=${v}`;
+}
+async function reset(){
+  await window.settings.reset();
+  load();
+  document.getElementById('status').textContent='Reset to defaults';
+}
+window.settings.onChanged(d=>{document.getElementById('status').textContent=`Changed: ${d.key}=${d.value}`;});
+load();
+</script>
+</body></html>

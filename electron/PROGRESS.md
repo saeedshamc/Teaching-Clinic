@@ -51,7 +51,7 @@
 - [x] ۴۲ مدیریت چند پنجره
 
 ## فاز ۵ — ذخیره‌سازی و شبکه (۴۳–۵۳)
-- [ ] ۴۳ electron-store
+- [x] ۴۳ electron-store
 - [ ] ۴۴ SQLite با better-sqlite3
 - [ ] ۴۵ IndexedDB در رندرر
 - [ ] ۴۶ فایل و safeStorage
