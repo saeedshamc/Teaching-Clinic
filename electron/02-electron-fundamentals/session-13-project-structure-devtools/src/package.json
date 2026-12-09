@@ -1,0 +1,15 @@
+{
+  "name": "session-13-project-structure",
+  "version": "1.0.0",
+  "description": "Project structure and DevTools",
+  "main": "src/main/index.js",
+  "scripts": {
+    "dev": "electron .",
+    "debug": "electron . --inspect=9229",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "electron": "^33.4.0",
+    "typescript": "^5.7.0"
+  }
+}

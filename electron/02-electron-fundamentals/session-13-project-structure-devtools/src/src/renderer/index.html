@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Project Structure Demo</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background: #1e1e2e;
+      color: #cdd6f4;
+      padding: 40px;
+    }
+    h1 { color: #89b4fa; margin-bottom: 10px; }
+    .card {
+      background: #313244;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+    .card h2 { color: #f9e2af; margin-bottom: 15px; }
+    .log {
+      background: #11111b;
+      padding: 15px;
+      border-radius: 8px;
+      font-family: 'Consolas', monospace;
+      font-size: 0.8rem;
+      max-height: 250px;
+      overflow-y: auto;
+      white-space: pre-wrap;
+    }
+    .btn {
+      background: #89b4fa;
+      color: #1e1e2e;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-right: 10px;
+      font-weight: 600;
+    }
+    .btn:hover { opacity: 0.9; }
+    .paths { font-family: 'Consolas', monospace; font-size: 0.85rem; }
+    .paths div { margin: 5px 0; }
+    .paths span { color: #a6adc8; display: inline-block; width: 120px; }
+  </style>
+</head>
+<body>
+  <h1>📁 Project Structure Demo</h1>
+
+  <div class="card">
+    <h2>App Paths</h2>
+    <div class="paths" id="paths">Loading...</div>
+  </div>
+
+  <div class="card">
+    <h2>Logs</h2>
+    <div class="log" id="logs">Loading...</div>
+    <button class="btn" onclick="refreshLogs()" style="margin-top: 10px;">Refresh Logs</button>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

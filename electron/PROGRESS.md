@@ -15,7 +15,7 @@
 - [x] ۱۰ معماری Main/Renderer
 - [x] ۱۱ BrowserWindow
 - [x] ۱۲ چرخه‌ی عمر app
-- [ ] ۱۳ ساختار پروژه و DevTools
+- [x] ۱۳ ساختار پروژه و DevTools
 - [ ] ۱۴ Process Model
 - [ ] ۱۵ webContents و navigation
 - [ ] ۱۶ Session/Partition و چند پنجره
