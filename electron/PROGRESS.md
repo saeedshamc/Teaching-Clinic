@@ -44,7 +44,7 @@
 - [x] ۳۵ Notification
 - [x] ۳۶ Dialog
 - [x] ۳۷ Clipboard
-- [ ] ۳۸ Global Shortcut
+- [x] ۳۸ Global Shortcut
 - [ ] ۳۹ Drag & Drop فایل
 - [ ] ۴۰ shell و Utility
 - [ ] ۴۱ Protocol و Deep Link

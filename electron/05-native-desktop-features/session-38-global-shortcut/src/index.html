@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Global Shortcuts</title>
+<style>body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;text-align:center}.card{background:#313244;padding:20px;border-radius:12px;max-width:600px;margin:20px auto}table{width:100%;border-collapse:collapse}th,td{padding:10px;text-align:left;border-bottom:1px solid #45475a}th{color:#6c7086;font-size:.85rem}#log{font-family:monospace;font-size:.8rem;text-align:left;max-height:120px;overflow-y:auto;background:#1e1e2e;padding:10px;border-radius:8px;margin-top:10px}</style>
+</head><body>
+<h1>⌨️ Global Shortcuts</h1>
+<div class="card">
+  <table><thead><tr><th>Shortcut</th><th>Action</th><th>Status</th></tr></thead><tbody id="list"></tbody></table>
+</div>
+<div class="card"><h3>Trigger Log</h3><div id="log"></div></div>
+<script>
+async function load(){
+  const list=await window.shortcut.list();
+  document.getElementById('list').innerHTML=list.map(s=>`<tr><td>${s.accelerator}</td><td>${s.accelerator.includes('S')?'show':s.accelerator.includes('H')?'hide':s.accelerator.includes('T')?'toggle':'quit'}</td><td style="color:${s.registered?'#a6e3a1':'#f38ba8'}">${s.registered?'✓':'✗'}</td></tr>`).join('');
+}
+window.shortcut.onTriggered(d=>{document.getElementById('log').innerHTML=`<div>[${new Date().toLocaleTimeString()}] ${d.accelerator} → ${d.action}</div>`+document.getElementById('log').innerHTML;});
+load();
+</script>
+</body></html>
