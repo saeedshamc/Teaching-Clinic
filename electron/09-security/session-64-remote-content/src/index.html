@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Remote Content Safety</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; frame-src https://example.com">
+<style>
+body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;text-align:center}
+.card{background:#313244;padding:20px;border-radius:12px;max-width:650px;margin:20px auto}
+input{width:100%;padding:10px;border-radius:8px;border:1px solid #45475a;background:#1e1e2e;color:#cdd6f4;box-sizing:border-box;margin:6px 0}
+button{background:#89b4fa;border:none;padding:10px 20px;border-radius:8px;margin:4px;cursor:pointer;font-weight:600}
+.btn-sec{background:#45475a;color:#cdd6f4}
+#result{font-family:monospace;font-size:.85rem;color:#a6e3a1;margin:10px 0;min-height:30px}
+iframe{width:100%;height:300px;border:1px solid #45475a;border-radius:8px;background:#fff}
+h3{color:#89dceb;text-align:left}
+.warn{color:#f9e2af;font-size:.85rem;text-align:left}
+code{background:#1e1e2e;padding:2px 6px;border-radius:4px}
+</style>
+</head><body>
+<h1>🌐 Remote Content Safety</h1>
+<div class="card">
+<h3>Open remote URL (safe window)</h3>
+<p class="warn">Opens in a separate window with NO preload, sandboxed, separate session partition.</p>
+<input id="url" value="https://example.com" placeholder="https://...">
+<button onclick="openRemote()">Open Remote Window</button>
+<div id="result"></div>
+</div>
+<div class="card">
+<h3>Sandboxed iframe (in-page)</h3>
+<p class="warn">iframe with <code>sandbox="allow-scripts allow-same-origin"</code> — no access to parent.</p>
+<iframe sandbox="allow-scripts allow-same-origin" src="https://example.com"></iframe>
+</div>
+<div class="card">
+<h3>What NOT to do</h3>
+<p class="warn">
+❌ <code>loadURL()</code> on a window with preload<br>
+❌ <code>&lt;webview&gt;</code> tag (deprecated, insecure)<br>
+❌ <code>nodeIntegration: true</code> on remote content<br>
+❌ <code>webSecurity: false</code> ever
+</p>
+</div>
+<script src="app.js"></script>
+</body></html>

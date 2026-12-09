@@ -74,7 +74,7 @@
 - [x] ۶۱ Context Isolation و Sandbox
 - [x] ۶۲ CSP و Permissions
 - [x] ۶۳ nodeIntegration و Fuses
-- [ ] ۶۴ محتوای ریموت
+- [x] ۶۴ محتوای ریموت
 - [ ] ۶۵ اعتبارسنجی IPC
 - [ ] ۶۶ Supply Chain Security
 - [ ] ۶۷ Security Audit Capstone
