@@ -1,0 +1,13 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Secure Notes</title>
+<style>body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:25px;max-width:600px;margin:auto}input,button{padding:10px;border-radius:8px;border:1px solid #45475a;background:#313244;color:#cdd6f4}button{background:#89b4fa;color:#1e1e2e;border:none;font-weight:600;cursor:pointer;margin-left:8px}#list{margin-top:15px}#list div{background:#313244;padding:12px;margin:6px 0;border-radius:8px;display:flex;justify-content:space-between}</style>
+</head><body>
+<h1>📝 Secure Notes</h1>
+<input id="t" placeholder="یادداشت جدید..." style="width:70%"><button onclick="add()">Add</button>
+<button onclick="window.notes.newWindow()">+ Window</button>
+<div id="list"></div>
+<script>
+async function render(){const ns=await window.notes.list();document.getElementById('list').innerHTML=ns.map(n=>`<div><span>${n.text}</span><button onclick="del(${n.id})">✕</button></div>`).join('');}
+async function add(){const t=document.getElementById('t');if(!t.value)return;await window.notes.add(t.value);t.value='';render();}
+async function del(id){await window.notes.del(id);render();}
+render();
+</script></body></html>

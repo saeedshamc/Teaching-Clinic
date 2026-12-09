@@ -19,7 +19,7 @@
 - [x] ۱۴ Process Model
 - [x] ۱۵ webContents و navigation
 - [x] ۱۶ Session/Partition و چند پنجره
-- [ ] ۱۷ مرور + Capstone مبانی
+- [x] ۱۷ مرور + Capstone مبانی
 - [ ] ۱۸ Preload و contextBridge
 - [ ] ۱۹ ipcRenderer.send/on
 - [ ] ۲۰ ipcMain.on
