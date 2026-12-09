@@ -23,7 +23,7 @@
 - [x] session-14 — backreference
 - [x] session-15 — alternation
 - [x] session-16 — تله‌های alternation
-- [ ] session-17 — حریص و تنبل
+- [x] session-17 — حریص و تنبل
 - [ ] session-18 — کمیت‌سنج possessive
 - [ ] session-19 — گروه اتمیک
 - [ ] session-20 — حالت‌های حدی کمیت‌سنج
