@@ -55,7 +55,7 @@
 - [x] ۴۴ SQLite با better-sqlite3
 - [x] ۴۵ IndexedDB در رندرر
 - [x] ۴۶ فایل و safeStorage
-- [ ] ۴۷ JSON/Config storage
+- [x] ۴۷ JSON/Config storage
 - [ ] ۴۸ مرور Storage + Capstone
 - [ ] ۴۹ fetch و net module
 - [ ] ۵۰ WebSocket client

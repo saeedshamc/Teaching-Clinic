@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Config Manager</title>
+<style>body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;text-align:center}.card{background:#313244;padding:20px;border-radius:12px;max-width:700px;margin:20px auto}input,select{width:100%;padding:10px;border-radius:8px;border:1px solid #45475a;background:#1e1e2e;color:#cdd6f4;margin:5px 0;box-sizing:border-box}button{background:#89b4fa;border:none;padding:10px 20px;border-radius:8px;margin:4px;cursor:pointer;font-weight:600}.btn-sec{background:#45475a;color:#cdd6f4}label{display:block;text-align:left;margin:10px 0 4px;font-size:.85rem;color:#6c7086}pre{background:#1e1e2e;padding:15px;border-radius:8px;overflow-x:auto;font-size:.8rem;text-align:left}</style>
+</head><body>
+<h1>⚙️ Config Manager</h1>
+<div class="card">
+  <label>Theme</label>
+  <select id="theme" onchange="set('ui.theme',this.value)"><option value="dark">Dark</option><option value="light">Light</option><option value="system">System</option></select>
+  <label>Language</label>
+  <select id="lang" onchange="set('ui.language',this.value)"><option value="fa">فارسی</option><option value="en">English</option></select>
+  <label>Font Size</label>
+  <input type="range" id="fontSize" min="8" max="32" oninput="set('ui.fontSize',parseInt(this.value))"><span id="fs">14</span>
+  <label>Server Port</label>
+  <input type="number" id="port" min="1024" max="65535" onchange="set('server.port',parseInt(this.value))">
+  <label><input type="checkbox" id="debug" onchange="set('app.debug',this.checked)" style="width:auto"> Debug Mode</label>
+  <button class="btn-sec" onclick="reset()">Reset Config</button>
+</div>
+<div class="card"><h3>Current Config</h3><pre id="config-view"></pre></div>
+<div id="status" style="margin-top:10px;color:#a6e3a1"></div>
+<script>
+async function load(){
+  const c=await window.config.get();
+  document.getElementById('theme').value=c.ui.theme;
+  document.getElementById('lang').value=c.ui.language;
+  document.getElementById('fontSize').value=c.ui.fontSize;
+  document.getElementById('fs').textContent=c.ui.fontSize;
+  document.getElementById('port').value=c.server.port;
+  document.getElementById('debug
