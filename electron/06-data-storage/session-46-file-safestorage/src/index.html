@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Password Manager</title>
+<style>body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;text-align:center}.card{background:#313244;padding:20px;border-radius:12px;max-width:600px;margin:20px auto}input{width:100%;padding:10px;border-radius:8px;border:1px solid #45475a;background:#1e1e2e;color:#cdd6f4;margin:5px 0;box-sizing:border-box}button{background:#89b4fa;border:none;padding:10px 20px;border-radius:8px;margin:4px;cursor:pointer;font-weight:600}.btn-sec{background:#45475a;color:#cdd6f4}.secret{background:#1e1e2e;padding:12px;margin:8px 0;border-radius:8px;display:flex;justify-content:space-between;align-items:center}#status{margin-top:10px;color:#a6e3a1;font-size:.85rem}</style>
+</head><body>
+<h1>🔐 Password Manager</h1>
+<div class="card">
+  <input id="name" placeholder="Service name (e.g., Gmail)"><input id="value" type="password" placeholder="Password/Secret">
+  <button onclick="save()">Save Secret</button>
+  <button class="btn-sec" onclick="exportSecrets()">Export</button>
+</div>
+<div class="card"><div id="list"></div></div>
+<div id="status"></div>
+<script>
+async function load(){
+  const list=await window.secrets.list();
+  document.getElementById('list').innerHTML=list.map(s=>`<div class="secret"><span>${s.name}</span><div><button class="btn-sec" onclick="view('${s.name}')">View</button><button class="btn-sec" onclick="del('${s.name}')">✕</button></div></div>`).join('')||'<p style="color:#6c7086">No secrets</p>';
+}
+async function save(){
+  const name=document.getElementById('name').value,value=document.getElementById('value').value;
+  if(!name||!value)return;
+  await window.secrets.set(name,value);
+  document.getElementById('name').value='';document.getElementById('value').value='';
+  load();status('Saved');
+}
+async function view(name){
+  const v=await window.secrets.get(name);
+  alert(`${name}: ${v}`);
+}
+async function del(name){await window.secrets.del(name);load();}
+async function exportSecrets(){
+  const p=await window.secrets.export();
+  if(p)status('Exported to '+p);
+}
+function status(t){document.getElementById('status').textContent=t;}
+window.secrets.isEncrypted().then(ok=>{if(!ok)status('⚠️ Encryption not available');});
+load();
+</script>
+</body></html>
