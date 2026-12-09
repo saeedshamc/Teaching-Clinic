@@ -16,7 +16,7 @@
 - [x] ۱۱ BrowserWindow
 - [x] ۱۲ چرخه‌ی عمر app
 - [x] ۱۳ ساختار پروژه و DevTools
-- [ ] ۱۴ Process Model
+- [x] ۱۴ Process Model
 - [ ] ۱۵ webContents و navigation
 - [ ] ۱۶ Session/Partition و چند پنجره
 - [ ] ۱۷ مرور + Capstone مبانی

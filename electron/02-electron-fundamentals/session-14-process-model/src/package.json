@@ -1,0 +1,12 @@
+{
+  "name": "session-14-process-model",
+  "version": "1.0.0",
+  "description": "Process model deep dive",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^33.4.0"
+  }
+}
