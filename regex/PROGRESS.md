@@ -22,7 +22,7 @@
 - [x] session-13 — گروه‌های نام‌دار
 - [x] session-14 — backreference
 - [x] session-15 — alternation
-- [ ] session-16 — تله‌های alternation
+- [x] session-16 — تله‌های alternation
 - [ ] session-17 — حریص و تنبل
 - [ ] session-18 — کمیت‌سنج possessive
 - [ ] session-19 — گروه اتمیک
