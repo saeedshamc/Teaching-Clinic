@@ -12,7 +12,7 @@
 - [x] ۹ Node.js: events، streams، buffers
 
 ## فاز ۲ — مبانی Electron و IPC (۱۰–۲۴)
-- [ ] ۱۰ معماری Main/Renderer
+- [x] ۱۰ معماری Main/Renderer
 - [ ] ۱۱ BrowserWindow
 - [ ] ۱۲ چرخه‌ی عمر app
 - [ ] ۱۳ ساختار پروژه و DevTools

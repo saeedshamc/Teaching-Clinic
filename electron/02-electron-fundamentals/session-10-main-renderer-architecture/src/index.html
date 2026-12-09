@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Electron Architecture Demo</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      min-height: 100vh;
+      padding: 40px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+
+    .subtitle {
+      font-size: 1.1rem;
+      opacity: 0.9;
+      margin-bottom: 30px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      margin-bottom: 30px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(10px);
+      border-radius: 16px;
+      padding: 25px;
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .card h2 {
+      font-size: 1.3rem;
+      margin-bottom: 15px;
+      color: #ffd700;
+    }
+
+    .info-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .info-row:last-child {
+      border-bottom: none;
+    }
+
+    .label {
+      font-weight: 600;
+      opacity: 0.8;
+    }
+
+    .value {
+      font-family: 'Consolas', monospace;
+      color: #90ee90;
+    }
+
+    .architecture {
+      background: rgba(0,0,0,0.3);
+      border-radius: 12px;
+      padding: 20px;
+      margin-top: 20px;
+      font-family: 'Consolas', monospace;
+      font-size: 0.9rem;
+      line-height: 1.8;
+      white-space: pre;
+    }
+
+    .btn {
+      background: #ffd700;
+      color: #333;
+      border: none;
+      padding: 12px 30px;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      margin-top: 15px;
+      transition: transform 0.2s;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn:active {
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>⚡ Electron Architecture</h1>
+    <p class="subtitle">Main Process + Renderer Process + IPC</p>
+
+    <div class="grid">
+      <div class="card">
+        <h2>📱 App Info</h2>
+        <div id="app-info">Loading...</div>
+      </div>
+
+      <div class="card">
+        <h2>💻 System Info</h2>
+        <div id="system-info">Click button to load...</div>
+        <button class="btn" onclick="loadSystemInfo()">Load System Info</button>
+      </div>
+
+      <div class="card">
+        <h2>🔧 Environment</h2>
+        <div id="env-info"></div>
+      </div>
+    </div>
+
+    <div class="architecture">
+┌─────────────────────────────────────────────────┐
+│                  Electron App                    │
+├─────────────────────┬───────────────────────────┤
+│   Main Process      │   Renderer Process        │
+│   (Node.js)         │   (Chromium)              │
+│                     │                           │
+│  - BrowserWindow    │  - HTML/CSS/JS            │
+│  - IPC Handlers     │  - DOM                    │
+│  - Native APIs      │  - Web APIs               │
+│                     │                           │
+│  ┌───────────────┐  │  ┌─────────────────────┐  │
+│  │  main.js      │  │  │  index.html         │  │
+│  │  preload.js   │──┼──│  renderer.js        │  │
+│  └───────────────┘  │  └─────────────────────┘  │
+└─────────────────────┴───────────────────────────┘
+         │                        │
+         └────── IPC ─────────────┘
+    </div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
