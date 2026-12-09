@@ -1,0 +1,1 @@
+{"name":"session-57-native-addon","version":"1.0.0","main":"main.js","scripts":{"start":"electron .","build":"node-gyp rebuild","rebuild":"electron-rebuild -w ."},"devDependencies":{"electron":"^33.4.0","node-gyp":"^10.0.0","electron-rebuild":"^3.2.9"},"dependencies":{"node-addon-api":"^7.0.0"}}

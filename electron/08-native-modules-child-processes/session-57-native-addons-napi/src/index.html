@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Native Addon</title>
+<style>body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;text-align:center}.card{background:#313244;padding:20px;border-radius:12px;max-width:600px;margin:20px auto}input{width:100px;padding:10px;border-radius:8px;border:1px solid #45475a;background:#1e1e2e;color:#cdd6f4;margin:4px;text-align:center}button{background:#89b4fa;border:none;padding:10px 20px;border-radius:8px;margin:4px;cursor:pointer;font-weight:600}.btn-sec{background:#45475a;color:#cdd6f4}#result{font-family:monospace;font-size:1.2rem;color:#a6e3a1;margin:15px 0;min-height:30px}</style>
+</head><body>
+<h1>🔧 Native Addon (N-API)</h1>
+<div class="card">
+  <button onclick="hello()">Hello</button>
+  <div style="margin:15px 0"><input id="a" type="number" value="5"><span>+</span><input id="b" type="number" value="3"><button onclick="add()">Add</button></div>
+  <div><input id="fib" type="number" value="40"><button onclick="fibonacci()">Fibonacci</button></div>
+  <div style="margin-top:10px"><input id="sq" type="number" value="7"><button onclick="square()">Square</button></div>
+  <div id="result"></div>
+</div>
+<script>
+function show(t){document.getElementById('result').textContent=t;}
+async function hello(){show(await window.native.hello());}
+async function add(){show(await window.native.add(parseInt(document.getElementById('a').value),parseInt(document.getElementById('b').value)));}
+async function fibonacci(){const r=await window.native.fib(parseInt(document.getElementById('fib').value));show(`fib(${document.getElementById('fib').value}) = ${r.result} (${r.duration}ms)`);}
+async function square(){show(await window.native.square(parseFloat(document.getElementById('sq').value)));}
+</script>
+</body></html>
