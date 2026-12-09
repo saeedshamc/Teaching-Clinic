@@ -14,7 +14,7 @@
 ## فاز ۲ — مبانی Electron و IPC (۱۰–۲۴)
 - [x] ۱۰ معماری Main/Renderer
 - [x] ۱۱ BrowserWindow
-- [ ] ۱۲ چرخه‌ی عمر app
+- [x] ۱۲ چرخه‌ی عمر app
 - [ ] ۱۳ ساختار پروژه و DevTools
 - [ ] ۱۴ Process Model
 - [ ] ۱۵ webContents و navigation

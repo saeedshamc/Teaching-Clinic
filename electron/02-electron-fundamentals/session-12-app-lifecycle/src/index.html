@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>App Lifecycle Demo</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background: #1e1e2e;
+      color: #cdd6f4;
+      padding: 40px;
+    }
+    h1 { color: #89b4fa; }
+    .card {
+      background: #313244;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+    .card h2 { color: #f9e2af; margin-bottom: 10px; }
+    .log {
+      background: #11111b;
+      padding: 15px;
+      border-radius: 8px;
+      font-family: 'Consolas', monospace;
+      font-size: 0.85rem;
+      max-height: 300px;
+      overflow-y: auto;
+      white-space: pre-wrap;
+    }
+    .info { color: #a6adc8; margin-bottom: 20px; }
+  </style>
+</head>
+<body>
+  <h1>🔄 App Lifecycle Demo</h1>
+  <p class="info">این اپ lifecycle events را در Main Process لاگ می‌کند. کنسول Main را ببینید.</p>
+
+  <div class="card">
+    <h2>Deep Link Info</h2>
+    <div id="deep-link-info">Loading...</div>
+  </div>
+
+  <div class="card">
+    <h2>Deep Link Events</h2>
+    <div class="log" id="deep-link-log">Waiting for deep links...</div>
+  </div>
+
+  <div class="card">
+    <h2>Lifecycle Log</h2>
+    <div class="log" id="lifecycle-log">Check Main Process console for lifecycle events</div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
