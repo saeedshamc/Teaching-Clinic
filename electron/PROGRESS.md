@@ -75,7 +75,7 @@
 - [x] ۶۲ CSP و Permissions
 - [x] ۶۳ nodeIntegration و Fuses
 - [x] ۶۴ محتوای ریموت
-- [ ] ۶۵ اعتبارسنجی IPC
+- [x] ۶۵ اعتبارسنجی IPC
 - [ ] ۶۶ Supply Chain Security
 - [ ] ۶۷ Security Audit Capstone
 

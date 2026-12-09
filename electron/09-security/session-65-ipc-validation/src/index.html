@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>IPC Validation</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'">
+<style>
+body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px}
+h1{margin-bottom:5px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:1000px}
+.card{background:#313244;padding:20px;border-radius:12px}
+input,select{width:100%;padding:8px;border-radius:6px;border:1px solid #45475a;background:#1e1e2e;color:#cdd6f4;box-sizing:border-box;margin:4px 0}
+button{background:#89b4fa;border:none;padding:8px 16px;border-radius:6px;margin:2px;cursor:pointer;font-weight:600}
+.btn-sec{background:#45475a;color:#cdd6f4}
+.note{background:#1e1e2e;padding:8px 12px;border-radius:6px;margin:4px 0;display:flex;justify-content:space-between;align-items:center}
+.note button{background:#f38ba8;padding:2px 8px;font-size:.75rem}
+#audit{font-family:monospace;font-size:.75rem;max-height:200px;overflow-y:auto}
+.audit-ok{color:#a6e3a1}.audit-err{color:#f38ba8}
+.badge{font-size:.7rem;padding:2px 8px;border-radius:8px;background:#45475a}
+.badge.ok{background:#a6e3a1;color:#1e1e2e}
+.badge.err{background:#f38ba8;color:#1e1e2e}
+#result{font-family:monospace;font-size:.85rem;margin:8px 0}
+</style>
+</head><body>
+<h1>🛡️ IPC Validation Lab</h1>
+<p style="color:#6c7086">Try invalid inputs — they should be rejected.</p>
+<div class="grid">
+<div class="card">
+<h3>Notes (zod validated)</h3>
+<input id="title" placeholder="Title (1-200 chars)">
+<input id="tags" placeholder="Tags (comma separated)">
+<select id="priority"><option value="low">low</option><option value="medium" selected>medium</option><option value="high">high</option></select>
+<button onclick="addNote()">Add</button>
+<button class="btn-sec" onclick="addBad()">Add Bad (empty)</button>
+<div id="notes"></div>
+</div>
+<div class="card">
+<h3>File Check (path traversal blocked)</h3>
+<input id="fpath" placeholder="/valid/path/file.txt">
+<button onclick="checkFile()">Check</button>
+<button class="btn-sec" onclick="checkBad()">Check Bad (..)</button>
+<div id="file-result"></div>
+<h3>Audit Log</h3>
+<button class="btn-sec" onclick="loadAudit()">Refresh</button>
+<div id="audit"></div>
+</div>
+</div>
+<div id="result"></div>
+<script src="app.js"></script>
+</body></html>
