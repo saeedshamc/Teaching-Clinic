@@ -56,7 +56,7 @@
 - [x] ۴۵ IndexedDB در رندرر
 - [x] ۴۶ فایل و safeStorage
 - [x] ۴۷ JSON/Config storage
-- [ ] ۴۸ مرور Storage + Capstone
+- [x] ۴۸ مرور Storage + Capstone
 - [ ] ۴۹ fetch و net module
 - [ ] ۵۰ WebSocket client
 - [ ] ۵۱ سرور محلی (Express)
