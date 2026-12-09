@@ -7,7 +7,7 @@
 - [x] ۴ JavaScript مدرن
 - [x] ۵ TypeScript
 - [x] ۶ Async/Await و Promises
-- [ ] ۷ npm و package.json
+- [x] ۷ npm و package.json
 - [ ] ۸ Node.js: fs، path، process
 - [ ] ۹ Node.js: events، streams، buffers
 
