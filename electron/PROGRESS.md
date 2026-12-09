@@ -59,7 +59,7 @@
 - [x] ۴۸ مرور Storage + Capstone
 - [x] ۴۹ fetch و net module
 - [x] ۵۰ WebSocket client
-- [ ] ۵۱ سرور محلی (Express)
+- [x] ۵۱ سرور محلی (Express)
 - [ ] ۵۲ REST و Offline
 - [ ] ۵۳ مرور Networking + Capstone
 
