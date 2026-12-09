@@ -72,7 +72,7 @@
 - [x] ۵۹ Sidecar با Go/Rust + SerialPort
 - [x] ۶۰ مرور Native Modules
 - [x] ۶۱ Context Isolation و Sandbox
-- [ ] ۶۲ CSP و Permissions
+- [x] ۶۲ CSP و Permissions
 - [ ] ۶۳ nodeIntegration و Fuses
 - [ ] ۶۴ محتوای ریموت
 - [ ] ۶۵ اعتبارسنجی IPC

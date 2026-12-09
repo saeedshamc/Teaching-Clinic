@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>CSP & Permissions</title>
+<!-- Strict CSP: no inline scripts, no external resources -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'">
+<!-- Permissions Policy: disable everything except what's needed -->
+<meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(self), payment=(), usb=(), midi=(), accelerometer=(), gyroscope=()">
+<style>
+body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;text-align:center}
+.card{background:#313244;padding:20px;border-radius:12px;max-width:600px;margin:20px auto}
+button{background:#89b4fa;border:none;padding:10px 20px;border-radius:8px;margin:6px;cursor:pointer;font-weight:600}
+.btn-danger{background:#f38ba8}
+#result{font-family:monospace;font-size:.9rem;margin:15px 0;min-height:40px;white-space:pre-wrap}
+.ok{color:#a6e3a1}.fail{color:#f38ba8}.warn{color:#f9e2af}
+h3{color:#89dceb}
+</style>
+</head><body>
+<h1>🔒 CSP & Permissions Policy</h1>
+<div class="card">
+<h3>Permission Tests</h3>
+<button onclick="testNotification()">Notification (allowed)</button>
+<button class="btn-danger" onclick="testGeo()">Geolocation (denied)</button>
+<button onclick="testCamera()">Camera (denied)</button>
+<div id="result"></div>
+</div>
+<div class="card">
+<h3>CSP Info</h3>
+<p style="color:#6c7086;font-size:.85rem">This page has a strict CSP. Try opening DevTools console and running <code>eval('1+1')</code> — it should be blocked.</p>
+</div>
+<script src="app.js"></script>
+</body></html>
