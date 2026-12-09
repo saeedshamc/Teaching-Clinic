@@ -63,7 +63,7 @@
 - [x] ۵۲ REST و Offline
 - [x] ۵۳ مرور Networking + Capstone
 
-## فاز ۶ — ماژول‌های بومی و امنیت (۵۴–۶۷)
+## فاز ۶ ✅ — ماژول‌های بومی و امنیت (۵۴–۶۷)
 - [x] ۵۴ child_process
 - [x] ۵۵ Worker Threads
 - [x] ۵۶ utilityProcess
@@ -77,7 +77,7 @@
 - [x] ۶۴ محتوای ریموت
 - [x] ۶۵ اعتبارسنجی IPC
 - [x] ۶۶ Supply Chain Security
-- [ ] ۶۷ Security Audit Capstone
+- [x] ۶۷ Security Audit Capstone
 
 ## فاز ۷ — تست، دیباگ و Performance (۶۸–۷۷)
 - [ ] ۶۸ Vitest
