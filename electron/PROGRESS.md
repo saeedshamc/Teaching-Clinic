@@ -71,7 +71,7 @@
 - [x] ۵۸ Sidecar با Python
 - [x] ۵۹ Sidecar با Go/Rust + SerialPort
 - [x] ۶۰ مرور Native Modules
-- [ ] ۶۱ Context Isolation و Sandbox
+- [x] ۶۱ Context Isolation و Sandbox
 - [ ] ۶۲ CSP و Permissions
 - [ ] ۶۳ nodeIntegration و Fuses
 - [ ] ۶۴ محتوای ریموت

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Secure by Default</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'">
+<style>
+body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;transition:background .3s}
+body.light{background:#f5f5f5;color:#1e1e2e}
+.card{background:#313244;padding:20px;border-radius:12px;max-width:600px;margin:20px auto}
+body.light .card{background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+input{width:100%;padding:10px;border-radius:8px;border:1px solid #45475a;background:#1e1e2e;color:#cdd6f4;box-sizing:border-box}
+body.light input{background:#fff;color:#1e1e2e;border-color:#ddd}
+button{background:#89b4fa;border:none;padding:10px 20px;border-radius:8px;margin:4px;cursor:pointer;font-weight:600}
+.note{background:#1e1e2e;padding:10px;border-radius:8px;margin:6px 0;display:flex;justify-content:space-between}
+body.light .note{background:#f0f0f0}
+.note button{background:#f38ba8;padding:4px 10px;font-size:.8rem}
+#env{font-family:monospace;font-size:.8rem;color:#6c7086;margin-top:20px}
+.badge{display:inline-block;background:#a6e3a1;color:#1e1e2e;padding:4px 12px;border-radius:12px;font-size:.8rem;font-weight:700}
+</style>
+</head><body>
+<div class="card" style="text-align:center">
+<h1>🛡️ Secure Electron</h1>
+<span class="badge">contextIsolation ✓ sandbox ✓ nodeIntegration ✗</span>
+<div id="env"></div>
+</div>
+<div class="card">
+<h3>Notes</h3>
+<div style="display:flex;gap:8px;margin-bottom:10px">
+<input id="title" placeholder="Note title">
+<button onclick="add()">Add</button>
+</div>
+<div id="notes"></div>
+</div>
+<div class="card">
+<h3>Environment (what renderer can see)</h3>
+<div id="probe"></div>
+</div>
+<script>
+const notesEl = document.getElementById('notes');
+const probe = document.getElementById('probe');
+
+async function render(){
+  const notes = await window.api.listNotes();
+  notesEl.innerHTML = notes.map(n =>
+    `<div class="note"><span>${n.title}</span><button onclick="del('${n.id}')">×</button></div>`
+  ).join('') || '<i>No notes</i>';
+}
+async function add(){
+  const t = document.getElementById('title').value;
+  if(!t.trim()) return;
+  await window.api.addNote(t);
+  document.getElementById('title').value='';
+  render();
+}
+async function del(id){ await window.api.deleteNote(id); render(); }
+
+// Probe: what dangerous globals exist?
+probe.innerHTML = [
+  `require: ${typeof require}`,
+  `process: ${typeof process}`,
+  `Buffer: ${typeof Buffer}`,
+  `module: ${typeof module}`,
+  `window.api: ${typeof window.api}`,
+].map(s=>`<div style="font-family:monospace">${s}</div>`).join('');
+
+window.api.getInfo().then(i => {
+  document.getElementById('env').textContent =
+    `Electron ${i.electron} • Node ${i.node} • Chrome ${i.chrome} • ${i.platform}`;
+});
+window.api.onThemeChanged(t => {
+  document.body.className = t === 'dark' ? '' : 'light';
+});
+window.api.getTheme().then(t => document.body.className = t === 'dark' ? '' : 'light');
+render();
+</script>
+</body></html>
