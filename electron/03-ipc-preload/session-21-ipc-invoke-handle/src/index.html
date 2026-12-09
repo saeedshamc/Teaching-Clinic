@@ -1,0 +1,29 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Calculator</title>
+<style>body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;text-align:center}input{width:100px;padding:12px;font-size:1.2rem;text-align:center;border-radius:8px;border:1px solid #45475a;background:#313244;color:#cdd6f4;margin:5px}button{background:#89b4fa;border:none;padding:12px 20px;border-radius:8px;margin:4px;cursor:pointer;font-weight:600;font-size:1rem}#result{font-size:2rem;margin:20px;color:#a6e3a1}#error{color:#f38ba8}</style>
+</head><body>
+<h1>🧮 Calculator</h1>
+<input id="a" type="number" value="10"><input id="b" type="number" value="3">
+<div>
+<button onclick="op('add')">+</button><button onclick="op('subtract')">−</button>
+<button onclick="op('multiply')">×</button><button onclick="op('divide')">÷</button>
+<button onclick="op('power')">^</button><button onclick="op('sqrt')">√</button>
+<button onclick="slow()">Slow +</button>
+</div>
+<div id="result"></div><div id="error"></div>
+<script>
+async function op(name){
+  document.getElementById('error').textContent='';
+  try{
+    const a=parseFloat(document.getElementById('a').value),b=parseFloat(document.getElementById('b').value);
+    const r=name==='sqrt'?await window.calc.sqrt(a):await window.calc[name](a,b);
+    document.getElementById('result').textContent=r;
+  }catch(e){document.getElementById('error').textContent='Error: '+e.message;}
+}
+async function slow(){
+  document.getElementById('error').textContent='';
+  try{
+    const r=await window.calc.slow(parseFloat(document.getElementById('a').value),parseFloat(document.getElementById('b').value));
+    document.getElementById('result').textContent='slow: '+r;
+  }catch(e){document.getElementById('error').textContent='Error: '+e.message;}
+}
+</script></body></html>
