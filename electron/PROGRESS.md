@@ -17,7 +17,7 @@
 - [x] ۱۲ چرخه‌ی عمر app
 - [x] ۱۳ ساختار پروژه و DevTools
 - [x] ۱۴ Process Model
-- [ ] ۱۵ webContents و navigation
+- [x] ۱۵ webContents و navigation
 - [ ] ۱۶ Session/Partition و چند پنجره
 - [ ] ۱۷ مرور + Capstone مبانی
 - [ ] ۱۸ Preload و contextBridge

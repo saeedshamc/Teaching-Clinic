@@ -1,0 +1,14 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Navigation Demo</title>
+<style>body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px}button{background:#89b4fa;border:none;padding:10px 18px;border-radius:8px;margin:4px;cursor:pointer;font-weight:600}#log{background:#313244;padding:15px;border-radius:8px;font-family:monospace;font-size:.85rem;white-space:pre-wrap;min-height:200px;margin-top:15px}input{padding:8px;border-radius:6px;border:1px solid #45475a;background:#1e1e2e;color:#cdd6f4;width:300px}</style>
+</head><body>
+<h1>🧭 Navigation Demo</h1>
+<button onclick="window.nav.goBack()">← Back</button>
+<button onclick="window.nav.goForward()">Forward →</button>
+<button onclick="window.nav.reload()">Reload</button>
+<input id="url" placeholder="https://example.com"><button onclick="window.nav.navigateTo(document.getElementById('url').value)">Navigate</button>
+<div id="info"></div><div id="log"></div>
+<script>
+async function refresh(){const u=await window.nav.getUrl(),t=await window.nav.getTitle();document.getElementById('info').textContent=`URL: ${u}\nTitle: ${t}`;}
+refresh();setInterval(refresh,2000);
+</script>
+</body></html>
