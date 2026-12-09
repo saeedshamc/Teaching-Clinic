@@ -1,0 +1,1 @@
+{"name":"session-67-security-audit","version":"1.0.0","main":"audit.js","scripts":{"audit":"node audit.js","start":"electron ."},"devDependencies":{"electron":"^33.4.0"}}
