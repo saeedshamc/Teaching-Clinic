@@ -22,7 +22,7 @@
 - [x] ۱۷ مرور + Capstone مبانی
 - [x] ۱۸ Preload و contextBridge
 - [x] ۱۹ ipcRenderer.send/on
-- [ ] ۲۰ ipcMain.on
+- [x] ۲۰ ipcMain.on
 - [ ] ۲۱ invoke/handle
 - [ ] ۲۲ IPC تایپ‌دار
 - [ ] ۲۳ MessagePort و MessageChannel

@@ -1,0 +1,17 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Contact Form</title>
+<style>body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;max-width:550px;margin:auto}input,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #45475a;background:#313244;color:#cdd6f4;margin:6px 0;box-sizing:border-box}button{background:#89b4fa;border:none;padding:10px 20px;border-radius:8px;cursor:pointer;font-weight:600}#status{margin-top:15px;font-family:monospace}#list{margin-top:15px}.item{background:#313244;padding:10px;margin:5px 0;border-radius:6px;font-size:.85rem}</style>
+</head><body>
+<h1>📮 Contact Form</h1>
+<input id="name" placeholder="نام"><input id="email" placeholder="ایمیل"><textarea id="msg" placeholder="پیام" rows="3"></textarea>
+<button onclick="submit()">Submit</button>
+<div id="status"></div><div id="list"></div>
+<script>
+async function submit(){
+  window.contact.submit({name:document.getElementById('name').value,email:document.getElementById('email').value,msg:document.getElementById('msg').value});
+}
+window.contact.onResult(r=>{document.getElementById('status').textContent=r.ok?'✓ Saved':'✗ '+r.error;if(r.ok)loadList();});
+window.contact.onInitDone(d=>console.log('init done',d));
+function loadList(){window.contact.list();}
+window.contact.onList(list=>{document.getElementById('list').innerHTML=list.map(i=>`<div class="item"><b>${i.name}</b> &lt;${i.email}&gt;<br>${i.msg}</div>`).join('');});
+window.contact.init();loadList();
+</script></body></html>
