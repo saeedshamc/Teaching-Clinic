@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>BrowserWindow Demo</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background: #1e1e2e;
+      color: #cdd6f4;
+      padding: 30px;
+    }
+    h1 { color: #89b4fa; margin-bottom: 10px; }
+    .subtitle { color: #a6adc8; margin-bottom: 30px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin-bottom: 30px;
+    }
+    .btn {
+      background: #313244;
+      color: #cdd6f4;
+      border: 1px solid #45475a;
+      padding: 12px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.95rem;
+      transition: all 0.2s;
+    }
+    .btn:hover {
+      background: #45475a;
+      transform: translateY(-1px);
+    }
+    .btn.primary { background: #89b4fa; color: #1e1e2e; border-color: #89b4fa; }
+    .btn.danger { background: #f38ba8; color: #1e1e2e; border-color: #f38ba8; }
+    .section {
+      background: #181825;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+    .section h2 { color: #f9e2af; margin-bottom: 15px; font-size: 1.1rem; }
+    .info {
+      background: #11111b;
+      padding: 15px;
+      border-radius: 8px;
+      font-family: 'Consolas', monospace;
+      font-size: 0.85rem;
+      white-space: pre-wrap;
+      max-height: 200px;
+      overflow-y: auto;
+    }
+  </style>
+</head>
+<body>
+  <h1>🪟 BrowserWindow Demo</h1>
+  <p class="subtitle">کنترل کامل پنجره از Renderer</p>
+
+  <div class="grid">
+    <button class="btn" onclick="minimizeWindow()">Minimize</button>
+    <button class="btn" onclick="maximizeWindow()">Maximize/Restore</button>
+    <button class="btn" onclick="fullscreenWindow()">Fullscreen</button>
+    <button class="btn" onclick="toggleDevTools()">DevTools</button>
+    <button class="btn primary" onclick="createModal()">Open Modal</button>
+    <button class="btn primary" onclick="createSecond()">Open Second Window</button>
+    <button class="btn" onclick="showWindowCount()">Window Count</button>
+    <button class="btn danger" onclick="closeWindow()">Close Window</button>
+  </div>
+
+  <div class="section">
+    <h2>Window State</h2>
+    <div class="info" id="window-state">Click "Window Count" or check state...</div>
+  </div>
+
+  <div class="section">
+    <h2>Execute JavaScript</h2>
+    <div class="info" id="js-result">...</div>
+    <button class="btn" onclick="runJS()" style="margin-top: 10px;">Run: document.title</button>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

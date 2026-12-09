@@ -1,0 +1,12 @@
+{
+  "name": "session-11-browser-window",
+  "version": "1.0.0",
+  "description": "BrowserWindow deep dive",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^33.4.0"
+  }
+}
