@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>WebSocket Chat</title>
+<style>body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;text-align:center}.card{background:#313244;padding:20px;border-radius:12px;max-width:700px;margin:20px auto}input{width:100%;padding:10px;border-radius:8px;border:1px solid #45475a;background:#1e1e2e;color:#cdd6f4;margin:5px 0;box-sizing:border-box}button{background:#89b4fa;border:none;padding:10px 20px;border-radius:8px;margin:4px;cursor:pointer;font-weight:600}.btn-sec{background:#45475a;color:#cdd6f4}#messages{height:300px;overflow-y:auto;background:#1e1e2e;padding:15px;border-radius:8px;margin:15px 0;text-align:left;font-family:monospace;font-size:.85rem}.msg{margin-bottom:8px;padding:8px;background:#313244;border-radius:6px}.status{display:inline-block;padding:4px 12px;border-radius:20px;font-size:.8rem;font-weight:600}#status.connected{background:#a6e3a1;color:#1e1e2e}#status.disconnected{background:#f38ba8;color:#1e1e2e}#status.error{background:#f9e2af;color:#1e1e2e}</style>
+</head><body>
+<h1>💬 WebSocket Chat</h1>
+<div class="card">
+  <div style="display:flex;gap:10px;align-items:center;justify-content:center">
+    <input id="url" value="wss://echo.websocket.org" style="flex:1">
+    <button onclick="connect()">Connect</button>
+    <button class="btn-sec" onclick="disconnect()">Disconnect</button>
+  </div>
+  <span id="status" class="status disconnected">Disconnected</span>
+</div>
+<div class="card">
+  <div id="messages"></div>
+  <input id="msg" placeholder="Type a message..." onkeydown="if(event.key==='Enter')send()">
+  <button onclick="send()">Send</button>
+</div>
+<script>
+const messages=document.getElementById('messages');
+const statusEl=document.getElementById('status');
+function add(text,type='received'){
+  const div=document.createElement('div');
+  div.className='msg';
+  div.innerHTML=`<b style="color:${type==='sent'?'#89b4fa':'#a6e3a1'}">${type==='sent'?'You':'Server'}:</b> ${text}`;
+  messages.appendChild(div);
+  messages.scrollTop=messages.scrollHeight;
+}
+function setStatus(status,error){
+  statusEl.textContent=status+(error?': '+error:'');
+  statusEl.className='status '+status;
+}
+async function connect(){
+  const url=document.getElementById('url').value;
+  await window.ws.connect(url);
+}
+async function disconnect(){await window.ws.disconnect();}
+async function send(){
+  const input=document.getElementById('msg');
+  if(!input.value.trim())return;
+  const text=input.value.trim();
+  await window.ws.send(text);
+  add(text,'sent');
+  input.value='';
+}
+window.ws.onMessage(d=>{
+  const text=typeof d==='string'?d:(d.data||JSON.stringify(d));
+  add(text,'received');
+});
+window.ws.onStatus(d=>setStatus(d.status,d.error));
+</script>
+</body></html>
