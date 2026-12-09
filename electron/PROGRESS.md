@@ -64,7 +64,7 @@
 - [x] ۵۳ مرور Networking + Capstone
 
 ## فاز ۶ — ماژول‌های بومی و امنیت (۵۴–۶۷)
-- [ ] ۵۴ child_process
+- [x] ۵۴ child_process
 - [ ] ۵۵ Worker Threads
 - [ ] ۵۶ utilityProcess
 - [ ] ۵۷ Native Addons N-API

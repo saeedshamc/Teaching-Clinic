@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Process Runner</title>
+<style>body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;text-align:center}.card{background:#313244;padding:20px;border-radius:12px;max-width:700px;margin:20px auto}input{width:100%;padding:10px;border-radius:8px;border:1px solid #45475a;background:#1e1e2e;color:#cdd6f4;margin:5px 0;box-sizing:border-box}button{background:#89b4fa;border:none;padding:10px 20px;border-radius:8px;margin:4px;cursor:pointer;font-weight:600}.btn-sec{background:#45475a;color:#cdd6f4}pre{background:#1e1e2e;padding:15px;border-radius:8px;overflow-x:auto;font-size:.8rem;text-align:left;max-height:250px;overflow-y:auto;white-space:pre-wrap}</style>
+</head><body>
+<h1>⚙️ Process Runner</h1>
+<div class="card">
+  <input id="cmd" placeholder="node scripts/hello.js" value="scripts/hello.js">
+  <button onclick="runNode()">Run Node Script</button>
+  <button class="btn-sec" onclick="runGit()">Run git status</button>
+  <button class="btn-sec" onclick="runPing()">Run ping (stream)</button>
+</div>
+<div class="card"><h3>Output</h3><pre id="output">Click a button...</pre></div>
+<script>
+const output=document.getElementById('output');
+function log(t){output.textContent+=t+'\n';output.scrollTop=output.scrollHeight;}
+async function runNode(){
+  output.textContent='';
+  const script=document.getElementById('cmd').value;
+  const r=await window.proc.runNode(script,[]);
+  log('Exit: '+r.code);
+  log(r.stdout);
+  if(r.stderr)log('STDERR: '+r.stderr);
+}
+async function runGit(){
+  output.textContent='';
+  try{
+    const r=await window.proc.exec('git',['status','--short']);
+    log(r.stdout||'(clean)');
+  }catch(e){log('Error: '+e.error);}
+}
+async function runPing(){
+  output.textContent='';
+  const r=await window.proc.spawn('ping',['-n','4','localhost']);
+  log('Started process: '+r.id);
+}
+window.proc.onOutput(d=>log(`[${d.stream}] ${d.data}`));
+window.proc.onClosed(d=>log(`Process ${d.id} closed with code ${d.code}`));
+</script>
+</body></html>
