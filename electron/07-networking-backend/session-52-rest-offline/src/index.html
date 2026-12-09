@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Offline Notes</title>
+<style>body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;text-align:center}.card{background:#313244;padding:20px;border-radius:12px;max-width:800px;margin:20px auto}input,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #45475a;background:#1e1e2e;color:#cdd6f4;margin:5px 0;box-sizing:border-box;font-family:inherit}button{background:#89b4fa;border:none;padding:10px 20px;border-radius:8px;margin:4px;cursor:pointer;font-weight:600}.btn-sec{background:#45475a;color:#cdd6f4}.note{background:#1e1e2e;padding:15px;margin:10px 0;border-radius:8px;text-align:left}.note .meta{font-size:.75rem;color:#6c7086;margin-bottom:6px}.sync{display:inline-block;padding:2px 8px;border-radius:10px;font-size:.7rem;font-weight:600}.sync.pending{background:#f9e2af;color:#1e1e2e}.sync.synced{background:#a6e3a1;color:#1e1e2e}.online{color:#a6e3a1}.offline{color:#f38ba8}</style>
+</head><body>
+<h1>📝 Offline-First Notes</h1>
+<div class="card">
+  <span id="online-status" class="online">Checking...</span>
+  <button class="btn-sec" onclick="sync()">Sync Now</button>
+</div>
+<div class="card">
+  <input id="title" placeholder="Title"><textarea id="body" placeholder="Content..." rows="3"></textarea>
+  <button onclick="add()">Add Note</button>
+</div>
+<div class="card"><div id="notes"></div></div>
+<script>
+async function load(){
+  const online=await window.notes.isOnline();
+  document.getElementById('online-status').textContent=online?'● Online':'● Offline';
+  document.getElementById('online-status').className=online?'online':'offline';
+  const notes=await window.notes.list();
+  render(notes);
+}
+function render(notes){
+  document.getElementById('notes').innerHTML=notes.map(n=>`<div class="note"><div class="meta">${new Date(n.created_at).toLocaleString()} <span class="sync ${n.sync_status}">${n.sync_status}</span></div><b>${n.title}</b><p>${n.body||''}</p><button class="btn-sec" onclick="del(${n.id})">Delete</button></div>`).join('')||'<p style="color:#6c7086">No notes</p>';
+}
+async function add(){
+  const title=document.getElementById('title').value.trim();
+  const body=document.getElementById('body').value.trim();
+  if(!title)return;
+  await window.notes.add({title,body});
+  document.getElementById('title').value='';document.getElementById('body').value='';
+  load();
+}
+async function del(id){await window.notes.del(id);load();}
+async function sync(){await window.notes.sync();setTimeout(load,1000);}
+window.notes.onSynced(()=>load());
+load();
+setInterval(load,10000);
+</script>
+</body></html>

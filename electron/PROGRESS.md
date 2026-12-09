@@ -60,7 +60,7 @@
 - [x] ۴۹ fetch و net module
 - [x] ۵۰ WebSocket client
 - [x] ۵۱ سرور محلی (Express)
-- [ ] ۵۲ REST و Offline
+- [x] ۵۲ REST و Offline
 - [ ] ۵۳ مرور Networking + Capstone
 
 ## فاز ۶ — ماژول‌های بومی و امنیت (۵۴–۶۷)
