@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Fuses & Hardening</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'">
+<style>
+body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;text-align:center}
+.card{background:#313244;padding:20px;border-radius:12px;max-width:700px;margin:20px auto;text-align:left}
+table{width:100%;border-collapse:collapse}
+th,td{padding:8px 12px;border-bottom:1px solid #45475a;text-align:left}
+th{color:#89dceb}
+.on{color:#a6e3a1}.off{color:#f38ba8}
+h2{color:#89b4fa;text-align:center}
+</style>
+</head><body>
+<h2>🔐 Electron Fuses</h2>
+<div class="card">
+<p style="color:#6c7086">Fuses are flipped at build time on the packaged executable.
+Run <code>node fuse.js</code> after <code>electron-builder</code>.</p>
+<table>
+<tr><th>Fuse</th><th>Recommended</th><th>Why</th></tr>
+<tr><td>RunAsNode</td><td class="off">OFF</td><td>Prevent ELECTRON_RUN_AS_NODE abuse</td></tr>
+<tr><td>EnableCookieEncryption</td><td class="on">ON</td><td>Encrypt cookies at rest</td></tr>
+<tr><td>EnableNodeOptionsEnv</td><td class="off">OFF</td><td>Prevent NODE_OPTIONS injection</td></tr>
+<tr><td>EnableNodeCliInspect</td><td class="off">OFF</td><td>Prevent remote debugging</td></tr>
+<tr><td>AsarIntegrityValidation</td><td class="on">ON</td><td>Verify asar hasn't been tampered</td></tr>
+<tr><td>OnlyLoadAppFromAsar</td><td class="on">ON</td><td>Prevent loading loose files</td></tr>
+<tr><td>V8Snapshot</td><td class="on">ON</td><td>Dedicated browser V8 snapshot</td></tr>
+<tr><td>FileProtocolPrivileges</td><td class="off">OFF</td><td>Restrict file:// XHR/fetch</td></tr>
+</table>
+</div>
+<div class="card">
+<h3>webPreferences checklist</h3>
+<pre style="color:#a6e3a1;font-size:.85rem">contextIsolation: true
+nodeIntegration: false
+sandbox: true
+webSecurity: true
+allowRunningInsecureContent: false</pre>
+</div>
+<script src="app.js"></script>
+</body></html>

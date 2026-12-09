@@ -73,7 +73,7 @@
 - [x] ۶۰ مرور Native Modules
 - [x] ۶۱ Context Isolation و Sandbox
 - [x] ۶۲ CSP و Permissions
-- [ ] ۶۳ nodeIntegration و Fuses
+- [x] ۶۳ nodeIntegration و Fuses
 - [ ] ۶۴ محتوای ریموت
 - [ ] ۶۵ اعتبارسنجی IPC
 - [ ] ۶۶ Supply Chain Security
