@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Drag & Drop</title>
+<style>
+body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;text-align:center}
+.drop-zone{border:2px dashed #45475a;border-radius:12px;padding:40px;margin:20px auto;max-width:600px;transition:all .2s}
+.drop-zone.drag-over{border-color:#89b4fa;background:#313244}
+.file-item{background:#313244;padding:12px;margin:8px 0;border-radius:8px;display:flex;justify-content:space-between;align-items:center}
+button{background:#89b4fa;border:none;padding:8px 16px;border-radius:6px;margin:2px;cursor:pointer;font-weight:600;font-size:.85rem}
+.btn-sec{background:#45475a;color:#cdd6f4}
+</style>
+</head><body>
+<h1>📁 Drag & Drop Files</h1>
+<div class="drop-zone" id="drop-zone">
+  <p>فایل‌ها را اینجا رها کنید یا کلیک کنید</p>
+  <input type="file" id="file-input" multiple style="display:none">
+</div>
+<div id="file-list"></div>
+<button class="btn-sec" onclick="clearFiles()">Clear All</button>
+<script>
+const dropZone=document.getElementById('drop-zone');
+const fileList=document.getElementById('file-list');
+
+dropZone.addEventListener('dragover',e=>{e.preventDefault();dropZone.classList.add('drag-over');});
+dropZone.addEventListener('dragleave',()=>dropZone.classList.remove('drag-over'));
+dropZone.addEventListener('drop',e=>{
+  e.preventDefault();dropZone.classList.remove('drag-over');
+  const files=[...e.dataTransfer.files];
+  const paths=files.map(f=>window.files.getPathForFile(f));
+  window.files.notifyDropped(paths);
+});
+
+function render(files){
+  fileList.innerHTML=files.map(f=>`<div class="file-item"><span>${f.name} (${(f.size/1024).toFixed(1)}KB)</span><div><button onclick="openFile('${f.path}')">Open</button><button onclick="showFile('${f.path}')">Show</button><button onclick="dragFile('${f.path}')">Drag</button></div></div>`).join('');
+}
+function openFile(p){window.files.open(p);}
+function showFile(p){window.files.show(p);}
+function dragFile(p){window.files.startDrag(p);}
+function clearFiles(){window.files.clear();}
+window.files.onDropped(render);
+window.files.list().then(render);
+</script>
+</body></html>

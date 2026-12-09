@@ -45,7 +45,7 @@
 - [x] ۳۶ Dialog
 - [x] ۳۷ Clipboard
 - [x] ۳۸ Global Shortcut
-- [ ] ۳۹ Drag & Drop فایل
+- [x] ۳۹ Drag & Drop فایل
 - [ ] ۴۰ shell و Utility
 - [ ] ۴۱ Protocol و Deep Link
 - [ ] ۴۲ مدیریت چند پنجره
