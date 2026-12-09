@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Shell Utilities</title>
+<style>body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;text-align:center}.card{background:#313244;padding:20px;border-radius:12px;max-width:700px;margin:20px auto}button{background:#89b4fa;border:none;padding:10px 20px;border-radius:8px;margin:4px;cursor:pointer;font-weight:600}.btn-sec{background:#45475a;color:#cdd6f4}input{width:100%;padding:10px;border-radius:8px;border:1px solid #45475a;background:#1e1e2e;color:#cdd6f4;margin:5px 0;box-sizing:border-box}table{width:100%;border-collapse:collapse;font-size:.85rem}th,td{padding:8px;text-align:left;border-bottom:1px solid #45475a}th{color:#6c7086}#status{margin-top:10px;color:#a6e3a1;font-family:monospace;font-size:.8rem}</style>
+</head><body>
+<h1>🖥️ Shell Utilities</h1>
+<div class="card">
+  <h3>Open URL</h3>
+  <input id="url" placeholder="https://example.com"><button onclick="openUrl()">Open</button>
+</div>
+<div class="card">
+  <h3>System Paths</h3>
+  <table><thead><tr><th>Name</th><th>Path</th></tr></thead><tbody id="paths"></tbody></table>
+</div>
+<div class="card">
+  <h3>Actions</h3>
+  <button class="btn-sec" onclick="beep()">Beep</button>
+  <button class="btn-sec" onclick="showDesktop()">Open Desktop</button>
+  <button class="btn-sec" onclick="showDownloads()">Open Downloads</button>
+</div>
+<div id="status"></div>
+<script>
+async function openUrl(){
+  const url=document.getElementById('url').value;
+  try{await window.shell.openUrl(url);status('Opened: '+url);}catch(e){status('Error: '+e.message);}
+}
+async function beep(){await window.shell.beep();status('Beeped');}
+async function showDesktop(){const p=await window.shell.getPath('desktop');await window.shell.openPath(p);}
+async function showDownloads(){const p=await window.shell.getPath('downloads');await window.shell.openPath(p);}
+async function loadPaths(){
+  const paths=await window.shell.listPaths();
+  document.getElementById('paths').innerHTML=Object.entries(paths).map(([k,v])=>`<tr><td>${k}</td><td style="font-family:monospace;font-size:.75rem">${v}</td></tr>`).join('');
+}
+function status(t){document.getElementById('status').textContent=t;}
+loadPaths();
+</script>
+</body></html>
