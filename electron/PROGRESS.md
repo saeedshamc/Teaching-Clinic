@@ -43,7 +43,7 @@
 - [x] ۳۴ Tray
 - [x] ۳۵ Notification
 - [x] ۳۶ Dialog
-- [ ] ۳۷ Clipboard
+- [x] ۳۷ Clipboard
 - [ ] ۳۸ Global Shortcut
 - [ ] ۳۹ Drag & Drop فایل
 - [ ] ۴۰ shell و Utility
