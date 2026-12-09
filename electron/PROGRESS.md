@@ -24,7 +24,7 @@
 - [x] ۱۹ ipcRenderer.send/on
 - [x] ۲۰ ipcMain.on
 - [x] ۲۱ invoke/handle
-- [ ] ۲۲ IPC تایپ‌دار
+- [x] ۲۲ IPC تایپ‌دار
 - [ ] ۲۳ MessagePort و MessageChannel
 - [ ] ۲۴ امنیت IPC + Capstone
 

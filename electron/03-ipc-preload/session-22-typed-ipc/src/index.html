@@ -1,0 +1,19 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Typed IPC</title>
+<style>body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;max-width:600px;margin:auto}input{width:100%;padding:10px;border-radius:8px;border:1px solid #45475a;background:#313244;color:#cdd6f4;margin:5px 0;box-sizing:border-box}button{background:#89b4fa;border:none;padding:10px 18px;border-radius:8px;cursor:pointer;font-weight:600;margin-top:8px}#err{color:#f38ba8}#list{margin-top:15px}.u{background:#313244;padding:10px;margin:5px 0;border-radius:8px;display:flex;justify-content:space-between}</style>
+</head><body>
+<h1>👥 Typed IPC Demo</h1>
+<input id="name" placeholder="نام"><input id="age" type="number" placeholder="سن"><input id="email" placeholder="ایمیل">
+<button onclick="save()">Save User</button>
+<div id="err"></div><div id="list"></div>
+<script>
+async function render(){const us=await window.users.list();document.getElementById('list').innerHTML=us.map(u=>`<div class="u"><span>#${u.id} ${u.name}, ${u.age}, ${u.email}</span><button onclick="del(${u.id})">✕</button></div>`).join('');}
+async function save(){
+  document.getElementById('err').textContent='';
+  try{
+    await window.users.save({name:document.getElementById('name').value,age:parseInt(document.getElementById('age').value),email:document.getElementById('email').value});
+    render();
+  }catch(e){document.getElementById('err').textContent='Error: '+e.message;}
+}
+async function del(id){await window.users.del(id);render();}
+render();
+</script></body></html>
