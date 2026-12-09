@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>System Monitor</title>
+<style>
+body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px}
+h1{margin-bottom:5px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:1000px}
+.card{background:#313244;padding:20px;border-radius:12px}
+button{background:#89b4fa;border:none;padding:10px 20px;border-radius:8px;margin:4px;cursor:pointer;font-weight:600}
+.btn-sec{background:#45475a;color:#cdd6f4}
+#result{font-family:monospace;font-size:.85rem;color:#a6e3a1;white-space:pre-wrap;margin-top:10px;min-height:40px}
+.stat{display:inline-block;background:#1e1e2e;padding:8px 14px;border-radius:8px;margin:4px;font-size:.9rem}
+.stat b{color:#89b4fa}
+.progress{height:8px;background:#45475a;border-radius:4px;margin:10px 0;overflow:hidden}
+.progress>div{height:100%;background:#a6e3a1;transition:width .3s}
+</style>
+</head><body>
+<h1>📊 System Monitor — همهٔ تکنیک‌ها</h1>
+<p style="color:#6c7086">child_process • Worker Threads • utilityProcess</p>
+<div class="grid">
+<div class="card">
+<h3>System Info (child_process)</h3>
+<button onclick="sysInfo()">Refresh</button>
+<div id="sys"></div>
+</div>
+<div class="card">
+<h3>File Hash (Worker Thread)</h3>
+<input id="fpath" placeholder="/path/to/file" style="width:100%;padding:8px;border-radius:6px;border:1px solid #45475a;background:#1e1e2e;color:#cdd6f4;margin:4px 0">
+<button onclick="hash()">SHA-256</button>
+<div class="progress"><div id="bar" style="width:0%"></div></div>
+<div id="hash"></div>
+</div>
+<div class="card">
+<h3>Log Analysis (utilityProcess)</h3>
+<input id="lpath" placeholder="/path/to/app.log" style="width:100%;padding:8px;border-radius:6px;border:1px solid #45475a;background:#1e1e2e;color:#cdd6f4;margin:4px 0">
+<button onclick="analyze()">Analyze</button>
+<div id="log"></div>
+</div>
+<div class="card">
+<h3>Log</h3>
+<div id="result"></div>
+</div>
+</div>
+<script>
+const out = (t) => document.getElementById('result').textContent = t;
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+
+async function sysInfo(){
+  const r = await window.monitor.sysInfo();
+  if(r.error){ document.getElementById('sys').innerHTML = '<span style="color:#f38ba8">'+esc(r.error)+'</span>'; return; }
+  document.getElementById('sys').innerHTML = [
+    `<span class="stat"><b>OS</b> ${r.platform}/${r.arch}</span>`,
+    `<span class="stat"><b>CPU</b> ${r.cpus} cores</span>`,
+    `<span class="stat"><b>RAM</b> ${r.freeMemMB}/${r.totalMemMB} MB free</span>`,
+    `<span class="stat"><b>Uptime</b> ${Math.round(r.uptime/60)} min</span>`,
+    `<span class="stat"><b>Load</b> ${r.loadavg.map(x=>x.toFixed(2)).join(' / ')}</span>`,
+  ].join('');
+}
+
+window.monitor.onHashProgress(d => {
+  document.getElementById('bar').style.width = d.pct + '%';
+});
+
+async function hash(){
+  const p = document.getElementById('fpath').value.trim();
+  if(!p) return out('enter a file path');
+  document.getElementById('bar').style.width='0%';
+  try{
+    const r = await window.monitor.hashFile(p);
+    document.getElementById('bar').style.width='100%';
+    document.getElementById('hash').innerHTML = `<b>SHA-256:</b> ${r.hash}<br><b>Size:</b> ${(r.size/1048576).toFixed(2)} MB`;
+  }catch(e){ document.getElementById('hash').innerHTML='<span style="color:#f38ba8">'+esc(e.message)+'</span>'; }
+}
+
+async function analyze(){
+  const p = document.getElementById('lpath').value.trim();
+  if(!p) return out('enter a log path');
+  try{
+    const r = await window.monitor.analyzeLog(p);
+    const s = r.stats;
+    document.getElementById('log').innerHTML =
+      `total: ${s.total} | errors: <span style="color:#f38ba8">${s.errors}</span> | warnings: <span style="color:#f9e2af">${s.warnings}</span> | info: ${s.info}<br>` +
+      `<b>Top IPs:</b> ` + r.topIps.map(t=>`${t.ip}(${t.count})`).join(', ');
+  }catch(e){ document.getElementById('log').innerHTML='<span style="color:#f38ba8">'+esc(e.message)+'</span>'; }
+}
+</script>
+</body></html>

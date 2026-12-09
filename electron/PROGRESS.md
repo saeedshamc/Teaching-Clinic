@@ -70,7 +70,7 @@
 - [x] ۵۷ Native Addons N-API
 - [x] ۵۸ Sidecar با Python
 - [x] ۵۹ Sidecar با Go/Rust + SerialPort
-- [ ] ۶۰ مرور Native Modules
+- [x] ۶۰ مرور Native Modules
 - [ ] ۶۱ Context Isolation و Sandbox
 - [ ] ۶۲ CSP و Permissions
 - [ ] ۶۳ nodeIntegration و Fuses
