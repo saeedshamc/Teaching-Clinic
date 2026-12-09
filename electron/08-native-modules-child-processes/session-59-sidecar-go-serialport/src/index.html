@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Go Sidecar + Serial</title>
+<style>
+body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;text-align:center}
+.card{background:#313244;padding:20px;border-radius:12px;max-width:650px;margin:20px auto}
+input,select{padding:10px;border-radius:8px;border:1px solid #45475a;background:#1e1e2e;color:#cdd6f4;margin:4px}
+button{background:#89b4fa;border:none;padding:10px 20px;border-radius:8px;margin:4px;cursor:pointer;font-weight:600}
+.btn-sec{background:#45475a;color:#cdd6f4}
+#result{font-family:monospace;font-size:.9rem;color:#a6e3a1;margin:15px 0;min-height:50px;white-space:pre-wrap;text-align:left;direction:ltr}
+#status{color:#f9e2af;font-size:.9rem}
+section{margin:15px 0;text-align:left}
+h3{margin:8px 0;color:#89dceb}
+</style>
+</head><body>
+<h1>🦫 Go Sidecar + SerialPort</h1>
+<div id="status">checking…</div>
+<div class="card">
+<section>
+<h3>Go sidecar</h3>
+<div>
+<input id="val" type="number" value="42">
+<button onclick="echo()">echo</button>
+<button onclick="stats()">stats([1..10])</button>
+<button onclick="serialList()">serial-list (go)</button>
+</div>
+</section>
+<section>
+<h3>Serial ports (Node)</h3>
+<div>
+<button onclick="listPorts()">List ports</button>
+<select id="port"></select>
+<input id="baud" type="number" value="9600" style="width:90px">
+<button class="btn-sec" onclick="readPort()">Read 3s</button>
+<input id="tx" placeholder="data to send" style="width:160px">
+<button class="btn-sec" onclick="transact()">Transact</button>
+</div>
+</section>
+<div id="result"></div>
+</div>
+<script>
+const out = (t) => document.getElementById('result').textContent = t;
+window.addEventListener('DOMContentLoaded', async () => {
+  const s = await window.go.status();
+  document.getElementById('status').textContent = s.running ? '● sidecar running' : '○ sidecar not running (build: cd sidecar-go && go build -o sidecar-demo .)';
+});
+const j = (x) => JSON.stringify(x, null, 2);
+async function echo(){ try{ out(j(await window.go.echo(parseFloat(document.getElementById('val').value)))); }catch(e){ out('ERR: '+e.message);} }
+async function stats(){ try{ out(j(await window.go.stats([1,2,3,4,5,6,7,8,9,10]))); }catch(e){ out('ERR: '+e.message);} }
+async function serialList(){ try{ out(j(await window.go.serialList())); }catch(e){ out('ERR: '+e.message);} }
+async function listPorts(){
+  try{
+    const ports = await window.serial.list();
+    const sel = document.getElementById('port');
+    sel.innerHTML = ports.map(p=>`<option value="${p.path}">${p.path} — ${p.manufacturer||p.friendlyName||''}</option>`).join('') || '<option value="">no ports</option>';
+    out(j(ports));
+  }catch(e){ out('ERR: '+e.message); }
+}
+async function readPort(){
+  const p = document.getElementById('port').value;
+  if(!p) return out('select a port first');
+  try{ out(j(await window.serial.read(p,{baudRate:+document.getElementById('baud').value,durationMs:3000}))); }catch(e){ out('ERR: '+e.message); }
+}
+async function transact(){
+  const p = document.getElementById('port').value;
+  if(!p) return out('select a port first');
+  try{ out(await window.serial.transact(p,document.getElementById('tx').value,{baudRate:+document.getElementById('baud').value})); }catch(e){ out('ERR: '+e.message); }
+}
+</script>
+</body></html>

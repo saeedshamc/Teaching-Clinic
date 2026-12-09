@@ -69,7 +69,7 @@
 - [x] ۵۶ utilityProcess
 - [x] ۵۷ Native Addons N-API
 - [x] ۵۸ Sidecar با Python
-- [ ] ۵۹ Sidecar با Go/Rust + SerialPort
+- [x] ۵۹ Sidecar با Go/Rust + SerialPort
 - [ ] ۶۰ مرور Native Modules
 - [ ] ۶۱ Context Isolation و Sandbox
 - [ ] ۶۲ CSP و Permissions

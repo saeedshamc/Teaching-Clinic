@@ -1,0 +1,1 @@
+{"name":"session-59-sidecar-go","version":"1.0.0","main":"main.js","scripts":{"start":"electron .","build:go":"cd sidecar-go && go build -o sidecar-demo ."},"devDependencies":{"electron":"^33.4.0"},"dependencies":{"serialport":"^12.0.0","@serialport/parser-readline":"^12.0.0"}}
