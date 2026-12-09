@@ -1,0 +1,10 @@
+{
+  "name": "session-06-async-await",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "promises": "node src/promises.js",
+    "async": "node src/async-await.js",
+    "parallel": "node src/parallel.js"
+  }
+}
