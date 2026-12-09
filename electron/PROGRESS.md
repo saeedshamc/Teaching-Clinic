@@ -29,7 +29,7 @@
 - [x] ۲۴ امنیت IPC + Capstone
 
 ## فاز ۳ — رابط کاربری رندرر (۲۵–۳۲)
-- [ ] ۲۵ HTML/CSS در رندرر
+- [x] ۲۵ HTML/CSS در رندرر
 - [ ] ۲۶ Vite در Electron
 - [ ] ۲۷ React در Electron
 - [ ] ۲۸ Vue در Electron

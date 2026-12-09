@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head><meta charset="UTF-8">
+<title>Dashboard</title><link rel="stylesheet" href="./style.css"></head>
+<body>
+<header><h1>📊 Dashboard</h1><button id="theme-btn">Toggle Theme</button></header>
+<main class="grid">
+  <div class="card"><h2>Users</h2><div class="stat">1,234</div><div class="trend up">+12%</div></div>
+  <div class="card"><h2>Revenue</h2><div class="stat">$45.2K</div><div class="trend up">+8%</div></div>
+  <div class="card"><h2>Orders</h2><div class="stat">856</div><div class="trend down">-3%</div></div>
+  <div class="card"><h2>Uptime</h2><div class="stat">99.9%</div><div class="trend up">+0.1%</div></div>
+</main>
+<div class="chart"><canvas id="chart"></canvas></div>
+<script src="./renderer.js"></script>
+</body></html>
