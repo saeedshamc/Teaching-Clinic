@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Worker Threads</title>
+<style>body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;text-align:center}.card{background:#313244;padding:20px;border-radius:12px;max-width:700px;margin:20px auto}button{background:#89b4fa;border:none;padding:10px 20px;border-radius:8px;margin:4px;cursor:pointer;font-weight:600}.btn-sec{background:#45475a;color:#cdd6f4}#workers{font-family:monospace;font-size:.85rem;text-align:left}#log{font-family:monospace;font-size:.8rem;text-align:left;max-height:200px;overflow-y:auto;background:#1e1e2e;padding:10px;border-radius:8px;margin-top:10px}</style>
+</head><body>
+<h1>🧵 Worker Threads</h1>
+<div class="card">
+  <button onclick="createWorker()">+ Create Worker</button>
+  <button class="btn-sec" onclick="computeAll()">Compute All (1M items)</button>
+</div>
+<div class="card"><h3>Workers</h3><div id="workers"></div></div>
+<div class="card"><h3>Log</h3><div id="log"></div></div>
+<script>
+let workers=[];
+const log=document.getElementById('log');
+function addLog(t){log.innerHTML=`<div>[${new Date().toLocaleTimeString()}] ${t}</div>`+log.innerHTML;}
+async function createWorker(){
+  const r=await window.worker.create();
+  workers.push(r.id);
+  render();
+  addLog('Worker '+r.id+' created');
+}
+function render(){
+  document.getElementById('workers').innerHTML=workers.map(id=>`<div>Worker #${id} <button class="btn-sec" onclick="compute(${id})">Compute</button> <button class="btn-sec" onclick="kill(${id})">Kill</button></div>`).join('')||'No workers';
+}
+async function compute(id){
+  const data=Array.from({length:1000000},(_,i)=>i);
+  await window.worker.compute(id,data);
+  addLog('Compute sent to worker '+id);
+}
+async function computeAll(){for(const id of workers)await compute(id);}
+async function kill(id){await window.worker.terminate(id);workers=workers.filter(w=>w!==id);render();addLog('Worker '+id+' killed');}
+window.worker.onMessage(d=>{if(d.type==='result')addLog(`Worker ${d.workerId}: ${d.result.toFixed(2)} (${d.duration}ms)`);else addLog(`Worker ${d.workerId}: ${JSON.stringify(d)}`);});
+window.worker.onError(d=>addLog(`Worker ${d.workerId} ERROR: ${d.error}`));
+window.worker.onExit(d=>addLog(`Worker ${d.workerId} exited: ${d.code}`));
+</script>
+</body></html>
