@@ -32,7 +32,7 @@
 - [x] ۲۵ HTML/CSS در رندرر
 - [x] ۲۶ Vite در Electron
 - [x] ۲۷ React در Electron
-- [ ] ۲۸ Vue در Electron
+- [x] ۲۸ Vue در Electron
 - [ ] ۲۹ Tailwind CSS
 - [ ] ۳۰ Dark Mode و Theme
 - [ ] ۳۱ Frameless Window و Titlebar
