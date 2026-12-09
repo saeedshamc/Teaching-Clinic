@@ -21,7 +21,7 @@
 - [x] ۱۶ Session/Partition و چند پنجره
 - [x] ۱۷ مرور + Capstone مبانی
 - [x] ۱۸ Preload و contextBridge
-- [ ] ۱۹ ipcRenderer.send/on
+- [x] ۱۹ ipcRenderer.send/on
 - [ ] ۲۰ ipcMain.on
 - [ ] ۲۱ invoke/handle
 - [ ] ۲۲ IPC تایپ‌دار

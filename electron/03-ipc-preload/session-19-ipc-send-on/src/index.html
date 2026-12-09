@@ -1,0 +1,16 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><title>IPC send/on</title>
+<style>body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:25px}#msgs{background:#313244;padding:15px;border-radius:8px;height:300px;overflow-y:auto;font-family:monospace;font-size:.85rem}#input{width:60%;padding:10px;border-radius:8px;border:1px solid #45475a;background:#313244;color:#cdd6f4}button{background:#89b4fa;border:none;padding:10px 18px;border-radius:8px;margin-left:8px;cursor:pointer;font-weight:600}#hb{color:#a6e3a1;font-size:.8rem}</style>
+</head><body>
+<h1>💬 IPC send/on</h1>
+<div id="hb"></div>
+<div id="msgs"></div>
+<input id="input" placeholder="پیام..." onkeydown="if(event.key==='Enter')send()"><button onclick="send()">Send</button>
+<script>
+const msgs=document.getElementById('msgs');
+function add(d){msgs.innerHTML+=`<div>[${new Date(d.ts).toLocaleTimeString()}] ${d.from}: ${d.text}</div>`;msgs.scrollTop=msgs.scrollHeight;}
+function send(){const i=document.getElementById('input');if(i.value.trim()){window.chat.send(i.value.trim());i.value='';}}
+window.chat.onBroadcast(add);
+window.chat.onHeartbeat(d=>document.getElementById('hb').textContent=`heartbeat: ${new Date(d.time).toLocaleTimeString()}`);
+window.chat.requestLogs();
+window.chat.onLogs(logs=>logs.forEach(add));
+</script></body></html>
