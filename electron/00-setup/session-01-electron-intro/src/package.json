@@ -1,0 +1,12 @@
+{
+  "name": "session-01-electron-intro",
+  "version": "1.0.0",
+  "description": "Minimal Electron app — first run",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^33.0.0"
+  }
+}
