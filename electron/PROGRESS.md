@@ -36,7 +36,7 @@
 - [x] ۲۹ Tailwind CSS
 - [x] ۳۰ Dark Mode و Theme
 - [x] ۳۱ Frameless Window و Titlebar
-- [ ] ۳۲ RTL و رابط فارسی + مرور
+- [x] ۳۲ RTL و رابط فارسی + مرور
 
 ## فاز ۴ — قابلیت‌های بومی دسکتاپ (۳۳–۴۲)
 - [ ] ۳۳ Menu

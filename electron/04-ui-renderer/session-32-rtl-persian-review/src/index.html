@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>اپلیکیشن فارسی</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: Tahoma, "Segoe UI", sans-serif;
+    background: #f8f9fa;
+    color: #1a1a2e;
+    padding: 24px;
+  }
+  .container { max-width: 900px; margin: auto; }
+  header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; }
+  h1 { font-size: 1.8rem; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin-bottom: 24px; }
+  .stat-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.08);
+    text-align: center;
+  }
+  .stat-card .num { font-size: 2rem; font-weight: 700; color: #2563eb; }
+  .stat-card .label { color: #6c757d; font-size: .9rem; margin-top: 4px; }
+  .section { background: #fff; border-radius: 12px; padding: 20px; margin-bottom: 16px; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { padding: 12px; text-align: right; border-bottom: 1px solid #e9ecef; }
+  th { background: #f8f9fa; font-weight: 600; }
+  .badge { display: inline-block; padding: 4px 12px; border-radius: 20px; font-size: .8rem; font-weight: 600; }
+  .badge.success { background: #d1fae5; color: #065f46; }
+  .badge.warning { background: #fef3c7; color: #92400e; }
+  .btn { background: #2563eb; color: #fff; border: none; padding: 10px 20px; border-radius: 8px; cursor: pointer; font-weight: 600; }
+  .btn:hover { background: #1d4ed8; }
+  .icon-flip { transform: scaleX(-1); display: inline-block; }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>📊 داشبورد مدیریت</h1>
+    <button class="btn">+ کاربر جدید <span class="icon-flip">→</span></button>
+  </header>
+
+  <div class="stats">
+    <div class="stat-card"><div class="num" id="users">۱۲٬۵۴۳</div><div class="label">کاربران</div></div>
+    <div class="stat-card"><div class="num" id="revenue">۸۴٫۲ هزار</div><div class="label">درآمد</div></div>
+    <div class="stat-card"><div class="num" id="orders">۳٬۴۲۱</div><div class="label">سفارشات</div></div>
+    <div class="stat-card"><div class="num">۹۹٫۹٪</div><div class="label">آپ‌تایم</div></div>
+  </div>
+
+  <div class="section">
+    <h2 style="margin-bottom:16px">آخرین فعالیت‌ها</h2>
+    <table>
+      <thead>
+        <tr><th>کاربر</th><th>فعالیت</th><th>وضعیت</th><th>زمان</th></tr>
+      </thead>
+      <tbody id="activity">
+        <tr><td>علی محمدی</td><td>ثبت‌نام جدید</td><td><span class="badge success">موفق</span></td><td>۲ دقیقه پیش</td></tr>
+        <tr><td>سارا احمدی</td><td>سفارش #۴۵۲۱</td><td><span class="badge success">موفق</span></td><td>۱۵ دقیقه پیش</td></tr>
+        <tr><td>رضا کریمی</td><td>پرداخت ناموفق</td><td><span class="badge warning">خطا</span></td><td>۱ ساعت پیش</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section">
+    <h2 style="margin-bottom:12px">تاریخ و اعداد</h2>
+    <p id="datetime" style="color:#6c757d"></p>
+  </div>
+</div>
+
+<script>
+// اعداد و تاریخ فارسی
+function toFaNum(n) { return n.toLocaleString("fa-IR"); }
+function toFaDate(d) { return new Intl.DateTimeFormat("fa-IR", { dateStyle: "full", timeStyle: "short" }).format(d); }
+
+// آپدیت dynamic values
+document.getElementById("users").textContent = toFaNum(12543);
+document.getElementById("orders").textContent = toFaNum(3421);
+document.getElementById("datetime").textContent = toFaDate(new Date());
+</script>
+</body>
+</html>
