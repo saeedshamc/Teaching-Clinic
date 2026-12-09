@@ -11,7 +11,7 @@
 - [x] ۸ Node.js: fs، path، process
 - [x] ۹ Node.js: events، streams، buffers
 
-## فاز ۲ — مبانی Electron و IPC (۱۰–۲۴)
+## فاز ۲ ✅ — مبانی Electron و IPC (۱۰–۲۴)
 - [x] ۱۰ معماری Main/Renderer
 - [x] ۱۱ BrowserWindow
 - [x] ۱۲ چرخه‌ی عمر app
