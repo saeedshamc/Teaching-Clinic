@@ -20,7 +20,7 @@
 - [x] ۱۵ webContents و navigation
 - [x] ۱۶ Session/Partition و چند پنجره
 - [x] ۱۷ مرور + Capstone مبانی
-- [ ] ۱۸ Preload و contextBridge
+- [x] ۱۸ Preload و contextBridge
 - [ ] ۱۹ ipcRenderer.send/on
 - [ ] ۲۰ ipcMain.on
 - [ ] ۲۱ invoke/handle

@@ -1,0 +1,15 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Preload Demo</title>
+<style>body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px}button{background:#89b4fa;border:none;padding:10px 18px;border-radius:8px;margin:4px;cursor:pointer;font-weight:600}#out{background:#313244;padding:15px;border-radius:8px;margin-top:15px;font-family:monospace}</style>
+</head><body>
+<h1>🌉 contextBridge Demo</h1>
+<input id="name" placeholder="نام شما" style="padding:10px;border-radius:8px;border:1px solid #45475a;background:#313244;color:#cdd6f4">
+<button onclick="greet()">Greet</button>
+<button onclick="env()">Get Platform</button>
+<div id="out"></div>
+<script>
+async function greet(){const n=document.getElementById('name').value||'کاربر';const r=await window.api.greet(n);document.getElementById('out').textContent=r;}
+async function env(){const p=await window.api.getEnv();document.getElementById('out').textContent='Platform: '+p;}
+// renderer به ipcRenderer خام دسترسی ندارد:
+console.log('ipcRenderer in renderer:', typeof ipcRenderer); // undefined
+console.log('require in renderer:', typeof require); // undefined
+</script></body></html>
