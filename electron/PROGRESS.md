@@ -42,7 +42,7 @@
 - [x] ۳۳ Menu
 - [x] ۳۴ Tray
 - [x] ۳۵ Notification
-- [ ] ۳۶ Dialog
+- [x] ۳۶ Dialog
 - [ ] ۳۷ Clipboard
 - [ ] ۳۸ Global Shortcut
 - [ ] ۳۹ Drag & Drop فایل
