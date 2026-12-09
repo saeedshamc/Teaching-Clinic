@@ -17,7 +17,7 @@
 
 ## فاز ۲ — گروه‌ها، گزینه‌ها و کمیت‌های پیشرفته (۱۱ جلسه)
 
-- [ ] session-11 — گروه‌های capturing
+- [x] session-11 — گروه‌های capturing
 - [ ] session-12 — گروه‌های non-capturing
 - [ ] session-13 — گروه‌های نام‌دار
 - [ ] session-14 — backreference
