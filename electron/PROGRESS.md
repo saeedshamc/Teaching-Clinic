@@ -1,0 +1,121 @@
+# پیشرفت دورهٔ Electron
+
+## فاز ۱ — Setup و پیش‌نیازها (۱–۹)
+- [ ] ۱ Electron چیست + نصب Node.js
+- [ ] ۲ VS Code + Electron Forge + اولین پروژه
+- [ ] ۳ Git و GitHub
+- [ ] ۴ JavaScript مدرن
+- [ ] ۵ TypeScript
+- [ ] ۶ Async/Await و Promises
+- [ ] ۷ npm و package.json
+- [ ] ۸ Node.js: fs، path، process
+- [ ] ۹ Node.js: events، streams، buffers
+
+## فاز ۲ — مبانی Electron و IPC (۱۰–۲۴)
+- [ ] ۱۰ معماری Main/Renderer
+- [ ] ۱۱ BrowserWindow
+- [ ] ۱۲ چرخه‌ی عمر app
+- [ ] ۱۳ ساختار پروژه و DevTools
+- [ ] ۱۴ Process Model
+- [ ] ۱۵ webContents و navigation
+- [ ] ۱۶ Session/Partition و چند پنجره
+- [ ] ۱۷ مرور + Capstone مبانی
+- [ ] ۱۸ Preload و contextBridge
+- [ ] ۱۹ ipcRenderer.send/on
+- [ ] ۲۰ ipcMain.on
+- [ ] ۲۱ invoke/handle
+- [ ] ۲۲ IPC تایپ‌دار
+- [ ] ۲۳ MessagePort و MessageChannel
+- [ ] ۲۴ امنیت IPC + Capstone
+
+## فاز ۳ — رابط کاربری رندرر (۲۵–۳۲)
+- [ ] ۲۵ HTML/CSS در رندرر
+- [ ] ۲۶ Vite در Electron
+- [ ] ۲۷ React در Electron
+- [ ] ۲۸ Vue در Electron
+- [ ] ۲۹ Tailwind CSS
+- [ ] ۳۰ Dark Mode و Theme
+- [ ] ۳۱ Frameless Window و Titlebar
+- [ ] ۳۲ RTL و رابط فارسی + مرور
+
+## فاز ۴ — قابلیت‌های بومی دسکتاپ (۳۳–۴۲)
+- [ ] ۳۳ Menu
+- [ ] ۳۴ Tray
+- [ ] ۳۵ Notification
+- [ ] ۳۶ Dialog
+- [ ] ۳۷ Clipboard
+- [ ] ۳۸ Global Shortcut
+- [ ] ۳۹ Drag & Drop فایل
+- [ ] ۴۰ shell و Utility
+- [ ] ۴۱ Protocol و Deep Link
+- [ ] ۴۲ مدیریت چند پنجره
+
+## فاز ۵ — ذخیره‌سازی و شبکه (۴۳–۵۳)
+- [ ] ۴۳ electron-store
+- [ ] ۴۴ SQLite با better-sqlite3
+- [ ] ۴۵ IndexedDB در رندرر
+- [ ] ۴۶ فایل و safeStorage
+- [ ] ۴۷ JSON/Config storage
+- [ ] ۴۸ مرور Storage + Capstone
+- [ ] ۴۹ fetch و net module
+- [ ] ۵۰ WebSocket client
+- [ ] ۵۱ سرور محلی (Express)
+- [ ] ۵۲ REST و Offline
+- [ ] ۵۳ مرور Networking + Capstone
+
+## فاز ۶ — ماژول‌های بومی و امنیت (۵۴–۶۷)
+- [ ] ۵۴ child_process
+- [ ] ۵۵ Worker Threads
+- [ ] ۵۶ utilityProcess
+- [ ] ۵۷ Native Addons N-API
+- [ ] ۵۸ Sidecar با Python
+- [ ] ۵۹ Sidecar با Go/Rust + SerialPort
+- [ ] ۶۰ مرور Native Modules
+- [ ] ۶۱ Context Isolation و Sandbox
+- [ ] ۶۲ CSP و Permissions
+- [ ] ۶۳ nodeIntegration و Fuses
+- [ ] ۶۴ محتوای ریموت
+- [ ] ۶۵ اعتبارسنجی IPC
+- [ ] ۶۶ Supply Chain Security
+- [ ] ۶۷ Security Audit Capstone
+
+## فاز ۷ — تست، دیباگ و Performance (۶۸–۷۷)
+- [ ] ۶۸ Vitest
+- [ ] ۶۹ Jest و Mocking
+- [ ] ۷۰ Playwright برای Electron
+- [ ] ۷۱ دیباگ Main و Renderer
+- [ ] ۷۲ Logging و Error Tracking
+- [ ] ۷۳ Capstone Testing
+- [ ] ۷۴ بهینه‌سازی زمان راه‌اندازی
+- [ ] ۷۵ Memory Profiling
+- [ ] ۷۶ بهینه‌سازی Renderer و Bundle
+- [ ] ۷۷ Capstone Performance
+
+## فاز ۸ — بسته‌بندی و توزیع (۷۸–۸۵)
+- [ ] ۷۸ electron-builder مقدمه
+- [ ] ۷۹ electron-builder پیکربندی عمیق
+- [ ] ۸۰ ASAR و Integrity
+- [ ] ۸۱ NSIS/MSI ویندوز
+- [ ] ۸۲ DMG مک
+- [ ] ۸۳ AppImage/deb/rpm لینوکس
+- [ ] ۸۴ Code Signing
+- [ ] ۸۵ Notarization و Capstone
+
+## فاز ۹ — آپدیت خودکار و Legacy (۸۶–۹۴)
+- [ ] ۸۶ electron-updater مبانی
+- [ ] ۸۷ سرور آپدیت
+- [ ] ۸۸ GitHub Actions CI
+- [ ] ۸۹ بیلد چندسیستم‌عاملی
+- [ ] ۹۰ Capstone Auto-update
+- [ ] ۹۱ Legacy: remote module
+- [ ] ۹۲ Legacy: nodeIntegration و IPC قدیمی
+- [ ] ۹۳ Legacy: electron-packager و مهاجرت
+- [ ] ۹۴ Breaking Changes
+
+## فاز ۱۰ — پیشرفته و Capstone (۹۵–۱۰۰)
+- [ ] ۹۵ WebContentsView
+- [ ] ۹۶ Offscreen Rendering و Accessibility
+- [ ] ۹۷ i18n
+- [ ] ۹۸ Capstone: اپ یادداشت
+- [ ] ۹۹ Capstone: ابزار سیستمی
+- [ ] ۱۰۰ Capstone نهایی
