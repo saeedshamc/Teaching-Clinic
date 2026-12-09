@@ -66,7 +66,15 @@
 ## فاز ۴ — Core و Stdlib پیشرفته (۵۶–۷۵)
 - [x] ۵۶ Time و Date/DateTime
 - [x] ۵۷ String scanning و sub/gsub عمیق
-- [x] ۵۶b Marshal و serialization *(ترتیب اصلاح شد)*
+- [x] ۵۸ Marshal و serialization
+- [x] ۵۹ Time پیشرفته
+- [x] ۶۰ Date arithmetic
+- [x] ۶۱ String format (sprintf)
+- [x] ۶۲ String#scan/regex deep dive
+- [x] ۶۳ Pattern matching (case/in)
+- [x] ۶۴ utf8
+- [x] ۶۵ Bitwise operators
+- [x] ۶۶ Enumerable پیشرفته
 - [x] ۶۷ Exception handling عمیق (پیشرفته از جلسه ۱۶)
 - [x] ۶۸ Custom exceptions پیشرفته
 - [x] ۶۹ raise/catch/throw الگوها
@@ -104,14 +112,14 @@
 - [x] ۹۷ پروژه ۲: Markdown→HTML converter
 - [x] ۹۸ پروژه ۳: IRC bot
 - [x] ۹۹ پروژه ۴: Static site generator
-- [ ] ۱۰۰ پروژه ۵: Game (terminal-based)
-- [ ] ۱۰۱ پروژه ۶: REST API با Sinatra
-- [ ] ۱۰۲ پروژه ۷: Ruby gem structure
-- [ ] ۱۰۳ پروژه ۸: DSL builder
-- [ ] ۱۰۴ پروژه ۹: Parser generator
-- [ ] ۱۰۵ پروژه ۱۰: Redis client (socket)
-- [ ] ۱۰۶ پروژه ۱۱: WebSocket client
-- [ ] ۱۰۷ پروژه ۱۲: TUI با curses
-- [ ] ۱۰۸ پروژه ۱۳: Game engine core
-- [ ] ۱۰۹ پروژه ۱۴: Distributed task queue
-- [ ] ۱۱۰ پروژه ۱۵: Capstone نهایی — Personal Assistant
+- [x] ۱۰۰ پروژه ۵: Game (terminal-based)
+- [x] ۱۰۱ پروژه ۶: REST API با Sinatra
+- [x] ۱۰۲ پروژه ۷: Ruby gem structure
+- [x] ۱۰۳ پروژه ۸: DSL builder
+- [x] ۱۰۴ پروژه ۹: Parser generator
+- [x] ۱۰۵ پروژه ۱۰: Redis client (socket)
+- [x] ۱۰۶ پروژه ۱۱: WebSocket client
+- [x] ۱۰۷ پروژه ۱۲: TUI با curses
+- [x] ۱۰۸ پروژه ۱۳: Game engine core
+- [x] ۱۰۹ پروژه ۱۴: Distributed task queue
+- [x] ۱۱۰ پروژه ۱۵: Capstone نهایی — Personal Assistant
