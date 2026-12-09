@@ -76,7 +76,7 @@
 - [x] ۶۳ nodeIntegration و Fuses
 - [x] ۶۴ محتوای ریموت
 - [x] ۶۵ اعتبارسنجی IPC
-- [ ] ۶۶ Supply Chain Security
+- [x] ۶۶ Supply Chain Security
 - [ ] ۶۷ Security Audit Capstone
 
 ## فاز ۷ — تست، دیباگ و Performance (۶۸–۷۷)

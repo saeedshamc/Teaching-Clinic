@@ -1,0 +1,1 @@
+{"name":"session-66-supply-chain","version":"1.0.0","main":"audit.js","scripts":{"audit":"node audit.js","sbom":"node sbom.js","check":"node check-deps.js"},"devDependencies":{"electron":"33.4.0"}}
