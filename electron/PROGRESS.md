@@ -31,7 +31,7 @@
 ## فاز ۳ — رابط کاربری رندرر (۲۵–۳۲)
 - [x] ۲۵ HTML/CSS در رندرر
 - [x] ۲۶ Vite در Electron
-- [ ] ۲۷ React در Electron
+- [x] ۲۷ React در Electron
 - [ ] ۲۸ Vue در Electron
 - [ ] ۲۹ Tailwind CSS
 - [ ] ۳۰ Dark Mode و Theme
