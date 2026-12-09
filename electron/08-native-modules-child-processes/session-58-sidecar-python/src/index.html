@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Python Sidecar</title>
+<style>
+body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;text-align:center}
+.card{background:#313244;padding:20px;border-radius:12px;max-width:650px;margin:20px auto}
+input{width:140px;padding:10px;border-radius:8px;border:1px solid #45475a;background:#1e1e2e;color:#cdd6f4;margin:4px;text-align:center}
+button{background:#89b4fa;border:none;padding:10px 20px;border-radius:8px;margin:4px;cursor:pointer;font-weight:600}
+.btn-sec{background:#45475a;color:#cdd6f4}
+#result{font-family:monospace;font-size:.95rem;color:#a6e3a1;margin:15px 0;min-height:60px;white-space:pre-wrap;text-align:left;direction:ltr}
+#status{color:#f9e2af;font-size:.9rem}
+textarea{width:100%;height:120px;background:#1e1e2e;color:#cdd6f4;border:1px solid #45475a;border-radius:8px;padding:10px;font-family:monospace;direction:ltr}
+</style>
+</head><body>
+<h1>🐍 Python Sidecar (NDJSON)</h1>
+<div id="status">checking…</div>
+<div class="card">
+  <div>
+    <input id="v" type="number" value="5">
+    <input id="t" type="text" value="demo" placeholder="tag">
+    <button onclick="ping()">Ping</button>
+    <button onclick="processOne()">Process</button>
+  </div>
+  <div style="margin-top:15px">
+    <textarea id="batch" placeholder='[{"value":1},{"value":-2,"tag":"neg"},{"value":3.5}]'></textarea>
+    <button class="btn-sec" onclick="batch()">Run Batch</button>
+  </div>
+  <div id="result"></div>
+</div>
+<script>
+const out = (t) => document.getElementById('result').textContent = t;
+window.addEventListener('DOMContentLoaded', async () => {
+  const s = await window.sidecar.status();
+  document.getElementById('status').textContent = s.running ? '● sidecar running' : '○ sidecar not running';
+});
+async function ping(){ try { out(JSON.stringify(await window.sidecar.ping(), null, 2)); } catch(e){ out('ERR: '+e.message); } }
+async function processOne(){
+  const rec = { value: parseFloat(document.getElementById('v').value), tag: document.getElementById('t').value };
+  try { out(JSON.stringify(await window.sidecar.process(rec), null, 2)); } catch(e){ out('ERR: '+e.message); }
+}
+async function batch(){
+  try {
+    const arr = JSON.parse(document.getElementById('batch').value);
+    const res = await window.sidecar.batch(arr);
+    out(JSON.stringify(res, null, 2));
+  } catch(e){ out('ERR: '+e.message); }
+}
+</script>
+</body></html>

@@ -68,7 +68,7 @@
 - [x] ۵۵ Worker Threads
 - [x] ۵۶ utilityProcess
 - [x] ۵۷ Native Addons N-API
-- [ ] ۵۸ Sidecar با Python
+- [x] ۵۸ Sidecar با Python
 - [ ] ۵۹ Sidecar با Go/Rust + SerialPort
 - [ ] ۶۰ مرور Native Modules
 - [ ] ۶۱ Context Isolation و Sandbox
