@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Tray Demo</title>
+<style>body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;text-align:center}.card{background:#313244;padding:20px;border-radius:12px;max-width:500px;margin:20px auto}button{background:#89b4fa;border:none;padding:10px 20px;border-radius:8px;margin:4px;cursor:pointer;font-weight:600}.btn-danger{background:#f38ba8}</style>
+</head><body>
+<h1>📌 Tray Demo</h1>
+<div class="card">
+  <p>اپ به system tray رفته — آیکون آبی را در tray ببینید.</p>
+  <button onclick="window.tray.show()">Show Window</button>
+  <button onclick="window.tray.hide()">Hide to Tray</button>
+  <button class="btn-danger" onclick="window.tray.quit()">Quit App</button>
+</div>
+</body></html>
