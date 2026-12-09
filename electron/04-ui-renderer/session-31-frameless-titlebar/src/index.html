@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head><meta charset="UTF-8"><title>Frameless</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: Tahoma, sans-serif; background: #1e1e2e; color: #cdd6f4; height: 100vh; display: flex; flex-direction: column; }
+  .titlebar {
+    -webkit-app-region: drag;
+    height: 40px;
+    background: #181825;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 12px;
+    user-select: none;
+  }
+  .title { font-size: .9rem; font-weight: 600; }
+  .controls { display: flex; gap: 6px; -webkit-app-region: no-drag; }
+  .controls button {
+    width: 32px; height: 28px; border: none; border-radius: 6px;
+    cursor: pointer; font-size: .9rem; background: transparent; color: #cdd6f4;
+  }
+  .controls button:hover { background: #313244; }
+  .controls .close:hover { background: #f38ba8; color: #1e1e2e; }
+  .content { flex: 1; padding: 30px; overflow-y: auto; }
+  .card { background: #313244; border-radius: 12px; padding: 20px; margin-bottom: 16px; }
+  .btn { background: #89b4fa; color: #1e1e2e; border: none; padding: 10px 20px; border-radius: 8px; cursor: pointer; font-weight: 600; margin: 4px; }
+  .btn-secondary { background: transparent; border: 1px solid #45475a; color: #cdd6f4; }
+</style>
+</head>
+<body>
+  <div class="titlebar">
+    <span class="title">📱 My App</span>
+    <div class="controls">
+      <button onclick="window.win.minimize()" title="Minimize">─</button>
+      <button onclick="window.win.maximize()" id="max-btn" title="Maximize">□</button>
+      <button onclick="window.win.close()" class="close" title="Close">✕</button>
+    </div>
+  </div>
+  <div class="content">
+    <h1>Frameless Window Demo</h1>
+    <p style="color:#6c7086;margin:12px 0">این پنجره frame ندارد — titlebar کاملاً سفارشی است. ناحیهٔ titlebar را drag کنید.</p>
+    <div class="card">
+      <h3>Window State</h3>
+      <p id="state">Checking...</p>
+      <button class="btn" onclick="checkState()">Check State</button>
+    </div>
+    <div class="card">
+      <h3>Controls</h3>
+      <button class="btn" onclick="window.win.minimize()">Minimize</button>
+      <button class="btn" onclick="window.win.maximize()">Maximize/Restore</button>
+      <button class="btn" style="background:#f38ba8" onclick="window.win.close()">Close</button>
+    </div>
+  </div>
+<script>
+async function checkState(){
+  const m = await window.win.isMaximized();
+  document.getElementById('state').textContent = m ? 'Maximized' : 'Normal';
+}
+window.win.onMaximized(m => {
+  document.getElementById('max-btn').textContent = m ? '❐' : '□';
+});
+checkState();
+</script>
+</body>
+</html>

@@ -35,7 +35,7 @@
 - [x] ۲۸ Vue در Electron
 - [x] ۲۹ Tailwind CSS
 - [x] ۳۰ Dark Mode و Theme
-- [ ] ۳۱ Frameless Window و Titlebar
+- [x] ۳۱ Frameless Window و Titlebar
 - [ ] ۳۲ RTL و رابط فارسی + مرور
 
 ## فاز ۴ — قابلیت‌های بومی دسکتاپ (۳۳–۴۲)
