@@ -19,7 +19,7 @@
 
 - [x] session-11 — گروه‌های capturing
 - [x] session-12 — گروه‌های non-capturing
-- [ ] session-13 — گروه‌های نام‌دار
+- [x] session-13 — گروه‌های نام‌دار
 - [ ] session-14 — backreference
 - [ ] session-15 — alternation
 - [ ] session-16 — تله‌های alternation
