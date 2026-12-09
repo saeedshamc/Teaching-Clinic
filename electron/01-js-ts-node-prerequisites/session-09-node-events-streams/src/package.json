@@ -1,0 +1,11 @@
+{
+  "name": "session-09-node-events-streams",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "events": "node src/eventemitter.js",
+    "streams": "node src/streams.js",
+    "buffer": "node src/buffer.js",
+    "csv": "node src/csv-processor.js"
+  }
+}

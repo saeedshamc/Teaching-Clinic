@@ -9,7 +9,7 @@
 - [x] ۶ Async/Await و Promises
 - [x] ۷ npm و package.json
 - [x] ۸ Node.js: fs، path، process
-- [ ] ۹ Node.js: events، streams، buffers
+- [x] ۹ Node.js: events، streams، buffers
 
 ## فاز ۲ — مبانی Electron و IPC (۱۰–۲۴)
 - [ ] ۱۰ معماری Main/Renderer
