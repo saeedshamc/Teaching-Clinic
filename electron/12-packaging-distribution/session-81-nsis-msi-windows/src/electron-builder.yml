@@ -1,0 +1,48 @@
+appId: com.example.session81
+productName: Session81 App
+copyright: Copyright © 2025
+
+directories:
+  output: dist
+  buildResources: build
+
+files:
+  - "src/**/*"
+  - "package.json"
+
+asar: true
+
+win:
+  target:
+    - target: nsis
+      arch: [x64]
+    - target: portable
+      arch: [x64]
+    - target: msi
+      arch: [x64]
+  icon: build/icon.ico
+  legalTrademarks: "Teaching Clinic"
+  artifactName: "${productName}-${version}-${arch}.${ext}"
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  allowElevation: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Session81
+  uninstallDisplayName: Session81 App
+  installerIcon: build/icon.ico
+  uninstallerIcon: build/icon.ico
+  license: build/license.txt
+  include: build/installer.nsh
+  artifactName: "${productName}-Setup-${version}.${ext}"
+
+portable:
+  artifactName: "${productName}-Portable-${version}.${ext}"
+
+msi:
+  upgradeCode: "12345678-1234-1234-1234-123456789012"
+  manufacturer: "Teaching Clinic"
+  artifactName: "${productName}-${version}-x64.msi"
