@@ -83,7 +83,7 @@
 - [x] ۶۸ Vitest
 - [x] ۶۹ Jest و Mocking
 - [x] ۷۰ Playwright برای Electron
-- [ ] ۷۱ دیباگ Main و Renderer
+- [x] ۷۱ دیباگ Main و Renderer
 - [ ] ۷۲ Logging و Error Tracking
 - [ ] ۷۳ Capstone Testing
 - [ ] ۷۴ بهینه‌سازی زمان راه‌اندازی

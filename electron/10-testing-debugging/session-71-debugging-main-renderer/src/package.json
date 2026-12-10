@@ -1,0 +1,13 @@
+{
+  "name": "session-71-debugging",
+  "version": "1.0.0",
+  "main": "src/main/index.js",
+  "scripts": {
+    "start": "electron .",
+    "start:inspect": "electron . --inspect=9229",
+    "start:debug-renderer": "electron . --remote-debugging-port=8315"
+  },
+  "devDependencies": {
+    "electron": "^33.4.0"
+  }
+}
