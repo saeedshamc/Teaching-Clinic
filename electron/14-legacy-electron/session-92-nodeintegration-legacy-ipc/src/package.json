@@ -1,0 +1,12 @@
+{
+  "name": "session-92-legacy-ipc",
+  "version": "1.0.0",
+  "main": "legacy/main.js",
+  "scripts": {
+    "start": "electron .",
+    "start:modern": "electron modern/main.js"
+  },
+  "devDependencies": {
+    "electron": "^33.4.0"
+  }
+}

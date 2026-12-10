@@ -108,7 +108,7 @@
 - [x] ۸۹ بیلد چندسیستم‌عاملی
 - [x] ۹۰ Capstone Auto-update
 - [x] ۹۱ Legacy: remote module
-- [ ] ۹۲ Legacy: nodeIntegration و IPC قدیمی
+- [x] ۹۲ Legacy: nodeIntegration و IPC قدیمی
 - [ ] ۹۳ Legacy: electron-packager و مهاجرت
 - [ ] ۹۴ Breaking Changes
 

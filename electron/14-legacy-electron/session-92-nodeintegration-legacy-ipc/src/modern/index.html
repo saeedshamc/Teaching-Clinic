@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Modern IPC</title>
+<style>body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px}
+button{background:#a6e3a1;border:none;padding:10px 20px;border-radius:8px;margin:4px;cursor:pointer}
+#result{margin-top:20px;padding:10px;background:#313244;border-radius:8px}
+.safe{color:#a6e3a1}</style>
+</head><body>
+<h1>✅ Modern IPC</h1>
+<p class="safe">invoke/handle | contextIsolation | sandbox</p>
+<button id="btn-name">Get App Name</button>
+<button id="btn-version">Get Version</button>
+<div id="result">Click a button...</div>
+<script>
+document.getElementById("btn-name").onclick = async () => {
+  const name = await window.api.getAppName();
+  document.getElementById("result").textContent = `App: ${name}`;
+};
+document.getElementById("btn-version").onclick = async () => {
+  const version = await window.api.getAppVersion();
+  document.getElementById("result").textContent = `Version: ${version}`;
+};
+</script>
+</body></html>
