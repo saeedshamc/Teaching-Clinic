@@ -37,7 +37,7 @@
 - [x] ۳۰ Capstone: Rendering و Data Fetching
 
 ## فاز ۴ — Server Actions، API و UI (۳۱–۴۳)
-- [ ] ۳۱ Server Actions مقدمه
+- [x] ۳۱ Server Actions مقدمه
 - [ ] ۳۲ فرم‌ها با Server Actions
 - [ ] ۳۳ اعتبارسنجی با Zod
 - [ ] ۳۴ Mutations و داده
