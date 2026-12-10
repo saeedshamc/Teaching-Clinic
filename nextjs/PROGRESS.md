@@ -19,7 +19,7 @@
 - [x] ۱۴ Link و Navigation
 - [x] ۱۵ Metadata پایه
 - [x] ۱۶ DevTools و Error Overlay
-- [ ] ۱۷ Dynamic Routes
+- [x] ۱۷ Dynamic Routes
 - [ ] ۱۸ Route Groups
 - [ ] ۱۹ Parallel و Intercepting Routes
 - [ ] ۲۰ Middleware / Proxy
