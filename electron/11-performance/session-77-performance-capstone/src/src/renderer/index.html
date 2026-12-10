@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Performance Capstone</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'">
+<style>
+body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;max-width:800px;margin:0 auto}
+.card{background:#313244;padding:20px;border-radius:12px;margin:15px 0}
+button{background:#a6e3a1;border:none;padding:12px 24px;border-radius:8px;cursor:pointer;font-weight:600;font-size:16px}
+.metric{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #45475a}
+.metric:last-child{border:none}
+.label{color:#6c7086}.value{font-family:monospace;font-weight:600}
+.pass{color:#a6e3a1}.fail{color:#f38ba8}
+h1{color:#89b4fa}
+</style>
+</head><body>
+<h1>⚡ Performance Capstone</h1>
+<div class="card">
+<button onclick="runBench()">Run Benchmark</button>
+<button onclick="simulateLoad()">Simulate Load (1000 items)</button>
+<button onclick="gc()">Force GC</button>
+</div>
+<div class="card" id="results">
+<h3>Results</h3>
+<p style="color:#6c7086">Click "Run Benchmark" to measure.</p>
+</div>
+<script src="./app.js"></script>
+</body></html>

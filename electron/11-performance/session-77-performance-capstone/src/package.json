@@ -1,0 +1,12 @@
+{
+  "name": "session-77-capstone",
+  "version": "1.0.0",
+  "main": "src/main/index.js",
+  "scripts": {
+    "start": "electron .",
+    "bench": "electron . --bench"
+  },
+  "devDependencies": {
+    "electron": "^33.4.0"
+  }
+}

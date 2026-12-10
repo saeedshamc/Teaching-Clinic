@@ -79,7 +79,7 @@
 - [x] ۶۶ Supply Chain Security
 - [x] ۶۷ Security Audit Capstone
 
-## فاز ۷ — تست، دیباگ و Performance (۶۸–۷۷)
+## فاز ۷ — تست، دیباگ و Performance (۶۸–۷۷) ✅
 - [x] ۶۸ Vitest
 - [x] ۶۹ Jest و Mocking
 - [x] ۷۰ Playwright برای Electron
@@ -89,7 +89,7 @@
 - [x] ۷۴ بهینه‌سازی زمان راه‌اندازی
 - [x] ۷۵ Memory Profiling
 - [x] ۷۶ بهینه‌سازی Renderer و Bundle
-- [ ] ۷۷ Capstone Performance
+- [x] ۷۷ Capstone Performance
 
 ## فاز ۸ — بسته‌بندی و توزیع (۷۸–۸۵)
 - [ ] ۷۸ electron-builder مقدمه
