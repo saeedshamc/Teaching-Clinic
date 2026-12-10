@@ -85,7 +85,7 @@
 - [x] ۷۰ Playwright برای Electron
 - [x] ۷۱ دیباگ Main و Renderer
 - [x] ۷۲ Logging و Error Tracking
-- [ ] ۷۳ Capstone Testing
+- [x] ۷۳ Capstone Testing
 - [ ] ۷۴ بهینه‌سازی زمان راه‌اندازی
 - [ ] ۷۵ Memory Profiling
 - [ ] ۷۶ بهینه‌سازی Renderer و Bundle

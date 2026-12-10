@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Expense Tracker</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'">
+<style>
+body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px}
+h1{margin-bottom:5px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:1000px}
+.card{background:#313244;padding:20px;border-radius:12px}
+input,select{padding:8px;border-radius:6px;border:1px solid #45475a;background:#1e1e2e;color:#cdd6f4;margin:4px;box-sizing:border-box}
+input{width:100px}
+button{background:#89b4fa;border:none;padding:8px 16px;border-radius:6px;margin:4px;cursor:pointer;font-weight:600}
+.expense{background:#1e1e2e;padding:8px 12px;border-radius:6px;margin:4px 0;display:flex;justify-content:space-between;align-items:center}
+.expense button{background:#f38ba8;padding:2px 8px;font-size:.75rem}
+.cat{display:inline-block;padding:2px 8px;border-radius:8px;font-size:.75rem;background:#45475a;margin-left:4px}
+#result{font-family:monospace;font-size:.85rem;margin:8px 0}
+.summary{display:flex;gap:15px;margin:10px 0;flex-wrap:wrap}
+.stat{background:#1e1e2e;padding:10px 15px;border-radius:8px;text-align:center}
+.stat b{display:block;font-size:1.2rem;color:#89b4fa}
+</style>
+</head><body>
+<h1>💰 Expense Tracker</h1>
+<div class="grid">
+<div class="card">
+<h3>Add Expense</h3>
+<input id="amount" type="number" step="0.01" placeholder="Amount" value="10.50">
+<select id="category"></select>
+<input id="desc" placeholder="Description" style="width:100%">
+<button onclick="addExpense()">Add</button>
+<div id="result"></div>
+</div>
+<div class="card">
+<h3>Summary</h3>
+<div class="summary" id="summary"></div>
+<h3>Expenses</h3>
+<div id="expenses"></div>
+</div>
+</div>
+<script src="app.js"></script>
+</body></html>
