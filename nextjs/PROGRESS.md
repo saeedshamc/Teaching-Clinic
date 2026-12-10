@@ -102,7 +102,7 @@
 - [x] ۸۵ Docker و standalone
 - [x] ۸۶ VPS و Nginx
 - [x] ۸۷ CI/CD با GitHub Actions
-- [ ] ۸۸ Environment Variables
+- [x] ۸۸ Environment Variables
 - [ ] ۸۹ Monitoring و Logging
 - [ ] ۹۰ Pages Router مقدمه
 - [ ] ۹۱ getServerSideProps و getStaticProps
