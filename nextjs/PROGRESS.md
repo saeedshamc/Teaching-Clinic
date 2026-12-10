@@ -26,7 +26,7 @@
 - [x] ۲۱ Redirect و Rewrite
 - [x] ۲۲ loading، error و not-found
 
-## فاز ۳ — Rendering و Data Fetching (۲۳–۳۰)
+## فاز ۳ ✅ — Rendering و Data Fetching (۲۳–۳۰)
 - [x] ۲۳ Server و Client Components
 - [x] ۲۴ SSR، SSG، ISR و CSR
 - [x] ۲۵ Streaming و Suspense
@@ -34,7 +34,7 @@
 - [x] ۲۷ الگوهای Fetching
 - [x] ۲۸ Dynamic APIs
 - [x] ۲۹ Partial Prerendering
-- [ ] ۳۰ Capstone: Rendering و Data Fetching
+- [x] ۳۰ Capstone: Rendering و Data Fetching
 
 ## فاز ۴ — Server Actions، API و UI (۳۱–۴۳)
 - [ ] ۳۱ Server Actions مقدمه
