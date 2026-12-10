@@ -116,6 +116,6 @@
 - [x] ۹۵ WebContentsView
 - [x] ۹۶ Offscreen Rendering و Accessibility
 - [x] ۹۷ i18n
-- [ ] ۹۸ Capstone: اپ یادداشت
+- [x] ۹۸ Capstone: اپ یادداشت
 - [ ] ۹۹ Capstone: ابزار سیستمی
 - [ ] ۱۰۰ Capstone نهایی
