@@ -73,7 +73,7 @@
 - [ ] ۶۰ JWT و Session
 - [ ] ۶۱ محافظت با Middleware
 - [ ] ۶۲ RBAC و نقش‌ها
-- [ ] ۶۳ Capstone: احراز هویت
+- [x] ۶۳ Capstone: احراز هویت
 - [ ] ۶۴ Metadata API
 - [ ] ۶۵ sitemap و robots
 - [ ] ۶۶ Structured Data
