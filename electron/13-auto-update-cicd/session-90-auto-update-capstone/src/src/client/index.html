@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Auto-Update Capstone</title>
+<style>
+body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;max-width:600px;margin:0 auto}
+.card{background:#313244;padding:20px;border-radius:12px;margin:15px 0}
+button{background:#89b4fa;border:none;padding:10px 20px;border-radius:8px;cursor:pointer;font-weight:600;margin:4px}
+button.secondary{background:#45475a}
+.tag{display:inline-block;padding:2px 8px;border-radius:4px;font-size:.75rem}
+.tag.idle{background:#6c7086}.tag.available{background:#f9e2af}.tag.downloading{background:#89b4fa}.tag.downloaded{background:#a6e3a1}.tag.error{background:#f38ba8}
+.channel{display:flex;gap:10px;margin:10px 0}
+.channel button.active{background:#a6e3a1;color:#1e1e2e}
+.progress{background:#45475a;height:8px;border-radius:4px;margin:10px 0;overflow:hidden}
+.progress-bar{background:#a6e3a1;height:100%;transition:width .3s}
+</style>
+</head><body>
+<h1>🔄 Auto-Update Capstone</h1>
+<div class="card">
+<h3>Channel</h3>
+<div class="channel">
+<button id="btn-stable" onclick="setChannel('stable')">Stable</button>
+<button id="btn-beta" onclick="setChannel('beta')">Beta</button>
+</div>
+</div>
+<div class="card">
+<button onclick="check()">Check for Updates</button>
+<button onclick="download()">Download</button>
+<button onclick="install()">Install & Restart</button>
+</div>
+<div class="card">
+<h3>Status: <span id="tag" class="tag idle">idle</span></h3>
+<div id="info"></div>
+<div class="progress"><div class="progress-bar" id="bar" style="width:0%"></div></div>
+<div id="error" style="color:#f38ba8"></div>
+</div>
+<script>
+function updateUI(s) {
+  const tag = document.getElementById("tag");
+  tag.textContent = s.status;
+  tag.className = "tag " + s.status;
+  document.getElementById("info").textContent =
+    s.status === "downloading" ? `Downloading... ${s.progress.toFixed(1)}%` :
+    s.status === "available" ? `v${s.version} available (${s.channel})` :
+    s.status === "downloaded" ? `v${s.version} ready to install` :
+    s.status === "checking" ? "Checking..." : "No update";
+  document.getElementById("bar").style.width = (s.progress || 0) + "%";
+  document.getElementById("error").textContent = s.error || "";
+}
+
+async function setChannel(ch) {
+  await window.api.setChannel(ch);
+  document.getElementById("btn-stable").classList.toggle("active", ch === "stable");
+  document.getElementById("btn-beta").classList.toggle("active", ch === "beta");
+}
+
+window.api.onUpdateStatus(updateUI);
+window.api.getUpdateStatus().then(updateUI);
+window.api.getChannel().then(ch => {
+  document.getElementById(`btn-${ch}`).classList.add("active");
+});
+
+async function check() { await window.api.checkUpdate(); }
+async function download() { await window.api.downloadUpdate(); }
+async function install() { await window.api.installUpdate(); }
+</script>
+</body></html>

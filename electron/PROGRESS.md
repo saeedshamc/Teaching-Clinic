@@ -106,7 +106,7 @@
 - [x] ۸۷ سرور آپدیت
 - [x] ۸۸ GitHub Actions CI
 - [x] ۸۹ بیلد چندسیستم‌عاملی
-- [ ] ۹۰ Capstone Auto-update
+- [x] ۹۰ Capstone Auto-update
 - [ ] ۹۱ Legacy: remote module
 - [ ] ۹۲ Legacy: nodeIntegration و IPC قدیمی
 - [ ] ۹۳ Legacy: electron-packager و مهاجرت

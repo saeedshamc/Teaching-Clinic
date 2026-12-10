@@ -1,0 +1,37 @@
+appId: com.example.session90
+productName: Session90 App
+copyright: Copyright © 2025
+
+directories:
+  output: dist
+  buildResources: build
+
+files:
+  - "src/**/*"
+  - "package.json"
+
+asar: true
+asarUnpack:
+  - "**/*.node"
+
+win:
+  target: [nsis]
+  icon: build/icon.ico
+
+mac:
+  target: [dmg, zip]
+  icon: build/icon.icns
+  hardenedRuntime: true
+  entitlements: build/entitlements.mac.plist
+
+linux:
+  target: [AppImage, deb]
+  icon: build/icons
+  maintainer: "Name <email@example.com>"
+  category: Utility
+
+publish:
+  provider: generic
+  url: https://updates.example.com/myapp/
+
+generateUpdatesFilesForAllChannels: true

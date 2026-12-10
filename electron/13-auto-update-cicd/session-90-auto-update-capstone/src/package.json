@@ -1,0 +1,17 @@
+{
+  "name": "session-90-capstone",
+  "version": "1.0.0",
+  "main": "src/client/main.js",
+  "scripts": {
+    "start": "electron src/client/main.js",
+    "server": "node src/server/server.js",
+    "publish": "node scripts/publish-update.js",
+    "dist": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^33.4.0",
+    "electron-builder": "^25.1.8",
+    "electron-updater": "^6.3.9",
+    "electron-store": "^8.2.0"
+  }
+}
