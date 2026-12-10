@@ -1,10 +1,10 @@
-import Analytics from "./analytics";
+import AnalyticsDashboard from "./analytics";
 
 export default function Home() {
   return (
     <main className="container">
       <h1>📊 آنالیتیکس</h1>
-      <Analytics />
+      <AnalyticsDashboard />
     </main>
   );
 }

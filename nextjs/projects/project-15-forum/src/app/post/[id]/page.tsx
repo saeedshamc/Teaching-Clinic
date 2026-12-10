@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import type { ReactNode } from "react";
 import { posts } from "@/lib/forum";
 import { VoteButton, CommentForm } from "./client";
 
@@ -10,7 +11,7 @@ export default async function PostPage({ params }: { params: Promise<{ id: strin
   const post = posts.find((p) => p.id === Number(id));
   if (!post) notFound();
 
-  function renderComments(comments: typeof post.comments, depth = 0): React.ReactNode {
+  function renderComments(comments: typeof post.comments, depth = 0): ReactNode {
     return comments.map((c) => (
       <div key={c.id} className="comment" style={{ marginRight: depth * 24 }}>
         <div className="comment-head">

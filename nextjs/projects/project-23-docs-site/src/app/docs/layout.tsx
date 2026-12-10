@@ -1,24 +1,25 @@
 import Link from "next/link";
-import { getDocPages, sections } from "@/lib/docs";
+import { sections } from "@/lib/docs";
+import { SearchBox } from "./search";
 
-export default async function DocsLayout({ children }: { children: React.ReactNode }) {
-  const pages = await getDocPages();
-
+export default function DocsLayout({ children }: { children: React.ReactNode }) {
   return (
-    <div className="docs">
+    <div className="docs-layout">
       <aside className="sidebar">
-        <h2>📚 مستندات</h2>
-        <input className="search" placeholder="جستجو..." />
-        {sections.map((s) => (
-          <div key={s} className="section">
-            <div className="section-title">{s}</div>
-            {pages.filter((p) => p.section === s).map((p) => (
-              <Link key={p.slug} href={`/docs/${p.slug}`}>{p.title}</Link>
-            ))}
-          </div>
-        ))}
+        <Link href="/" className="logo">📚 Docs</Link>
+        <SearchBox />
+        <nav>
+          {sections.map((section) => (
+            <div key={section.title} className="section">
+              <h3>{section.title}</h3>
+              {section.pages.map((page) => (
+                <Link key={page.slug} href={`/docs/${page.slug}`}>{page.title}</Link>
+              ))}
+            </div>
+          ))}
+        </nav>
       </aside>
-      <main className="main">{children}</main>
+      <main className="content">{children}</main>
     </div>
   );
 }

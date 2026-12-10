@@ -1,32 +1,22 @@
-import { NextResponse } from "next/server";
-import type { NextRequest } from "next/server";
+import { NextRequest, NextResponse } from "next/server";
 
-const TENANTS = ["acme", "globex", "initech"];
-const RESERVED = ["api", "_next", "favicon.ico"];
-
+// middleware برای تشخیص tenant از subdomain یا path
+// مثال: acme.localhost:3000 → tenant=acme
+// یا: localhost:3000/acme/... → tenant=acme
 export function middleware(req: NextRequest) {
   const host = req.headers.get("host") ?? "";
-  const path = req.nextUrl.pathname;
-
-  // acme.localhost:3000 → /acme/...
   const subdomain = host.split(".")[0];
-  if (TENANTS.includes(subdomain) && !path.startsWith(`/${subdomain}`)) {
+
+  // اگر subdomain معتبر است، به route داخلی tenant هدایت کن
+  if (subdomain && subdomain !== "localhost" && subdomain !== "127") {
     const url = req.nextUrl.clone();
-    url.pathname = `/${subdomain}${path === "/" ? "" : path}`;
+    url.pathname = `/t/${subdomain}${url.pathname === "/" ? "" : url.pathname}`;
     return NextResponse.rewrite(url);
-  }
-
-  // fallback: /acme/... path-based
-  const firstSegment = path.split("/")[1];
-  if (TENANTS.includes(firstSegment)) {
-    return NextResponse.next();
-  }
-
-  if (!RESERVED.includes(firstSegment)) {
-    return NextResponse.rewrite(new URL("/", req.url));
   }
 
   return NextResponse.next();
 }
 
-export const config = { matcher: ["/((?!_next/static|_next/image|favicon.ico).*)"] };
+export const config = {
+  matcher: ["/((?!_next/static|_next/image|favicon.ico).*)"],
+};

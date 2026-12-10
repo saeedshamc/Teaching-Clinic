@@ -1,16 +1,35 @@
 * { box-sizing: border-box; margin: 0; padding: 0; }
-body { font-family: system-ui, sans-serif; background: #fff; color: #1e293b; }
-.docs { display: flex; min-height: 100vh; }
-.sidebar { width: 260px; border-left: 1px solid #e2e8f0; padding: 1.5rem; background: #f8fafc; flex-shrink: 0; }
-.sidebar h2 { font-size: 1rem; margin-bottom: 1rem; }
-.sidebar a { display: block; padding: .5rem .8rem; border-radius: 6px; color: #475569; text-decoration: none; margin-bottom: .2rem; font-size: .9rem; }
-.sidebar a:hover, .sidebar a.active { background: #e2e8f0; color: #1e293b; }
-.sidebar .section { margin-top: 1.5rem; }
-.sidebar .section-title { font-size: .75rem; color: #94a3b8; text-transform: uppercase; margin-bottom: .5rem; }
-.main { flex: 1; padding: 2rem 3rem; max-width: 800px; }
-.main h1 { font-size: 2rem; margin-bottom: 1rem; }
-.main h2 { font-size: 1.4rem; margin: 1.5rem 0 .8rem; }
-.main p, .main li { line-height: 1.9; color: #334155; }
-.main pre { background: #1e293b; color: #e2e8f0; padding: 1rem; border-radius: 8px; overflow-x: auto; margin: 1rem 0; }
-.main code { background: #f1f5f9; padding: .15rem .4rem; border-radius: 4px; font-size: .9em; }
-.search { width: 100%; padding: .6rem .9rem; border: 1px solid #cbd5e1; border-radius: 8px; margin-bottom: 1rem; font-size: .9rem; }
+body { font-family: system-ui, sans-serif; color: #1e293b; }
+.docs-layout { display: flex; min-height: 100vh; }
+.sidebar { width: 260px; background: #0f172a; color: #fff; padding: 1.5rem; position: fixed; height: 100vh; overflow-y: auto; }
+.logo { display: block; font-size: 1.3rem; font-weight: 700; color: #fff; text-decoration: none; margin-bottom: 1.5rem; }
+.search-box { position: relative; margin-bottom: 1.5rem; }
+.search-box input { width: 100%; padding: .7rem 1rem; border: none; border-radius: 8px; background: #1e293b; color: #fff; }
+.search-results { position: absolute; top: 100%; left: 0; right: 0; background: #1e293b; border-radius: 8px; margin-top: .3rem; z-index: 10; }
+.search-results a { display: flex; justify-content: space-between; padding: .7rem 1rem; color: #cbd5e1; text-decoration: none; font-size: .85rem; }
+.search-results a:hover { background: #334155; }
+.search-results span { color: #64748b; font-size: .75rem; }
+.section { margin-bottom: 1.5rem; }
+.section h3 { font-size: .75rem; text-transform: uppercase; color: #64748b; margin-bottom: .5rem; }
+.section a { display: block; color: #cbd5e1; text-decoration: none; padding: .4rem 0; font-size: .9rem; }
+.section a:hover { color: #fff; }
+.content { flex: 1; margin-left: 260px; padding: 2rem 3rem; }
+.doc-page { display: flex; gap: 2rem; max-width: 1200px; }
+.doc-main { flex: 1; min-width: 0; }
+.doc-main h1 { margin-bottom: .5rem; }
+.cat { display: inline-block; background: #dbeafe; color: #1d4ed8; padding: .15rem .8rem; border-radius: 999px; font-size: .75rem; margin-bottom: 1.5rem; }
+.markdown h2 { margin: 2rem 0 1rem; padding-top: 1rem; border-top: 1px solid #e2e8f0; }
+.markdown h3 { margin: 1.5rem 0 .8rem; }
+.markdown p { line-height: 1.8; margin-bottom: 1rem; color: #475569; }
+.markdown li { margin: .4rem 0 .4rem 1.5rem; color: #475569; }
+.code-block { position: relative; background: #1e293b; border-radius: 10px; margin: 1rem 0; overflow: hidden; }
+.code-block pre { padding: 1rem 1.2rem; overflow-x: auto; }
+.code-block code { color: #e2e8f0; font-family: 'Fira Code', monospace; font-size: .85rem; }
+.copy-btn { position: absolute; top: .6rem; left: .6rem; background: #334155; color: #fff; border: none; padding: .3rem .7rem; border-radius: 6px; cursor: pointer; font-size: .75rem; }
+.toc { width: 200px; flex-shrink: 0; position: sticky; top: 2rem; align-self: flex-start; }
+.toc h4 { font-size: .8rem; color: #94a3b8; margin-bottom: .8rem; }
+.toc ul { list-style: none; }
+.toc a { color: #64748b; text-decoration: none; font-size: .85rem; display: block; padding: .3rem 0; }
+.toc a:hover { color: #2563eb; }
+.prev-next { display: flex; justify-content: space-between; margin-top: 3rem; padding-top: 2rem; border-top: 1px solid #e2e8f0; }
+.prev-next a { color: #2563eb; text-decoration: none; font-size: .9rem; }
