@@ -1,0 +1,30 @@
+# Build outputs
+bin/
+obj/
+out/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# NuGet
+*.nupkg
+packages/
+
+# Secrets
+appsettings.*.json
+!.env.example
+secrets.json
+*.pfx
+*.snk
+
+# OS
+Thumbs.db
+.DS_Store
