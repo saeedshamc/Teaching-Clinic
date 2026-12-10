@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Builder Intro</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'">
+<style>body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;display:flex;align-items:center;justify-content:center;height:100vh;margin:0}
+.card{background:#313244;padding:30px;border-radius:12px;text-align:center}</style>
+</head><body>
+<div class="card">
+<h1>📦 Session 78</h1>
+<p>electron-builder intro</p>
+<p id="info" style="color:#6c7086;font-size:.8rem"></p>
+</div>
+<script>
+document.getElementById("info").textContent =
+  `Platform: ${window.api.platform} | Electron: ${window.api.versions.electron} | Node: ${window.api.versions.node}`;
+</script>
+</body></html>

@@ -92,7 +92,7 @@
 - [x] ۷۷ Capstone Performance
 
 ## فاز ۸ — بسته‌بندی و توزیع (۷۸–۸۵)
-- [ ] ۷۸ electron-builder مقدمه
+- [x] ۷۸ electron-builder مقدمه
 - [ ] ۷۹ electron-builder پیکربندی عمیق
 - [ ] ۸۰ ASAR و Integrity
 - [ ] ۸۱ NSIS/MSI ویندوز
