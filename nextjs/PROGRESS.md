@@ -106,7 +106,7 @@
 - [ ] ۸۹ Monitoring و Logging
 - [x] ۹۰ Pages Router مقدمه
 - [x] ۹۱ Props
-- [ ] ۹۲ API Routes
+- [x] ۹۲ API Routes
 - [ ] ۹۳ _app و _document
 - [ ] ۹۴ مهاجرت Pages→App
 
