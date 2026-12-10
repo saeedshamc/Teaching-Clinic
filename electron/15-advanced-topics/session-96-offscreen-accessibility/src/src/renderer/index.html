@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>Offscreen + A11y</title>
+<style>
+body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;max-width:800px;margin:0 auto}
+.card{background:#313244;padding:20px;border-radius:12px;margin:15px 0}
+button{background:#89b4fa;border:none;padding:10px 20px;border-radius:8px;cursor:pointer;font-weight:600;margin:4px}
+button:focus{outline:2px solid #a6e3a1;outline-offset:2px}
+[aria-hidden="true"]{display:none}
+</style>
+</head><body>
+<h1>📸 Offscreen + Accessibility</h1>
+
+<!-- Semantic HTML for accessibility -->
+<nav aria-label="Main navigation">
+  <ul style="list-style:none;padding:0">
+    <li><a href="#capture" aria-current="page">Capture</a></li>
+    <li><a href="#a11y">Accessibility</a></li>
+  </ul>
+</nav>
+
+<main>
+  <section aria-labelledby="capture-heading">
+    <h2 id="capture-heading">Screenshot Capture</h2>
+    <div class="card">
+      <button onclick="capture()">Capture Screenshot</button>
+      <button onclick="pdf()">Export PDF</button>
+      <div id="result" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="a11y-heading">
+    <h2 id="a11y-heading">Accessibility Features</h2>
+    <div class="card">
+      <p>This page uses:</p>
+      <ul>
+        <li>Semantic HTML (<code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>)</li>
+        <li>ARIA labels (<code>aria-label</code>, <code>aria-labelledby</code>)</li>
+        <li>Keyboard navigation (Tab, Enter, Escape)</li>
+        <li>Focus indicators</li>
+        <li><code>aria-live</code> for dynamic content</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer aria-label="Footer">
+  <p style="color:#6c7086;font-size:.8rem">Session 96 — Offscreen Rendering + Accessibility</p>
+</footer>
+
+<script>
+async function capture() {
+  const dataUrl = await window.api.captureScreenshot();
+  document.getElementById("result").innerHTML =
+    `<img src="${dataUrl}" style="max-width:100%;border-radius:8px;margin-top:10px" alt="Screenshot">`;
+}
+
+async function pdf() {
+  const path = await window.api.capturePDF();
+  document.getElementById("result").textContent = `PDF saved: ${path}`;
+}
+</script>
+</body></html>
