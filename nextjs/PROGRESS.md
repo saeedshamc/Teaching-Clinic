@@ -40,7 +40,7 @@
 - [x] ۳۱ Server Actions مقدمه
 - [x] ۳۲ فرم‌ها با Server Actions
 - [x] ۳۳ اعتبارسنجی با Zod
-- [ ] ۳۴ Mutations و داده
+- [x] ۳۴ Mutations و داده
 - [ ] ۳۵ Route Handlers مقدمه
 - [ ] ۳۶ الگوهای Route Handler
 - [ ] ۳۷ امنیت Server Actions
