@@ -18,7 +18,7 @@
 - [x] ۱۳ Layoutها
 - [x] ۱۴ Link و Navigation
 - [x] ۱۵ Metadata پایه
-- [ ] ۱۶ DevTools و Error Overlay
+- [x] ۱۶ DevTools و Error Overlay
 - [ ] ۱۷ Dynamic Routes
 - [ ] ۱۸ Route Groups
 - [ ] ۱۹ Parallel و Intercepting Routes
