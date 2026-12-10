@@ -113,7 +113,7 @@
 - [x] ۹۴ Breaking Changes
 
 ## فاز ۱۰ — پیشرفته و Capstone (۹۵–۱۰۰)
-- [ ] ۹۵ WebContentsView
+- [x] ۹۵ WebContentsView
 - [ ] ۹۶ Offscreen Rendering و Accessibility
 - [ ] ۹۷ i18n
 - [ ] ۹۸ Capstone: اپ یادداشت

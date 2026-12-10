@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Main - Home</title>
+<style>
+body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px}
+h1{color:#a6e3a1}
+.card{background:#313244;padding:20px;border-radius:12px;margin:10px 0}
+</style>
+</head><body>
+<h1>🏠 Home</h1>
+<div class="card">
+<p>Welcome to the WebContentsView demo!</p>
+<p>This is the main content area. Use the sidebar to navigate.</p>
+</div>
+<div class="card">
+<p>Current page: <span id="page">home</span></p>
+<button onclick="getPage()">Check current page</button>
+</div>
+<script>
+async function getPage() {
+  const page = await window.mainAPI.getCurrentPage();
+  document.getElementById("page").textContent = page;
+}
+</script>
+</body></html>

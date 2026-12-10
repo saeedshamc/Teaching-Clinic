@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Sidebar</title>
+<style>
+body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;margin:0;padding:20px}
+h2{color:#89b4fa;font-size:1rem}
+.nav-item{display:block;padding:12px;margin:4px 0;background:#313244;border-radius:8px;cursor:pointer;text-decoration:none;color:#cdd6f4}
+.nav-item:hover,.nav-item.active{background:#45475a}
+.nav-item.active{border-left:3px solid #89b4fa}
+</style>
+</head><body>
+<h2>Navigation</h2>
+<a class="nav-item active" data-page="home" onclick="nav('home',this)">🏠 Home</a>
+<a class="nav-item" data-page="about" onclick="nav('about',this)">ℹ️ About</a>
+<a class="nav-item" data-page="settings" onclick="nav('settings',this)">⚙️ Settings</a>
+<script>
+function nav(page, el) {
+  document.querySelectorAll(".nav-item").forEach(i => i.classList.remove("active"));
+  el.classList.add("active");
+  window.sidebarAPI.navigate(page);
+}
+</script>
+</body></html>
