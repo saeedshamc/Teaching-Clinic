@@ -2,7 +2,7 @@
 
 ## فاز ۱ — Setup و پیش‌نیازها (۱–۹)
 - [x] ۱ Next.js چیست و چه مشکلی را حل می‌کند
-- [ ] ۲ create-next-app و اولین پروژه
+- [x] ۲ create-next-app و اولین پروژه
 - [ ] ۳ Git، VS Code و تنظیمات محیط توسعه
 - [ ] ۴ JavaScript مدرن
 - [ ] ۵ Async/Await و Promises
