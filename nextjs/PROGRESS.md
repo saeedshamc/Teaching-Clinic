@@ -27,7 +27,7 @@
 - [x] ۲۲ loading، error و not-found
 
 ## فاز ۳ — Rendering و Data Fetching (۲۳–۳۰)
-- [ ] ۲۳ Server و Client Components
+- [x] ۲۳ Server و Client Components
 - [ ] ۲۴ SSR، SSG، ISR و CSR
 - [ ] ۲۵ Streaming و Suspense
 - [ ] ۲۶ Caching و Revalidation
