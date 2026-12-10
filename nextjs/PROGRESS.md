@@ -79,7 +79,7 @@
 - [ ] ۶۶ Structured Data
 - [x] ۶۷ Web Vitals
 - [ ] ۶۸ بهینه‌سازی تصویر و فونت
-- [ ] ۶۹ Bundle Analysis
+- [x] ۶۹ Bundle Analysis
 - [ ] ۷۰ استراتژی Cache
 
 ## فاز ۷ — i18n، تست و Integrations (۷۱–۸۳)
