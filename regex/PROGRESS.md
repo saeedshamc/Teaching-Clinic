@@ -51,7 +51,7 @@
 - [x] session-36 — PHP
 - [x] session-37 — Java
 - [x] session-38 — Go
-- [ ] session-39 — Bash: grep/sed/awk
+- [x] session-39 — Bash: grep/sed/awk
 - [ ] session-40 — ripgrep
 - [ ] session-41 — Find & Replace در ویرایشگرها
 - [ ] session-42 — regex101 و RegExr
@@ -87,6 +87,6 @@
 | ۱ | ✅ کامل — گزارش: [`PHASE-1-REPORT.md`](PHASE-1-REPORT.md) |
 | ۲ | ✅ کامل — گزارش: [`PHASE-2-REPORT.md`](PHASE-2-REPORT.md) |
 | ۳ | ✅ کامل — گزارش: [`PHASE-3-REPORT.md`](PHASE-3-REPORT.md) |
-| ۴ | 🚧 در حال انجام — ۵ از ۱۱ |
+| ۴ | 🚧 در حال انجام — ۶ از ۱۱ |
 | ۵ | ⬜ شروع نشده |
 | ۶ | ⬜ شروع نشده |
