@@ -14,7 +14,7 @@
 ## فاز ۲ — مبانی Next.js و Routing (۱۰–۲۲)
 - [x] ۱۰ App Router مبانی
 - [x] ۱۱ ساختار پروژه
-- [ ] ۱۲ File-based Routing
+- [x] ۱۲ File-based Routing
 - [ ] ۱۳ Layoutها
 - [ ] ۱۴ Link و Navigation
 - [ ] ۱۵ Metadata پایه
