@@ -101,7 +101,7 @@
 - [x] ۸۴ Vercel
 - [x] ۸۵ Docker و standalone
 - [x] ۸۶ VPS و Nginx
-- [ ] ۸۷ CI/CD با GitHub Actions
+- [x] ۸۷ CI/CD با GitHub Actions
 - [ ] ۸۸ Environment Variables
 - [ ] ۸۹ Monitoring و Logging
 - [ ] ۹۰ Pages Router مقدمه
