@@ -1,0 +1,44 @@
+appId: com.example.session82
+productName: Session82 App
+copyright: Copyright © 2025
+
+directories:
+  output: dist
+  buildResources: build
+
+files:
+  - "src/**/*"
+  - "package.json"
+
+asar: true
+asarUnpack:
+  - "**/*.node"
+
+mac:
+  target:
+    - dmg
+    - zip
+  category: public.app-category.productivity
+  icon: build/icon.icns
+  hardenedRuntime: true
+  gatekeeperAssess: false
+  entitlements: build/entitlements.mac.plist
+  entitlementsInherit: build/entitlements.mac.plist
+  extendInfo:
+    NSCameraUsageDescription: "Camera access needed for video calls"
+    NSMicrophoneUsageDescription: "Microphone access needed for audio"
+    NSDocumentsFolderUsageDescription: "Access to documents folder"
+  artifactName: "${productName}-${version}-${arch}.${ext}"
+  minimumSystemVersion: "11.0"
+
+dmg:
+  artifactName: "${productName}-${version}-${arch}-Installer.${ext}"
+  background: build/dmg-background.png
+  iconSize: 100
+  contents:
+    - x: 130
+      y: 220
+    - x: 410
+      y: 220
+      type: link
+      path: /Applications

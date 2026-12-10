@@ -96,7 +96,7 @@
 - [x] ۷۹ electron-builder پیکربندی عمیق
 - [x] ۸۰ ASAR و Integrity
 - [x] ۸۱ NSIS/MSI ویندوز
-- [ ] ۸۲ DMG مک
+- [x] ۸۲ DMG مک
 - [ ] ۸۳ AppImage/deb/rpm لینوکس
 - [ ] ۸۴ Code Signing
 - [ ] ۸۵ Notarization و Capstone
