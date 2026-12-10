@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Modern IPC</title>
+<style>body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px}
+button{background:#a6e3a1;border:none;padding:10px 20px;border-radius:8px;margin:4px;cursor:pointer}
+#result{margin-top:20px;padding:10px;background:#313244;border-radius:8px}
+.safe{color:#a6e3a1}</style>
+</head><body>
+<h1>✅ Modern IPC</h1>
+<p class="safe">contextIsolation: true | nodeIntegration: false | sandbox: true</p>
+<button id="btn-dialog">Open Dialog (IPC)</button>
+<button id="btn-app">App Info (IPC)</button>
+<div id="result">Click a button...</div>
+<script>
+document.getElementById("btn-dialog").onclick = async () => {
+  const file = await window.api.showOpenDialog();
+  document.getElementById("result").textContent = file || "Cancelled";
+};
+document.getElementById("btn-app").onclick = async () => {
+  const info = await window.api.getAppInfo();
+  document.getElementById("result").textContent = `App: ${info.name} v${info.version}`;
+};
+</script>
+</body></html>

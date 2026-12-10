@@ -1,0 +1,12 @@
+{
+  "name": "session-91-remote-legacy",
+  "version": "1.0.0",
+  "main": "legacy/main.js",
+  "scripts": {
+    "start": "electron .",
+    "start:modern": "electron modern/main.js"
+  },
+  "devDependencies": {
+    "electron": "^33.4.0"
+  }
+}

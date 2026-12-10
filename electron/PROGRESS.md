@@ -107,7 +107,7 @@
 - [x] ۸۸ GitHub Actions CI
 - [x] ۸۹ بیلد چندسیستم‌عاملی
 - [x] ۹۰ Capstone Auto-update
-- [ ] ۹۱ Legacy: remote module
+- [x] ۹۱ Legacy: remote module
 - [ ] ۹۲ Legacy: nodeIntegration و IPC قدیمی
 - [ ] ۹۳ Legacy: electron-packager و مهاجرت
 - [ ] ۹۴ Breaking Changes
