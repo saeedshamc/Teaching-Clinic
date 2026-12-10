@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Jest Demo</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'">
+<style>
+body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;text-align:center}
+.card{background:#313244;padding:20px;border-radius:12px;max-width:400px;margin:20px auto}
+input{width:80px;padding:8px;border-radius:6px;border:1px solid #45475a;background:#1e1e2e;color:#cdd6f4;text-align:center;margin:4px}
+button{background:#89b4fa;border:none;padding:8px 16px;border-radius:6px;margin:4px;cursor:pointer;font-weight:600}
+#result{font-family:monospace;font-size:.9rem;color:#a6e3a1;margin:10px 0}
+</style>
+</head><body>
+<h1>🃏 Jest Demo</h1>
+<div class="card">
+<input id="a" type="number" value="7"><input id="b" type="number" value="6">
+<button onclick="add()">+</button>
+<button onclick="mul()">×</button>
+<div id="result"></div>
+</div>
+<script src="app.js"></script>
+</body></html>

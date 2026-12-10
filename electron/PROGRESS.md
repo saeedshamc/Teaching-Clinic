@@ -81,7 +81,7 @@
 
 ## فاز ۷ — تست، دیباگ و Performance (۶۸–۷۷)
 - [x] ۶۸ Vitest
-- [ ] ۶۹ Jest و Mocking
+- [x] ۶۹ Jest و Mocking
 - [ ] ۷۰ Playwright برای Electron
 - [ ] ۷۱ دیباگ Main و Renderer
 - [ ] ۷۲ Logging و Error Tracking
