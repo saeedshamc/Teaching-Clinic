@@ -60,7 +60,7 @@
 - [x] ۴۹ SQLite راه‌اندازی
 - [ ] ۵۰ PostgreSQL
 - [x] ۵۱ Prisma
-- [ ] ۵۲ Drizzle ORM
+- [x] ۵۲ Drizzle ORM
 - [ ] ۵۳ Migrationها
 - [ ] ۵۴ رابطه‌های دیتابیس
 - [ ] ۵۵ اتصال به API بیرونی
