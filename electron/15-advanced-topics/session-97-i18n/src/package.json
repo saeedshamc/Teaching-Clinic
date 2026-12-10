@@ -1,0 +1,12 @@
+{
+  "name": "session-97-i18n",
+  "version": "1.0.0",
+  "main": "src/main/index.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^33.4.0",
+    "electron-store": "^8.2.0"
+  }
+}

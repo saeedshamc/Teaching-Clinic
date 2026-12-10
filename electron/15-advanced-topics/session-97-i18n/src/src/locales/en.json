@@ -1,0 +1,26 @@
+{
+  "app": {
+    "title": "My App",
+    "welcome": "Welcome, {name}!"
+  },
+  "menu": {
+    "file": "File",
+    "edit": "Edit",
+    "view": "View",
+    "window": "Window",
+    "help": "Help"
+  },
+  "actions": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "new": "New",
+    "open": "Open",
+    "close": "Close"
+  },
+  "settings": {
+    "language": "Language",
+    "theme": "Theme",
+    "about": "About"
+  }
+}

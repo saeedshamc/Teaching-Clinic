@@ -1,0 +1,26 @@
+{
+  "app": {
+    "title": "اپلیکیشن من",
+    "welcome": "خوش آمدید، {name}!"
+  },
+  "menu": {
+    "file": "فایل",
+    "edit": "ویرایش",
+    "view": "نمایش",
+    "window": "پنجره",
+    "help": "راهنما"
+  },
+  "actions": {
+    "save": "ذخیره",
+    "cancel": "لغو",
+    "delete": "حذف",
+    "new": "جدید",
+    "open": "باز کردن",
+    "close": "بستن"
+  },
+  "settings": {
+    "language": "زبان",
+    "theme": "پوسته",
+    "about": "درباره"
+  }
+}

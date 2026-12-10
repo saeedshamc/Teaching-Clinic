@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html id="root"><head><meta charset="UTF-8"><title>i18n Demo</title>
+<style>
+body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;max-width:800px;margin:0 auto}
+.card{background:#313244;padding:20px;border-radius:12px;margin:15px 0}
+button{background:#89b4fa;border:none;padding:10px 20px;border-radius:8px;cursor:pointer;font-weight:600;margin:4px}
+.lang-btn.active{background:#a6e3a1;color:#1e1e2e}
+#welcome{font-size:1.5rem;color:#a6e3a1}
+#date{font-family:monospace;color:#6c7086}
+[dir="rtl"] body{text-align:right}
+</style>
+</head><body>
+<h1 id="title">Loading...</h1>
+
+<div class="card">
+<h3>Language</h3>
+<button class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+<button class="lang-btn" id="btn-fa" onclick="setLang('fa')">فارسی</button>
+</div>
+
+<div class="card">
+<h3 id="welcome-heading">Welcome</h3>
+<p id="welcome">Welcome, User!</p>
+<p id="date"></p>
+</div>
+
+<div class="card">
+<h3>Menu Translations</h3>
+<div id="menu-preview"></div>
+</div>
+
+<script>
+async function t(key, params) {
+  return window.i18n.t(key, params);
+}
+
+async function setLang(lang) {
+  await window.i18n.setLanguage(lang);
+  await updateUI(lang);
+}
+
+async function updateUI(lang) {
+  // Set direction
+  const isRTL = lang === "fa" || lang === "ar";
+  document.documentElement.dir = isRTL ? "rtl" : "ltr";
+  document.documentElement.lang = lang;
+
+  // Update buttons
+  document.getElementById("btn-en").classList.toggle("active", lang === "en");
+  document.getElementById("btn-fa").classList.toggle("active", lang === "fa");
+
+  // Update text
+  document.getElementById("title").textContent = await t("app.title");
+  document.getElementById("welcome-heading").textContent = await t("app.welcome", { name: "User" });
+  document.getElementById("welcome").textContent = await t("app.welcome", { name: "User" });
+
+  // Date formatting
+  const date = new Date();
+  const locale = lang === "fa" ? "fa-IR" : "en-US";
+  document.getElementById("date").textContent = new Intl.DateTimeFormat(locale, {
+    year: "numeric", month: "long", day: "numeric", weekday: "long"
+  }).format(date);
+
+  // Menu preview
+  const menuKeys = ["menu.file", "menu.edit", "menu.view", "menu.window", "menu.help"];
+  const menuLabels = await Promise.all(menuKeys.map(k => t(k)));
+  document.getElementById("menu-preview").innerHTML =
+    menuLabels.map(l => `<span style="margin:4px;display:inline-block;padding:4px 12px;background:#45475a;border-radius:4px">${l}</span>`).join("");
+}
+
+// Init
+(async () => {
+  const lang = await window.i18n.getLanguage();
+  await updateUI(lang);
+})();
+</script>
+</body></html>

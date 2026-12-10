@@ -115,7 +115,7 @@
 ## فاز ۱۰ — پیشرفته و Capstone (۹۵–۱۰۰)
 - [x] ۹۵ WebContentsView
 - [x] ۹۶ Offscreen Rendering و Accessibility
-- [ ] ۹۷ i18n
+- [x] ۹۷ i18n
 - [ ] ۹۸ Capstone: اپ یادداشت
 - [ ] ۹۹ Capstone: ابزار سیستمی
 - [ ] ۱۰۰ Capstone نهایی
