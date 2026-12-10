@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'">
+  <title>TaskFlow Pro</title>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <header>
+    <h1>TaskFlow Pro</h1>
+    <div class="header-actions">
+      <button id="btn-new-task">+ New Task (Ctrl+N)</button>
+      <button id="btn-settings">Settings</button>
+      <span id="update-status"></span>
+    </div>
+  </header>
+
+  <main>
+    <aside>
+      <h3>Projects</h3>
+      <ul id="project-list"></ul>
+      <form id="new-project-form">
+        <input type="text" id="project-name" placeholder="New project..." required>
+        <button type="submit">Add</button>
+      </form>
+    </aside>
+
+    <section>
+      <div class="filters">
+        <select id="filter-status">
+          <option value="">All statuses</option>
+          <option value="todo">To Do</option>
+          <option value="in_progress">In Progress</option>
+          <option value="done">Done</option>
+        </select>
+        <select id="filter-priority">
+          <option value="">All priorities</option>
+          <option value="high">High</option>
+          <option value="medium">Medium</option>
+          <option value="low">Low</option>
+        </select>
+      </div>
+
+      <div id="task-list"></div>
+    </section>
+  </main>
+
+  <!-- New Task Modal -->
+  <div id="task-modal" class="modal hidden">
+    <div class="modal-content">
+      <h2>New Task</h2>
+      <form id="task-form">
+        <input type="text" id="task-title" placeholder="Title" required maxlength="200">
+        <textarea id="task-desc" placeholder="Description" maxlength="2000"></textarea>
+        <select id="task-priority">
+          <option value="low">Low</option>
+          <option value="medium" selected>Medium</option>
+          <option value="high">High</option>
+        </select>
+        <select id="task-project"></select>
+        <input type="date" id="task-due">
+        <div class="modal-actions">
+          <button type="button" onclick="closeModal()">Cancel</button>
+          <button type="submit">Create</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

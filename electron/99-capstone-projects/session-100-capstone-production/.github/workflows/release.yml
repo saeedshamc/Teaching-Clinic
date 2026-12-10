@@ -1,0 +1,29 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+jobs:
+  build:
+    strategy:
+      matrix:
+        os: [windows-latest, macos-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+        working-directory: electron/99-capstone-projects/session-100-capstone-production/src
+      - run: npm test
+        working-directory: electron/99-capstone-projects/session-100-capstone-production/src
+      - name: Build and release
+        uses: electron-builder/action@v1
+        with:
+          projectDir: electron/99-capstone-projects/session-100-capstone-production/src
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish: always

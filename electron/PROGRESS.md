@@ -1,6 +1,6 @@
 # پیشرفت دورهٔ Electron
 
-## فاز ۱ — Setup و پیش‌نیازها (۱–۹)
+## فاز ۱ ✅ — Setup و پیش‌نیازها (۱–۹)
 - [x] ۱ Electron چیست + نصب Node.js
 - [x] ۲ VS Code + Electron Forge + اولین پروژه
 - [x] ۳ Git و GitHub
@@ -112,10 +112,10 @@
 - [x] ۹۳ Legacy: electron-packager و مهاجرت
 - [x] ۹۴ Breaking Changes
 
-## فاز ۱۰ — پیشرفته و Capstone (۹۵–۱۰۰)
+## فاز ۱۰ — پیشرفته و Capstone (۹۵–۱۰۰) ✅
 - [x] ۹۵ WebContentsView
 - [x] ۹۶ Offscreen Rendering و Accessibility
 - [x] ۹۷ i18n
 - [x] ۹۸ Capstone: اپ یادداشت
 - [x] ۹۹ Capstone: ابزار سیستمی
-- [ ] ۱۰۰ Capstone نهایی
+- [x] ۱۰۰ Capstone نهایی

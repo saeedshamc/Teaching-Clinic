@@ -1,0 +1,36 @@
+{
+  "name": "taskflow-pro",
+  "version": "1.0.0",
+  "description": "Production task management app",
+  "main": "src/main/index.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "build": "node scripts/build.js",
+    "dist": "electron-builder",
+    "release": "node scripts/release.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.3.0",
+    "electron-store": "^8.2.0",
+    "electron-updater": "^6.3.9",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "electron": "^33.4.0",
+    "electron-builder": "^25.1.8",
+    "vitest": "^2.1.9",
+    "@playwright/test": "^1.49.1"
+  },
+  "build": {
+    "appId": "com.example.taskflow",
+    "productName": "TaskFlow Pro",
+    "files": ["src/**/*", "package.json"],
+    "mac": { "category": "public.app-category.productivity" },
+    "win": { "target": "nsis" },
+    "linux": { "target": "AppImage" },
+    "publish": [{ "provider": "github", "owner": "example", "repo": "taskflow" }]
+  }
+}
