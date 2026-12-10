@@ -29,5 +29,5 @@ multiline_files() {
 }
 
 json_matches() {
-  "$RG" --json "$1" "$2" | grep -c '"type":"match"'
+  "$RG" --json -w "$1" "$2" | grep -c '"type":"match"'
 }

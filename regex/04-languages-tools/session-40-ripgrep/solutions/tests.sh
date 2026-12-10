@@ -6,6 +6,10 @@ source "$(dirname "$0")/solutions.sh"
 DIR="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$DIR/src/corpus" || exit 2
 
+base() {
+  sed 's#.*[/\\]##'
+}
+
 pass=0
 fail=0
 
@@ -19,11 +23,11 @@ check() {
 }
 
 check "count_word" "$(count_word cat)" "3"
-check "files_with" "$(files_with TODO | xargs -n1 basename | tr '\n' ' ')" "code.js notes.md "
-check "markdown_files" "$(markdown_files TODO | xargs -n1 basename)" "notes.md"
-check "non_markdown_files" "$(non_markdown_files cat | xargs -n1 basename)" "code.js"
-check "fixed_files" "$(fixed_files 'a.b' | xargs -n1 basename)" "notes.md"
-check "multiline_files" "$(multiline_files 'a\nsecond' | xargs -n1 basename)" "nested.txt"
+check "files_with" "$(files_with TODO | base | tr '\n' ' ')" "code.js notes.md "
+check "markdown_files" "$(markdown_files TODO | base)" "notes.md"
+check "non_markdown_files" "$(non_markdown_files cat | base)" "code.js"
+check "fixed_files" "$(fixed_files 'a.b' | base)" "notes.md"
+check "multiline_files" "$(multiline_files 'a\nsecond' | base)" "nested.txt"
 check "json_matches" "$(json_matches cat notes.md)" "1"
 check "no match" "$("$RG" zzzz . >/dev/null 2>&1; echo $?)" "1"
 check "bad pattern" "$("$RG" '(' . >/dev/null 2>&1; echo $?)" "2"
