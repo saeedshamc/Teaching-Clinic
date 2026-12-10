@@ -102,7 +102,7 @@
 - [x] ۸۵ Notarization و Capstone
 
 ## فاز ۹ — آپدیت خودکار و Legacy (۸۶–۹۴)
-- [ ] ۸۶ electron-updater مبانی
+- [x] ۸۶ electron-updater مبانی
 - [ ] ۸۷ سرور آپدیت
 - [ ] ۸۸ GitHub Actions CI
 - [ ] ۸۹ بیلد چندسیستم‌عاملی

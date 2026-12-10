@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Auto Update</title>
+<style>
+body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;max-width:600px;margin:0 auto}
+.card{background:#313244;padding:20px;border-radius:12px;margin:15px 0}
+button{background:#89b4fa;border:none;padding:10px 20px;border-radius:8px;cursor:pointer;font-weight:600;margin:4px}
+#status{font-family:monospace;font-size:.9rem}
+.progress{background:#45475a;height:8px;border-radius:4px;margin:10px 0;overflow:hidden}
+.progress-bar{background:#a6e3a1;height:100%;transition:width .3s}
+.tag{display:inline-block;padding:2px 8px;border-radius:4px;font-size:.75rem}
+.tag.idle{background:#6c7086}.tag.available{background:#f9e2af}.tag.downloading{background:#89b4fa}.tag.downloaded{background:#a6e3a1}.tag.error{background:#f38ba8}
+</style>
+</head><body>
+<h1>🔄 Auto Update Demo</h1>
+<div class="card">
+<button onclick="check()">Check for Updates</button>
+<button onclick="download()">Download</button>
+<button onclick="install()">Install & Restart</button>
+</div>
+<div class="card">
+<h3>Status: <span id="status-tag" class="tag idle">idle</span></h3>
+<div id="status">Waiting...</div>
+<div class="progress"><div class="progress-bar" id="bar" style="width:0%"></div></div>
+<div id="version"></div>
+<div id="error" style="color:#f38ba8"></div>
+</div>
+<script>
+function updateUI(s) {
+  const tag = document.getElementById("status-tag");
+  tag.textContent = s.status;
+  tag.className = "tag " + s.status;
+  document.getElementById("status").textContent =
+    s.status === "downloading" ? `Downloading... ${s.progress.toFixed(1)}%` :
+    s.status === "available" ? `Version ${s.version} available` :
+    s.status === "downloaded" ? `Version ${s.version} ready to install` :
+    s.status === "checking" ? "Checking..." : "No update";
+  document.getElementById("bar").style.width = (s.progress || 0) + "%";
+  document.getElementById("version").textContent = s.version ? `Latest: ${s.version}` : "";
+  document.getElementById("error").textContent = s.error || "";
+}
+
+window.api.onUpdateStatus(updateUI);
+window.api.getUpdateStatus().then(updateUI);
+
+async function check() { await window.api.checkUpdate(); }
+async function download() { await window.api.downloadUpdate(); }
+async function install() { await window.api.installUpdate(); }
+</script>
+</body></html>
