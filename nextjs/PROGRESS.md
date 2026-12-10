@@ -30,7 +30,7 @@
 - [x] ۲۳ Server و Client Components
 - [x] ۲۴ SSR، SSG، ISR و CSR
 - [x] ۲۵ Streaming و Suspense
-- [ ] ۲۶ Caching و Revalidation
+- [x] ۲۶ Caching و Revalidation
 - [ ] ۲۷ الگوهای Fetching
 - [ ] ۲۸ Dynamic APIs
 - [ ] ۲۹ Partial Prerendering
