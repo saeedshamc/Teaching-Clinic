@@ -4,7 +4,7 @@
 - [x] ۱ Next.js چیست و چه مشکلی را حل می‌کند
 - [x] ۲ create-next-app و اولین پروژه
 - [x] ۳ Git، VS Code و تنظیمات محیط توسعه
-- [ ] ۴ JavaScript مدرن
+- [x] ۴ JavaScript مدرن
 - [ ] ۵ Async/Await و Promises
 - [ ] ۶ TypeScript مبانی
 - [ ] ۷ کامپوننت‌ها و Props در React
