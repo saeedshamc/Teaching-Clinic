@@ -53,7 +53,7 @@
 - [x] session-38 — Go
 - [x] session-39 — Bash: grep/sed/awk
 - [x] session-40 — ripgrep
-- [ ] session-41 — Find & Replace در ویرایشگرها
+- [x] session-41 — Find & Replace در ویرایشگرها
 - [ ] session-42 — regex101 و RegExr
 - [ ] session-43 — دیباگ و backtracking
 - [ ] session-44 — تست و مستندسازی الگوها
@@ -87,6 +87,6 @@
 | ۱ | ✅ کامل — گزارش: [`PHASE-1-REPORT.md`](PHASE-1-REPORT.md) |
 | ۲ | ✅ کامل — گزارش: [`PHASE-2-REPORT.md`](PHASE-2-REPORT.md) |
 | ۳ | ✅ کامل — گزارش: [`PHASE-3-REPORT.md`](PHASE-3-REPORT.md) |
-| ۴ | 🚧 در حال انجام — ۷ از ۱۱ |
+| ۴ | 🚧 در حال انجام — ۸ از ۱۱ |
 | ۵ | ⬜ شروع نشده |
 | ۶ | ⬜ شروع نشده |
