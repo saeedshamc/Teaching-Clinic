@@ -107,7 +107,7 @@
 - [x] ۹۰ Pages Router مقدمه
 - [x] ۹۱ Props
 - [x] ۹۲ API Routes
-- [ ] ۹۳ _app و _document
+- [x] ۹۳ app و _document
 - [ ] ۹۴ مهاجرت Pages→App
 
 ## فاز ۹ — امنیت (۹۵–۹۷)
