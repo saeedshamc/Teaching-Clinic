@@ -1,6 +1,6 @@
-# پروژه ۰۸ — اپ آب‌وهوا
+# پروژه ۰۸ — اپ آب‌وهوا (نسخهٔ پیشرفته)
 
-اپ آب‌وهوا که از Route Handler به‌عنوان proxy برای OpenWeatherMap API استفاده می‌کند — الگوی secure API proxy (پنهان کردن API key).
+اپ آب‌وهوا با Route Handler proxy، پیش‌بینی ۵ روزه، شهرهای موردعلاقه (localStorage)، آیکون‌های وضعیت و دادهٔ دمو بدون API key.
 
 ## اجرا
 ```bash
@@ -9,4 +9,9 @@ cp .env.example .env.local   # OPENWEATHER_API_KEY را پر کنید
 npm run dev
 ```
 
-بدون API key هم حالت demo کار می‌کند.
+## ویژگی‌ها
+- **API proxy**: Route Handler → OpenWeatherMap (key مخفی می‌ماند)
+- **Forecast**: ۵ روز آینده
+- **Favorites**: ذخیره در localStorage
+- **Demo mode**: بدون API key هم کار می‌کند
+- **Icons**: آیکون متنی برای هر وضعیت

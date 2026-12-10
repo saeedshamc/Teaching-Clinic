@@ -1,6 +1,6 @@
-# پروژه ۰۱ — وبلاگ Markdown (SSG)
+# پروژه ۰۱ — وبلاگ Markdown (نسخهٔ پیشرفته)
 
-وبلاگی که پست‌ها را از فایل‌های Markdown می‌خواند، با `generateStaticParams` در buildtime رندر می‌کند و از `next-mdx-remote` برای رندر استفاده می‌کند. الگوی کامل SSG + dynamic routes.
+وبلاگ کامل با Next.js 15 App Router: پست‌ها از Markdown خوانده می‌شوند، در buildtime با SSG رندر می‌شوند، دسته‌بندی و جستجو دارند، و sitemap تولید می‌کنند.
 
 ## اجرا
 ```bash
@@ -8,7 +8,30 @@ npm install
 npm run dev
 ```
 
+## ویژگی‌ها
+- **SSG**: همهٔ پست‌ها در buildtime رندر می‌شوند (`generateStaticParams`)
+- **Markdown**: gray-matter برای frontmatter + remark برای HTML
+- **دسته‌بندی**: `/category/[cat]` با فیلتر
+- **جستجو**: `/search?q=...` با query param
+- **Related posts**: پست‌های مرتبط در انتهای هر مقاله
+- **Reading time**: محاسبهٔ خودکار زمان مطالعه
+- **Sitemap**: `/sitemap.xml` خودکار
+- **Loading/Error/NotFound**: حالت‌های UI کامل
+
 ## ساختار
-- `src/lib/posts.ts` — خواندن و parse پست‌ها
-- `src/app/blog/[slug]/page.tsx` — صفحات استاتیک هر پست
-- `src/content/` — فایل‌های Markdown
+```
+src/
+├── app/
+│   ├── page.tsx              # لیست پست‌ها + جستجو
+│   ├── blog/[slug]/page.tsx  # صفحهٔ مقاله
+│   ├── category/[cat]/       # دسته‌بندی
+│   ├── search/page.tsx       # جستجو
+│   ├── about/page.tsx        # درباره
+│   ├── sitemap.ts            # sitemap.xml
+│   ├── loading.tsx / error.tsx / not-found.tsx
+│   └── globals.css
+├── components/
+│   └── SearchBox.tsx
+├── content/                  # فایل‌های Markdown
+└── lib/posts.ts
+```

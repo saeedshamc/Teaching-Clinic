@@ -1,9 +1,18 @@
-# پروژه ۰۲ — فروشگاه آنلاین
+# پروژه ۰۲ — فروشگاه آنلاین (نسخهٔ پیشرفته)
 
-فروشگاه کامل با ISR برای محصولات، Zustand برای سبد خرید، Server Actions برای checkout و validation با Zod. ترکیب Server + Client Components.
+فروشگاه کامل با ISR، دسته‌بندی محصولات، سبد خرید با Zustand + persist، checkout با Server Actions و Zod، صفحهٔ سفارش موفق و تاریخچهٔ سفارش‌ها.
 
 ## اجرا
 ```bash
 npm install
 npm run dev
 ```
+
+## ویژگی‌ها
+- **ISR**: محصولات هر ۶۰ ثانیه revalidate می‌شوند
+- **دسته‌بندی**: فیلتر بر اساس category
+- **سبد خرید**: Zustand + localStorage persist
+- **Checkout**: Server Action + Zod validation + order ID
+- **Order history**: ذخیره در localStorage
+- **Dynamic routes**: `/product/[id]`
+- **Loading/Error/NotFound**

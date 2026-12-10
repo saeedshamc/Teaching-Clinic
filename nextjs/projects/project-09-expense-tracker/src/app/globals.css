@@ -6,9 +6,21 @@ h1 { margin-bottom: 1.5rem; }
 .summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; margin-bottom: 1.5rem; }
 .summary .box { background: #fff; border-radius: 12px; padding: 1rem; text-align: center; }
 .summary .v { font-size: 1.4rem; font-weight: 700; color: #059669; }
-form { display: grid; grid-template-columns: 1fr 1fr auto; gap: .6rem; margin-bottom: 1.5rem; }
-input, select { padding: .7rem; border: 1px solid #cbd5e1; border-radius: 8px; }
-button { padding: .7rem 1.2rem; border: none; border-radius: 8px; background: #059669; color: #fff; cursor: pointer; }
+form.card { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
+form.card h3 { grid-column: 1/-1; }
+form.card select { grid-column: 1/-1; }
+form.card button { grid-column: 1/-1; padding: .7rem; border: none; border-radius: 8px; background: #059669; color: #fff; cursor: pointer; }
+form.card button[type="button"] { grid-column: auto; }
+input, select { padding: .7rem; border: 1px solid #cbd5e1; border-radius: 8px; width: 100%; }
+.filters-bar { display: flex; gap: .8rem; flex-wrap: wrap; }
+.filters-bar select { flex: 1; min-width: 150px; }
+.export-btn { padding: .6rem 1.2rem; border: none; border-radius: 8px; background: #2563eb; color: #fff; cursor: pointer; white-space: nowrap; }
+.budget-bar { height: 8px; background: #f1f5f9; border-radius: 999px; overflow: hidden; margin-top: .4rem; }
+.budget-fill { height: 100%; background: #059669; border-radius: 999px; transition: width .3s; }
+.budget-fill.warn { background: #f59e0b; }
+.budget-fill.over { background: #dc2626; }
 .expense { display: flex; justify-content: space-between; align-items: center; }
 .expense .cat { color: #64748b; font-size: .85rem; }
-.expense .del { background: #fee2e2; color: #991b1b; padding: .3rem .7rem; }
+.expense button { border: none; padding: .3rem .7rem; border-radius: 6px; cursor: pointer; font-size: .8rem; }
+.expense .edit-btn { background: #dbeafe; color: #1d4ed8; }
+.expense .del { background: #fee2e2; color: #991b1b; }

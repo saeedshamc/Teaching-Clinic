@@ -2,13 +2,23 @@
 body { font-family: system-ui, sans-serif; background: linear-gradient(135deg, #0ea5e9, #6366f1); color: #fff; min-height: 100vh; }
 .container { max-width: 700px; margin: 0 auto; padding: 2rem 1rem; }
 h1 { text-align: center; font-size: 2rem; margin-bottom: 1.5rem; }
-.search { display: flex; gap: .5rem; margin-bottom: 2rem; }
+.search { display: flex; gap: .5rem; margin-bottom: 1rem; }
 .search input { flex: 1; padding: .9rem 1.2rem; border: none; border-radius: 12px; font-size: 1rem; }
 .search button { padding: .9rem 1.5rem; border: none; border-radius: 12px; background: #0f172a; color: #fff; cursor: pointer; }
-.card { background: rgba(255,255,255,.12); backdrop-filter: blur(10px); border-radius: 20px; padding: 2rem; text-align: center; }
+.search .fav-btn { padding: .9rem 1rem; border: none; border-radius: 12px; background: rgba(255,255,255,.2); color: #fff; font-size: 1.1rem; cursor: pointer; }
+.favorites { display: flex; gap: .5rem; margin-bottom: 1.5rem; flex-wrap: wrap; }
+.fav-chip { padding: .4rem 1rem; border-radius: 999px; background: rgba(255,255,255,.15); border: 1px solid rgba(255,255,255,.3); color: #fff; cursor: pointer; font-size: .85rem; }
+.card { background: rgba(255,255,255,.12); backdrop-filter: blur(10px); border-radius: 20px; padding: 2rem; text-align: center; margin-bottom: 1.5rem; }
 .temp { font-size: 4rem; font-weight: 800; }
 .city { font-size: 1.3rem; opacity: .9; margin-top: .5rem; }
 .details { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1.5rem; }
 .detail { background: rgba(255,255,255,.1); padding: 1rem; border-radius: 12px; }
 .detail .v { font-size: 1.3rem; font-weight: 700; }
 .detail .l { font-size: .8rem; opacity: .8; }
+.forecast { background: rgba(255,255,255,.08); border-radius: 16px; padding: 1.5rem; }
+.forecast h3 { font-size: 1rem; margin-bottom: 1rem; }
+.forecast-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: .8rem; }
+.forecast-day { text-align: center; background: rgba(255,255,255,.1); padding: .8rem .4rem; border-radius: 12px; }
+.f-icon { font-size: 1.8rem; }
+.f-temp { font-weight: 700; margin: .3rem 0; }
+.f-date { font-size: .75rem; opacity: .8; }

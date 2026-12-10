@@ -3,17 +3,28 @@ body { font-family: system-ui, sans-serif; background: #f1f5f9; color: #1e293b; 
 .shell { display: flex; min-height: 100vh; }
 .sidebar { width: 240px; background: #0f172a; color: #cbd5e1; padding: 1.5rem 1rem; flex-shrink: 0; }
 .sidebar h1 { color: #fff; font-size: 1.2rem; margin-bottom: 1.5rem; }
-.sidebar a { display: block; padding: .6rem .8rem; border-radius: 8px; color: #cbd5e1; text-decoration: none; margin-bottom: .3rem; }
-.sidebar a:hover, .sidebar a.active { background: #1e293b; color: #fff; }
+.sidebar .nav-link { display: block; padding: .6rem .8rem; border-radius: 8px; color: #cbd5e1; text-decoration: none; margin-bottom: .3rem; }
+.sidebar .nav-link:hover { background: #1e293b; color: #fff; }
 .main { flex: 1; padding: 2rem; }
-.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 1.5rem; }
 .kpi { background: #fff; border-radius: 12px; padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
 .kpi .label { color: #64748b; font-size: .85rem; }
 .kpi .value { font-size: 1.8rem; font-weight: 700; margin-top: .3rem; }
-.panel { background: #fff; border-radius: 12px; padding: 1.5rem; box-shadow: 0 1px 3px rgba(0,0,0,.08); margin-bottom: 1.5rem; }
+.kpi .trend { font-size: .8rem; margin-top: .3rem; }
+.kpi .trend.up { color: #059669; }
+.kpi .trend.down { color: #dc2626; }
+.panels { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 1.5rem; }
+@media (max-width: 900px) { .panels { grid-template-columns: 1fr; } }
+.panel { background: #fff; border-radius: 12px; padding: 1.5rem; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.panel h3 { margin-bottom: 1rem; }
 table { width: 100%; border-collapse: collapse; }
 th, td { text-align: right; padding: .7rem .5rem; border-bottom: 1px solid #e2e8f0; font-size: .9rem; }
 th { color: #64748b; font-weight: 600; }
 .badge { padding: .2rem .6rem; border-radius: 999px; font-size: .75rem; }
 .badge.active { background: #dcfce7; color: #166534; }
 .badge.inactive { background: #fee2e2; color: #991b1b; }
+.activity-list { list-style: none; }
+.activity-list li { padding: .6rem 0; border-bottom: 1px solid #f1f5f9; font-size: .9rem; }
+.activity-list .time { color: #94a3b8; font-size: .8rem; margin-right: .5rem; }
+.btn-save { padding: .7rem 1.5rem; border: none; border-radius: 8px; background: #2563eb; color: #fff; cursor: pointer; }
+code { background: #f1f5f9; padding: .1rem .4rem; border-radius: 4px; font-size: .9em; }

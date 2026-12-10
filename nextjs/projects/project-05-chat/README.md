@@ -1,6 +1,6 @@
-# پروژه ۰۵ — چت real-time
+# پروژه ۰۵ — چت real-time (نسخهٔ پیشرفته)
 
-اپ چت ساده با Server Actions برای ارسال پیام و polling (refetchInterval) برای دریافت پیام‌های جدید. بدون WebSocket — ساده و قابل اجرا.
+اپ چت با کانال‌های مختلف، انتخاب نام کاربری، تایم‌استمپ، حذف پیام و polling برای real-time updates.
 
 ## اجرا
 ```bash
@@ -8,5 +8,9 @@ npm install
 npm run dev
 ```
 
-## نکته
-در production از WebSocket (Socket.io یا Ably) یا Server-Sent Events استفاده کنید. اینجا polling برای سادگی است.
+## ویژگی‌ها
+- **کانال‌ها**: عمومی، announced، random
+- **Username**: انتخاب نام (localStorage)
+- **Polling**: هر ۳ ثانیه پیام‌های جدید
+- **حذف پیام**: فقط پیام‌های خود کاربر
+- **Server Actions**: ارسال با Zod validation

@@ -1,6 +1,8 @@
 ---
 title: "آشنایی با Next.js 15"
 date: "2025-01-15"
+category: "آموزش"
+tags: ["nextjs", "react", "app-router"]
 excerpt: "چرا Next.js برای پروژه‌های مدرن انتخاب اول است؟"
 ---
 
@@ -18,6 +20,11 @@ export default async function Page() {
   return <div>{/* ... */}</div>;
 }
 ```
+
+## Server vs Client Components
+
+- **Server Components**: پیش‌فرض — روی سرور اجرا می‌شوند، SEO عالی
+- **Client Components**: با `"use client"` — برای interactivity
 
 ## جمع‌بندی
 
