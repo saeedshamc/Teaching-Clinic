@@ -61,7 +61,7 @@
 - [ ] ۵۰ PostgreSQL
 - [x] ۵۱ Prisma
 - [x] ۵۲ Drizzle ORM
-- [ ] ۵۳ Migrationها
+- [x] ۵۳ Migrationها
 - [ ] ۵۴ رابطه‌های دیتابیس
 - [ ] ۵۵ اتصال به API بیرونی
 - [ ] ۵۶ Capstone: لایهٔ داده
