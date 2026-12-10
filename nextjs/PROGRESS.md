@@ -28,7 +28,7 @@
 
 ## فاز ۳ — Rendering و Data Fetching (۲۳–۳۰)
 - [x] ۲۳ Server و Client Components
-- [ ] ۲۴ SSR، SSG، ISR و CSR
+- [x] ۲۴ SSR، SSG، ISR و CSR
 - [ ] ۲۵ Streaming و Suspense
 - [ ] ۲۶ Caching و Revalidation
 - [ ] ۲۷ الگوهای Fetching
