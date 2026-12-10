@@ -4,6 +4,7 @@
 
 - **نسخهٔ هدف:** Next.js 15 · React 19 · TypeScript · Node.js 20+
 - **ساختار هر جلسه:** `README.md` (طرح درس) + `src/` (پروژهٔ اجراشونده) + `exercises/` + `solutions/` + `project/`
+- **وضعیت:** ✅ کامل شد — هر ۱۰۰ جلسه انجام، بررسی و کامیت شده (پیشرفت در `PROGRESS.md`)
 
 ## فازها
 

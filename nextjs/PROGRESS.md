@@ -48,54 +48,54 @@
 - [x] ۳۹ Tailwind CSS
 - [x] ۴۰ shadcn/ui
 - [x] ۴۱ فونت‌ها و next/image
-- [ ] ۴۲ Dark Mode
+- [x] ۴۲ Dark Mode
 - [x] ۴۳ RTL و رابط فارسی
 
 ## فاز ۵ — State، فرم و دیتابیس (۴۴–۵۶)
-- [ ] ۴۴ React Context
+- [x] ۴۴ React Context
 - [x] ۴۵ Zustand
-- [ ] ۴۶ React Hook Form
-- [ ] ۴۷ TanStack Query
-- [ ] ۴۸ الگوهای Client Data
+- [x] ۴۶ React Hook Form
+- [x] ۴۷ TanStack Query
+- [x] ۴۸ الگوهای Client Data
 - [x] ۴۹ SQLite راه‌اندازی
-- [ ] ۵۰ PostgreSQL
+- [x] ۵۰ PostgreSQL
 - [x] ۵۱ Prisma
 - [x] ۵۲ Drizzle ORM
 - [x] ۵۳ Migrationها
-- [ ] ۵۴ رابطه‌های دیتابیس
+- [x] ۵۴ رابطه‌های دیتابیس
 - [x] ۵۵ API بیرونی
 - [x] ۵۶ Capstone: لایهٔ داده
 
 ## فاز ۶ — احراز هویت و SEO/Performance (۵۷–۷۰)
 - [x] ۵۷ Auth.js مقدمه
-- [ ] ۵۸ احراز هویت با Credentials
+- [x] ۵۸ احراز هویت با Credentials
 - [x] ۵۹ OAuth Providers
-- [ ] ۶۰ JWT و Session
-- [ ] ۶۱ محافظت با Middleware
-- [ ] ۶۲ RBAC و نقش‌ها
+- [x] ۶۰ JWT و Session
+- [x] ۶۱ محافظت با Middleware
+- [x] ۶۲ RBAC و نقش‌ها
 - [x] ۶۳ Capstone: احراز هویت
 - [x] ۶۴ Metadata API
 - [x] ۶۵ sitemap و robots
-- [ ] ۶۶ Structured Data
+- [x] ۶۶ Structured Data
 - [x] ۶۷ Web Vitals
-- [ ] ۶۸ بهینه‌سازی تصویر و فونت
+- [x] ۶۸ بهینه‌سازی تصویر و فونت
 - [x] ۶۹ Bundle Analysis
-- [ ] ۷۰ استراتژی Cache
+- [x] ۷۰ استراتژی Cache
 
 ## فاز ۷ — i18n، تست و Integrations (۷۱–۸۳)
 - [x] ۷۱ i18n
 - [x] ۷۲ next-intl
-- [ ] ۷۳ مسیریابی زبان‌ها
-- [ ] ۷۴ RTL و hreflang
-- [ ] ۷۵ Vitest/Jest
-- [ ] ۷۶ React Testing Library
+- [x] ۷۳ مسیریابی زبان‌ها
+- [x] ۷۴ RTL و hreflang
+- [x] ۷۵ Vitest/Jest
+- [x] ۷۶ React Testing Library
 - [x] ۷۷ Playwright E2E
-- [ ] ۷۸ Mocking و API testing
+- [x] ۷۸ Mocking و API testing
 - [x] ۷۹ Capstone: Testing
-- [ ] ۸۰ آپلود فایل
-- [ ] ۸۱ ارسال ایمیل
-- [ ] ۸۲ پرداخت (Stripe)
-- [ ] ۸۳ Headless CMS و WebSocket
+- [x] ۸۰ آپلود فایل
+- [x] ۸۱ ارسال ایمیل
+- [x] ۸۲ پرداخت (Stripe)
+- [x] ۸۳ Headless CMS و WebSocket
 
 ## فاز ۸ — Deployment و Pages Router (۸۴–۹۴)
 - [x] ۸۴ Vercel
@@ -103,19 +103,19 @@
 - [x] ۸۶ VPS و Nginx
 - [x] ۸۷ CI/CD با GitHub Actions
 - [x] ۸۸ Environment Variables
-- [ ] ۸۹ Monitoring و Logging
+- [x] ۸۹ Monitoring و Logging
 - [x] ۹۰ Pages Router مقدمه
 - [x] ۹۱ Props
 - [x] ۹۲ API Routes
 - [x] ۹۳ app و _document
-- [ ] ۹۴ مهاجرت Pages→App
+- [x] ۹۴ مهاجرت Pages→App
 
 ## فاز ۹ — امنیت (۹۵–۹۷)
-- [ ] ۹۵ CSRF، XSS و CSP
-- [ ] ۹۶ Security Headers و Secrets
-- [ ] ۹۷ امنیت Server Actions
+- [x] ۹۵ CSRF، XSS و CSP
+- [x] ۹۶ Security Headers و Secrets
+- [x] ۹۷ امنیت Server Actions
 
 ## فاز ۱۰ — پروژه‌های نهایی (۹۸–۱۰۰)
-- [ ] ۹۸ Capstone: فروشگاه آنلاین
-- [ ] ۹۹ Capstone: پنل مدیریت با احراز هویت
-- [ ] ۱۰۰ Capstone: سایت چندزبانهٔ سئو‌محور
+- [x] ۹۸ Capstone: فروشگاه آنلاین
+- [x] ۹۹ Capstone: پنل مدیریت با احراز هویت
+- [x] ۱۰۰ Capstone: سایت چندزبانهٔ سئو‌محور
