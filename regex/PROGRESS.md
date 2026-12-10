@@ -40,7 +40,7 @@
 - [x] session-28 — PCRE
 - [x] session-29 — JavaScript
 - [x] session-30 — Python `re` و `regex`
-- [ ] session-31 — Java و .NET
+- [x] session-31 — Java و .NET
 - [ ] session-32 — Go (RE2) و Rust
 - [ ] session-33 — POSIX BRE/ERE
 
@@ -86,7 +86,7 @@
 |---|---|
 | ۱ | ✅ کامل — گزارش: [`PHASE-1-REPORT.md`](PHASE-1-REPORT.md) |
 | ۲ | ✅ کامل — گزارش: [`PHASE-2-REPORT.md`](PHASE-2-REPORT.md) |
-| ۳ | 🚧 در حال انجام — ۹ از ۱۲ |
+| ۳ | 🚧 در حال انجام — ۱۰ از ۱۲ |
 | ۴ | ⬜ شروع نشده |
 | ۵ | ⬜ شروع نشده |
 | ۶ | ⬜ شروع نشده |
