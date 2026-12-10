@@ -45,7 +45,7 @@
 - [x] ۳۶ الگوهای Route Handler
 - [x] ۳۷ امنیت Server Actions
 - [x] ۳۸ CSS Modules
-- [ ] ۳۹ Tailwind CSS
+- [x] ۳۹ Tailwind CSS
 - [ ] ۴۰ shadcn/ui
 - [ ] ۴۱ فونت‌ها و next/image
 - [ ] ۴۲ Dark Mode
