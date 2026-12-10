@@ -16,7 +16,7 @@
 - [x] ۱۱ ساختار پروژه
 - [x] ۱۲ File-based Routing
 - [x] ۱۳ Layoutها
-- [ ] ۱۴ Link و Navigation
+- [x] ۱۴ Link و Navigation
 - [ ] ۱۵ Metadata پایه
 - [ ] ۱۶ DevTools و Error Overlay
 - [ ] ۱۷ Dynamic Routes
