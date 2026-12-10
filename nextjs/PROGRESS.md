@@ -77,7 +77,7 @@
 - [x] ۶۴ Metadata API
 - [x] ۶۵ sitemap و robots
 - [ ] ۶۶ Structured Data
-- [ ] ۶۷ Core Web Vitals
+- [x] ۶۷ Web Vitals
 - [ ] ۶۸ بهینه‌سازی تصویر و فونت
 - [ ] ۶۹ Bundle Analysis
 - [ ] ۷۰ استراتژی Cache
