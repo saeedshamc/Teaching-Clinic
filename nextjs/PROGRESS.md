@@ -57,7 +57,7 @@
 - [ ] ۴۶ React Hook Form
 - [ ] ۴۷ TanStack Query
 - [ ] ۴۸ الگوهای Client Data
-- [ ] ۴۹ SQLite راه‌اندازی
+- [x] ۴۹ SQLite راه‌اندازی
 - [ ] ۵۰ PostgreSQL
 - [ ] ۵۱ Prisma
 - [ ] ۵۲ Drizzle ORM
