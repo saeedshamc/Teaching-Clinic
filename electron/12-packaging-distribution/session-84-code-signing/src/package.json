@@ -1,0 +1,15 @@
+{
+  "name": "session-84-signing",
+  "version": "1.0.0",
+  "main": "src/main/index.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder",
+    "sign": "node scripts/sign.js",
+    "verify": "node scripts/verify.js"
+  },
+  "devDependencies": {
+    "electron": "^33.4.0",
+    "electron-builder": "^25.1.8"
+  }
+}

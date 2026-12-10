@@ -98,7 +98,7 @@
 - [x] ۸۱ NSIS/MSI ویندوز
 - [x] ۸۲ DMG مک
 - [x] ۸۳ AppImage/deb/rpm لینوکس
-- [ ] ۸۴ Code Signing
+- [x] ۸۴ Code Signing
 - [ ] ۸۵ Notarization و Capstone
 
 ## فاز ۹ — آپدیت خودکار و Legacy (۸۶–۹۴)

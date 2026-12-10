@@ -1,0 +1,51 @@
+appId: com.example.session84
+productName: Session84 App
+copyright: Copyright © 2025
+
+directories:
+  output: dist
+  buildResources: build
+
+files:
+  - "src/**/*"
+  - "package.json"
+
+asar: true
+
+# Windows signing
+win:
+  target: [nsis, msi]
+  icon: build/icon.ico
+  # Certificate via env vars (never commit!)
+  certificateFile: build/cert.pfx
+  certificatePassword: ${env.CERT_PASSWORD}
+  signingHashAlgorithms: [sha256]
+  # Azure Trusted Signing (alternative)
+  # azureSignOptions:
+  #   publisherName: "Your Company"
+  #   endpoint: "https://eus.codesigning.azure.net/"
+  #   certificateProfileName: "YourProfile"
+  #   codeSigningAccountName: "YourAccount"
+
+# macOS signing
+mac:
+  target: [dmg, zip]
+  icon: build/icon.icns
+  identity: "Developer ID Application: Your Name (TEAMID)"
+  hardenedRuntime: true
+  gatekeeperAssess: false
+  entitlements: build/entitlements.mac.plist
+  entitlementsInherit: build/entitlements.mac.plist
+
+# Linux — no signing by default, but GPG for packages
+linux:
+  target: [AppImage, deb, rpm]
+  icon: build/icons
+  maintainer: "Name <email@example.com>"
+  category: Utility
+
+# Publish for auto-updates
+publish:
+  provider: github
+  owner: yourorg
+  repo: yourapp
