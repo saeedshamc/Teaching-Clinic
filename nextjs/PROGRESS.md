@@ -98,7 +98,7 @@
 - [ ] ۸۳ Headless CMS و WebSocket
 
 ## فاز ۸ — Deployment و Pages Router (۸۴–۹۴)
-- [ ] ۸۴ استقرار روی Vercel
+- [x] ۸۴ Vercel
 - [ ] ۸۵ Docker و standalone
 - [ ] ۸۶ VPS و Nginx
 - [ ] ۸۷ CI/CD با GitHub Actions
