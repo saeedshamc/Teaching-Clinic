@@ -87,7 +87,7 @@
 - [x] ۷۲ Logging و Error Tracking
 - [x] ۷۳ Capstone Testing
 - [x] ۷۴ بهینه‌سازی زمان راه‌اندازی
-- [ ] ۷۵ Memory Profiling
+- [x] ۷۵ Memory Profiling
 - [ ] ۷۶ بهینه‌سازی Renderer و Bundle
 - [ ] ۷۷ Capstone Performance
 

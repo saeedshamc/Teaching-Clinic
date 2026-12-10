@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Memory Profiler</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'">
+<style>
+body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px}
+h1{margin-bottom:5px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:1000px}
+.card{background:#313244;padding:20px;border-radius:12px}
+button{background:#89b4fa;border:none;padding:8px 16px;border-radius:6px;margin:4px;cursor:pointer;font-weight:600}
+.btn-danger{background:#f38ba8}
+#mem{font-family:monospace;font-size:.85rem}
+.mem-bar{height:20px;background:#45475a;border-radius:10px;margin:8px 0;overflow:hidden;position:relative}
+.mem-fill{height:100%;background:#89b4fa;transition:width .5s;border-radius:10px}
+.mem-fill.warn{background:#f9e2af}.mem-fill.danger{background:#f38ba8}
+.mem-label{position:absolute;top:0;left:10px;line-height:20px;font-size:.75rem;color:#1e1e2e;font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:.8rem}
+th,td{padding:4px 8px;border-bottom:1px solid #45475a;text-align:left}
+th{color:#89dceb}
+</style>
+</head><body>
+<h1>🧠 Memory Profiler</h1>
+<div class="grid">
+<div class="card">
+<h3>Main Process</h3>
+<div id="main-mem"></div>
+<div class="mem-bar"><div class="mem-fill" id="heap-bar" style="width:0%"></div><span class="mem-label" id="heap-label"></span></div>
+<h3>Renderer</h3>
+<div id="renderer-mem"></div>
+<div class="mem-bar"><div class="mem-fill" id="r-bar" style="width:0%"></div><span class="mem-label" id="r-label"></span></div>
+<div style="margin-top:10px">
+<button onclick="gc()">Force GC</button>
+<button onclick="snapshot()">Snapshot</button>
+<button class="btn-danger" onclick="leakTest()">Leak Test</button>
+<button onclick="clearLeak()">Clear Leak</button>
+</div>
+<div id="result"></div>
+</div>
+<div class="card">
+<h3>All Processes</h3>
+<table id="procs"><tr><td>Loading...</td></tr></table>
+<h3>Tips</h3>
+<ul style="font-size:.85rem;color:#a6adc8">
+<li>Watch <code>heapUsed</code> — if it grows forever → leak</li>
+<li>Force GC to see if memory is actually needed</li>
+<li>Check DevTools → Memory → Heap Snapshots</li>
+<li>Renderer memory ≠ main memory</li>
+</ul>
+</div>
+</div>
+<script src="app.js"></script>
+</body></html>

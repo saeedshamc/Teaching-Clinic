@@ -1,0 +1,12 @@
+{
+  "name": "session-75-memory",
+  "version": "1.0.0",
+  "main": "src/main/index.js",
+  "scripts": {
+    "start": "electron . --js-flags=--expose-gc",
+    "start:nogc": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^33.4.0"
+  }
+}
