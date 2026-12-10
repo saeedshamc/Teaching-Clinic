@@ -1,0 +1,11 @@
+{
+  "home": {
+    "title": "خانه",
+    "welcome": "به سایت ما خوش آمدید",
+    "description": "یادگیری Next.js"
+  },
+  "about": {
+    "title": "درباره ما",
+    "description": "درباره ما"
+  }
+}

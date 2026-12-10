@@ -1,0 +1,11 @@
+{
+  "home": {
+    "title": "Home",
+    "welcome": "Welcome to our site",
+    "description": "Learn Next.js"
+  },
+  "about": {
+    "title": "About",
+    "description": "About us"
+  }
+}
