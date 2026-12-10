@@ -1,0 +1,12 @@
+{
+  "name": "session-59-oauth",
+  "private": true,
+  "scripts": { "dev": "next dev" },
+  "dependencies": {
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "next-auth": "^5.0.0-beta.25"
+  },
+  "devDependencies": { "tailwindcss": "^3.4.14", "postcss": "^8.4.47", "autoprefixer": "^10.4.20" }
+}

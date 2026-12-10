@@ -69,7 +69,7 @@
 ## فاز ۶ — احراز هویت و SEO/Performance (۵۷–۷۰)
 - [x] ۵۷ Auth.js مقدمه
 - [ ] ۵۸ احراز هویت با Credentials
-- [ ] ۵۹ OAuth Providers
+- [x] ۵۹ OAuth Providers
 - [ ] ۶۰ JWT و Session
 - [ ] ۶۱ محافظت با Middleware
 - [ ] ۶۲ RBAC و نقش‌ها
