@@ -22,7 +22,7 @@
 - [x] ۱۷ Dynamic Routes
 - [x] ۱۸ Route Groups
 - [x] ۱۹ Parallel و Intercepting Routes
-- [ ] ۲۰ Middleware / Proxy
+- [x] ۲۰ Middleware / Proxy
 - [ ] ۲۱ Redirect و Rewrite
 - [ ] ۲۲ loading، error و not-found
 
