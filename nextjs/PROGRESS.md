@@ -84,7 +84,7 @@
 
 ## فاز ۷ — i18n، تست و Integrations (۷۱–۸۳)
 - [x] ۷۱ i18n
-- [ ] ۷۲ next-intl
+- [x] ۷۲ next-intl
 - [ ] ۷۳ مسیریابی زبان‌ها
 - [ ] ۷۴ RTL و hreflang
 - [ ] ۷۵ Vitest/Jest
