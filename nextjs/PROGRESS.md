@@ -1,0 +1,121 @@
+# پیشرفت دورهٔ Next.js
+
+## فاز ۱ — Setup و پیش‌نیازها (۱–۹)
+- [ ] ۱ Next.js چیست و چه مشکلی را حل می‌کند
+- [ ] ۲ create-next-app و اولین پروژه
+- [ ] ۳ Git، VS Code و تنظیمات محیط توسعه
+- [ ] ۴ JavaScript مدرن
+- [ ] ۵ Async/Await و Promises
+- [ ] ۶ TypeScript مبانی
+- [ ] ۷ کامپوننت‌ها و Props در React
+- [ ] ۸ هوک‌ها در React
+- [ ] ۹ اکوسیستم React و npm
+
+## فاز ۲ — مبانی Next.js و Routing (۱۰–۲۲)
+- [ ] ۱۰ App Router مبانی
+- [ ] ۱۱ ساختار پروژه
+- [ ] ۱۲ File-based Routing
+- [ ] ۱۳ Layoutها
+- [ ] ۱۴ Link و Navigation
+- [ ] ۱۵ Metadata پایه
+- [ ] ۱۶ DevTools و Error Overlay
+- [ ] ۱۷ Dynamic Routes
+- [ ] ۱۸ Route Groups
+- [ ] ۱۹ Parallel و Intercepting Routes
+- [ ] ۲۰ Middleware / Proxy
+- [ ] ۲۱ Redirect و Rewrite
+- [ ] ۲۲ loading، error و not-found
+
+## فاز ۳ — Rendering و Data Fetching (۲۳–۳۰)
+- [ ] ۲۳ Server و Client Components
+- [ ] ۲۴ SSR، SSG، ISR و CSR
+- [ ] ۲۵ Streaming و Suspense
+- [ ] ۲۶ Caching و Revalidation
+- [ ] ۲۷ الگوهای Fetching
+- [ ] ۲۸ Dynamic APIs
+- [ ] ۲۹ Partial Prerendering
+- [ ] ۳۰ Capstone: Rendering و Data Fetching
+
+## فاز ۴ — Server Actions، API و UI (۳۱–۴۳)
+- [ ] ۳۱ Server Actions مقدمه
+- [ ] ۳۲ فرم‌ها با Server Actions
+- [ ] ۳۳ اعتبارسنجی با Zod
+- [ ] ۳۴ Mutations و داده
+- [ ] ۳۵ Route Handlers مقدمه
+- [ ] ۳۶ الگوهای Route Handler
+- [ ] ۳۷ امنیت Server Actions
+- [ ] ۳۸ CSS Modules
+- [ ] ۳۹ Tailwind CSS
+- [ ] ۴۰ shadcn/ui
+- [ ] ۴۱ فونت‌ها و next/image
+- [ ] ۴۲ Dark Mode
+- [ ] ۴۳ RTL و رابط فارسی
+
+## فاز ۵ — State، فرم و دیتابیس (۴۴–۵۶)
+- [ ] ۴۴ React Context
+- [ ] ۴۵ Zustand
+- [ ] ۴۶ React Hook Form
+- [ ] ۴۷ TanStack Query
+- [ ] ۴۸ الگوهای Client Data
+- [ ] ۴۹ SQLite راه‌اندازی
+- [ ] ۵۰ PostgreSQL
+- [ ] ۵۱ Prisma
+- [ ] ۵۲ Drizzle ORM
+- [ ] ۵۳ Migrationها
+- [ ] ۵۴ رابطه‌های دیتابیس
+- [ ] ۵۵ اتصال به API بیرونی
+- [ ] ۵۶ Capstone: لایهٔ داده
+
+## فاز ۶ — احراز هویت و SEO/Performance (۵۷–۷۰)
+- [ ] ۵۷ Auth.js مقدمه
+- [ ] ۵۸ احراز هویت با Credentials
+- [ ] ۵۹ OAuth Providers
+- [ ] ۶۰ JWT و Session
+- [ ] ۶۱ محافظت با Middleware
+- [ ] ۶۲ RBAC و نقش‌ها
+- [ ] ۶۳ Capstone: احراز هویت
+- [ ] ۶۴ Metadata API
+- [ ] ۶۵ sitemap و robots
+- [ ] ۶۶ Structured Data
+- [ ] ۶۷ Core Web Vitals
+- [ ] ۶۸ بهینه‌سازی تصویر و فونت
+- [ ] ۶۹ Bundle Analysis
+- [ ] ۷۰ استراتژی Cache
+
+## فاز ۷ — i18n، تست و Integrations (۷۱–۸۳)
+- [ ] ۷۱ مفاهیم i18n
+- [ ] ۷۲ next-intl
+- [ ] ۷۳ مسیریابی زبان‌ها
+- [ ] ۷۴ RTL و hreflang
+- [ ] ۷۵ Vitest/Jest
+- [ ] ۷۶ React Testing Library
+- [ ] ۷۷ Playwright E2E
+- [ ] ۷۸ Mocking و API testing
+- [ ] ۷۹ Capstone: Testing
+- [ ] ۸۰ آپلود فایل
+- [ ] ۸۱ ارسال ایمیل
+- [ ] ۸۲ پرداخت (Stripe)
+- [ ] ۸۳ Headless CMS و WebSocket
+
+## فاز ۸ — Deployment و Pages Router (۸۴–۹۴)
+- [ ] ۸۴ استقرار روی Vercel
+- [ ] ۸۵ Docker و standalone
+- [ ] ۸۶ VPS و Nginx
+- [ ] ۸۷ CI/CD با GitHub Actions
+- [ ] ۸۸ Environment Variables
+- [ ] ۸۹ Monitoring و Logging
+- [ ] ۹۰ Pages Router مقدمه
+- [ ] ۹۱ getServerSideProps و getStaticProps
+- [ ] ۹۲ API Routes
+- [ ] ۹۳ _app و _document
+- [ ] ۹۴ مهاجرت Pages→App
+
+## فاز ۹ — امنیت (۹۵–۹۷)
+- [ ] ۹۵ CSRF، XSS و CSP
+- [ ] ۹۶ Security Headers و Secrets
+- [ ] ۹۷ امنیت Server Actions
+
+## فاز ۱۰ — پروژه‌های نهایی (۹۸–۱۰۰)
+- [ ] ۹۸ Capstone: فروشگاه آنلاین
+- [ ] ۹۹ Capstone: پنل مدیریت با احراز هویت
+- [ ] ۱۰۰ Capstone: سایت چندزبانهٔ سئو‌محور
