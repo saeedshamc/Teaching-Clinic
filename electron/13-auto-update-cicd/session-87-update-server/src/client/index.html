@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Update Server Demo</title>
+<style>
+body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;max-width:600px;margin:0 auto}
+.card{background:#313244;padding:20px;border-radius:12px;margin:15px 0}
+button{background:#89b4fa;border:none;padding:10px 20px;border-radius:8px;cursor:pointer;font-weight:600;margin:4px}
+.tag{display:inline-block;padding:2px 8px;border-radius:4px;font-size:.75rem}
+.tag.idle{background:#6c7086}.tag.available{background:#f9e2af}.tag.downloading{background:#89b4fa}.tag.downloaded{background:#a6e3a1}
+</style>
+</head><body>
+<h1>🖥️ Update Server Demo</h1>
+<p style="color:#6c7086">Server: <code id="server"></code></p>
+<div class="card">
+<button onclick="check()">Check</button>
+<button onclick="download()">Download</button>
+<button onclick="install()">Install</button>
+</div>
+<div class="card" id="status-card">
+<h3>Status: <span id="tag" class="tag idle">idle</span></h3>
+<div id="info"></div>
+</div>
+<script>
+document.getElementById("server").textContent = "http://localhost:3000/myapp/";
+
+window.api.onUpdateStatus(s => {
+  const tag = document.getElementById("tag");
+  tag.textContent = s.status;
+  tag.className = "tag " + s.status;
+  document.getElementById("info").textContent =
+    s.status === "available" ? `v${s.version} available` :
+    s.status === "downloading" ? `${s.progress.toFixed(1)}%` :
+    s.status === "downloaded" ? `v${s.version} ready` :
+    s.status === "checking" ? "Checking..." : "Idle";
+});
+
+window.api.getUpdateStatus().then(s => {
+  document.getElementById("tag").textContent = s.status;
+  document.getElementById("tag").className = "tag " + s.status;
+});
+
+async function check() { await window.api.checkUpdate(); }
+async function download() { await window.api.downloadUpdate(); }
+async function install() { await window.api.installUpdate(); }
+</script>
+</body></html>

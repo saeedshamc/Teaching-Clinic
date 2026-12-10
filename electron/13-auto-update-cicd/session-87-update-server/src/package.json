@@ -1,0 +1,14 @@
+{
+  "name": "session-87-update-server",
+  "version": "1.0.0",
+  "main": "src/client/main.js",
+  "scripts": {
+    "start": "electron src/client/main.js",
+    "server": "node server.js",
+    "publish": "node scripts/publish-update.js"
+  },
+  "devDependencies": {
+    "electron": "^33.4.0",
+    "electron-updater": "^6.3.9"
+  }
+}

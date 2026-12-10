@@ -1,0 +1,8 @@
+version: 1.0.1
+files:
+  - url: Session87-Setup-1.0.1.exe
+    sha512: PLACEHOLDER_SHA512_BASE64
+    size: 12345678
+path: Session87-Setup-1.0.1.exe
+sha512: PLACEHOLDER_SHA512_BASE64
+releaseDate: '2025-01-15T10:30:00.000Z'
