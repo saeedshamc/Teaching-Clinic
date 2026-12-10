@@ -100,7 +100,7 @@
 ## فاز ۸ — Deployment و Pages Router (۸۴–۹۴)
 - [x] ۸۴ Vercel
 - [x] ۸۵ Docker و standalone
-- [ ] ۸۶ VPS و Nginx
+- [x] ۸۶ VPS و Nginx
 - [ ] ۸۷ CI/CD با GitHub Actions
 - [ ] ۸۸ Environment Variables
 - [ ] ۸۹ Monitoring و Logging
