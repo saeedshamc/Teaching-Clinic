@@ -47,7 +47,7 @@
 - [x] ۳۸ CSS Modules
 - [x] ۳۹ Tailwind CSS
 - [x] ۴۰ shadcn/ui
-- [ ] ۴۱ فونت‌ها و next/image
+- [x] ۴۱ فونت‌ها و next/image
 - [ ] ۴۲ Dark Mode
 - [ ] ۴۳ RTL و رابط فارسی
 
