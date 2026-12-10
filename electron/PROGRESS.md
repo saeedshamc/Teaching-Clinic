@@ -84,7 +84,7 @@
 - [x] ۶۹ Jest و Mocking
 - [x] ۷۰ Playwright برای Electron
 - [x] ۷۱ دیباگ Main و Renderer
-- [ ] ۷۲ Logging و Error Tracking
+- [x] ۷۲ Logging و Error Tracking
 - [ ] ۷۳ Capstone Testing
 - [ ] ۷۴ بهینه‌سازی زمان راه‌اندازی
 - [ ] ۷۵ Memory Profiling
