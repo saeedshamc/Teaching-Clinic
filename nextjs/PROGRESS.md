@@ -67,7 +67,7 @@
 - [x] ۵۶ Capstone: لایهٔ داده
 
 ## فاز ۶ — احراز هویت و SEO/Performance (۵۷–۷۰)
-- [ ] ۵۷ Auth.js مقدمه
+- [x] ۵۷ Auth.js مقدمه
 - [ ] ۵۸ احراز هویت با Credentials
 - [ ] ۵۹ OAuth Providers
 - [ ] ۶۰ JWT و Session
