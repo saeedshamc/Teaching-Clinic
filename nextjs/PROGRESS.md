@@ -33,7 +33,7 @@
 - [x] ۲۶ Caching و Revalidation
 - [x] ۲۷ الگوهای Fetching
 - [x] ۲۸ Dynamic APIs
-- [ ] ۲۹ Partial Prerendering
+- [x] ۲۹ Partial Prerendering
 - [ ] ۳۰ Capstone: Rendering و Data Fetching
 
 ## فاز ۴ — Server Actions، API و UI (۳۱–۴۳)
