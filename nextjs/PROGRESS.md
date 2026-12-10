@@ -29,7 +29,7 @@
 ## فاز ۳ — Rendering و Data Fetching (۲۳–۳۰)
 - [x] ۲۳ Server و Client Components
 - [x] ۲۴ SSR، SSG، ISR و CSR
-- [ ] ۲۵ Streaming و Suspense
+- [x] ۲۵ Streaming و Suspense
 - [ ] ۲۶ Caching و Revalidation
 - [ ] ۲۷ الگوهای Fetching
 - [ ] ۲۸ Dynamic APIs
