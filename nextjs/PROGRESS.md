@@ -75,7 +75,7 @@
 - [ ] ۶۲ RBAC و نقش‌ها
 - [x] ۶۳ Capstone: احراز هویت
 - [x] ۶۴ Metadata API
-- [ ] ۶۵ sitemap و robots
+- [x] ۶۵ sitemap و robots
 - [ ] ۶۶ Structured Data
 - [ ] ۶۷ Core Web Vitals
 - [ ] ۶۸ بهینه‌سازی تصویر و فونت
