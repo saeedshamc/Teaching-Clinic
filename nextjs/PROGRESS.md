@@ -105,7 +105,7 @@
 - [x] ۸۸ Environment Variables
 - [ ] ۸۹ Monitoring و Logging
 - [x] ۹۰ Pages Router مقدمه
-- [ ] ۹۱ getServerSideProps و getStaticProps
+- [x] ۹۱ Props
 - [ ] ۹۲ API Routes
 - [ ] ۹۳ _app و _document
 - [ ] ۹۴ مهاجرت Pages→App
