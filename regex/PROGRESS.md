@@ -56,7 +56,7 @@
 - [x] session-41 — Find & Replace در ویرایشگرها
 - [x] session-42 — regex101 و RegExr
 - [x] session-43 — دیباگ و backtracking
-- [ ] session-44 — تست و مستندسازی الگوها
+- [x] session-44 — تست و مستندسازی الگوها
 
 ## فاز ۵ — الگوهای دنیای واقعی (۸ جلسه)
 
@@ -87,6 +87,6 @@
 | ۱ | ✅ کامل — گزارش: [`PHASE-1-REPORT.md`](PHASE-1-REPORT.md) |
 | ۲ | ✅ کامل — گزارش: [`PHASE-2-REPORT.md`](PHASE-2-REPORT.md) |
 | ۳ | ✅ کامل — گزارش: [`PHASE-3-REPORT.md`](PHASE-3-REPORT.md) |
-| ۴ | 🚧 در حال انجام — ۱۰ از ۱۱ |
+| ۴ | ✅ کامل — گزارش: [`PHASE-4-REPORT.md`](PHASE-4-REPORT.md) |
 | ۵ | ⬜ شروع نشده |
 | ۶ | ⬜ شروع نشده |
