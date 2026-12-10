@@ -91,7 +91,7 @@
 - [x] ۷۶ بهینه‌سازی Renderer و Bundle
 - [x] ۷۷ Capstone Performance
 
-## فاز ۸ — بسته‌بندی و توزیع (۷۸–۸۵)
+## فاز ۸ — بسته‌بندی و توزیع (۷۸–۸۵) ✅
 - [x] ۷۸ electron-builder مقدمه
 - [x] ۷۹ electron-builder پیکربندی عمیق
 - [x] ۸۰ ASAR و Integrity
@@ -99,7 +99,7 @@
 - [x] ۸۲ DMG مک
 - [x] ۸۳ AppImage/deb/rpm لینوکس
 - [x] ۸۴ Code Signing
-- [ ] ۸۵ Notarization و Capstone
+- [x] ۸۵ Notarization و Capstone
 
 ## فاز ۹ — آپدیت خودکار و Legacy (۸۶–۹۴)
 - [ ] ۸۶ electron-updater مبانی

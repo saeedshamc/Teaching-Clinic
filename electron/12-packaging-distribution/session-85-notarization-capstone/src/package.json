@@ -1,0 +1,16 @@
+{
+  "name": "session-85-capstone",
+  "version": "1.0.0",
+  "main": "src/main/index.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "echo 'Renderer build placeholder'",
+    "dist": "electron-builder",
+    "release": "electron-builder --publish always && node scripts/release.js",
+    "notarize": "node scripts/release.js"
+  },
+  "devDependencies": {
+    "electron": "^33.4.0",
+    "electron-builder": "^25.1.8"
+  }
+}
