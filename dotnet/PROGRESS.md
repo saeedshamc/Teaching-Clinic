@@ -1,0 +1,183 @@
+# پیشرفت دورهٔ C# و .NET — ۱۵۰ جلسه
+
+## فاز ۱ — Setup و مبانی C# (جلسات ۱–۱۵)
+- [ ] ۰۱ معرفی C# و .NET + نصب SDK
+- [ ] ۰۲ IDE و Workloadها + دیتابیس + NuGet
+- [ ] ۰۳ Git و اولین push
+- [ ] ۰۴ اولین برنامهٔ کنسول
+- [ ] ۰۵ متغیرها و انواع داده
+- [ ] ۰۶ عملگرها و عبارت‌ها
+- [ ] ۰۷ String و StringBuilder
+- [ ] ۰۸ کنترل جریان
+- [ ] ۰۹ حلقه‌ها
+- [ ] ۱۰ متدها و پارامترها
+- [ ] ۱۱ آرایه‌ها
+- [ ] ۱۲ ورودی/خروجی کنسول
+- [ ] ۱۳ Nullable Types
+- [ ] ۱۴ Value Type در برابر Reference Type
+- [ ] ۱۵ انواع متداول
+
+## فاز ۲ — شی‌گرایی و LINQ (۱۶–۳۲)
+- [ ] ۱۶ کلاس و آبجکت
+- [ ] ۱۷ Constructor و Property
+- [ ] ۱۸ Encapsulation
+- [ ] ۱۹ ارث‌بری
+- [ ] ۲۰ Polymorphism
+- [ ] ۲۱ Interface
+- [ ] ۲۲ Abstract و Sealed
+- [ ] ۲۳ Enum و Struct
+- [ ] ۲۴ Delegate و Event
+- [ ] ۲۵ نمای کلی شن‌ها
+- [ ] ۲۶ Dictionary/HashSet/Queue/Stack
+- [ ] ۲۷ Generics
+- [ ] ۲۸ IEnumerable و Iterator
+- [ ] ۲۹ LINQ مبانی
+- [ ] ۳۰ LINQ پیشرفته
+- [ ] ۳۱ LINQ Query Syntax
+- [ ] ۳۲ Comparer و Sorting
+
+## فاز ۳ — Exception، I/O و Async (۳۳–۴۵)
+- [ ] ۳۳ Exception مبانی
+- [ ] ۳۴ Exception سفارشی
+- [ ] ۳۵ File I/O
+- [ ] ۳۶ Stream و Binary I/O
+- [ ] ۳۷ JSON با System.Text.Json
+- [ ] ۳۸ XML و Serialization
+- [ ] ۳۹ Task و ThreadPool
+- [ ] ۴۰ async/await
+- [ ] ۴۱ الگوهای غلط async
+- [ ] ۴۲ Thread و Locking
+- [ ] ۴۳ Parallel و PLINQ
+- [ ] ۴۴ Channels
+- [ ] ۴۵ CancellationToken
+
+## فاز ۴ — C# مدرن، Legacy و Build (۴۶–۵۹)
+- [ ] ۴۶ Nullable Reference Types
+- [ ] ۴۷ Record و init
+- [ ] ۴۸ Pattern Matching
+- [ ] ۴۹ Top-level statements و File-scoped namespace
+- [ ] ۵۰ Primary Constructors و Collection Expressions
+- [ ] ۵۱ Span/Memory
+- [ ] ۵۲ نمای کلی .NET Framework
+- [ ] ۵۳ کالکشن‌های قدیمی
+- [ ] ۵۴ ADO.NET قدیمی
+- [ ] ۵۵ WebForms/WCF/ASMX/Remoting
+- [ ] ۵۶ مهاجرت به .NET مدرن
+- [ ] ۵۷ dotnet CLI
+- [ ] ۵۸ Solution/Project و MSBuild
+- [ ] ۵۹ NuGet و انتشار پکیج
+
+## فاز ۵ — دسترسی به داده و شبکه (۶۰–۷۳)
+- [ ] ۶۰ ADO.NET مدرن
+- [ ] ۶۱ Dapper
+- [ ] ۶۲ EF Core: Setup و Model
+- [ ] ۶۳ EF Core: Migration
+- [ ] ۶۴ EF Core: روابط
+- [ ] ۶۵ EF Core: کوئری
+- [ ] ۶۶ EF Core: Performance
+- [ ] ۶۷ SQL Server
+- [ ] ۶۸ SQLite
+- [ ] ۶۹ Repository با EF Core
+- [ ] ۷۰ HttpClient
+- [ ] ۷۱ Socket (TCP/UDP)
+- [ ] ۷۲ gRPC
+- [ ] ۷۳ Background Service و Worker
+
+## فاز ۶ — دسکتاپ (۷۴–۹۰)
+### WinForms (۷۴–۷۹)
+- [ ] ۷۴ WinForms مقدمه
+- [ ] ۷۵ کنترل‌ها و Event
+- [ ] ۷۶ Layout و Menu
+- [ ] ۷۷ Data Binding
+- [ ] ۷۸ Dialog و FileSystemWatcher
+- [ ] ۷۹ Best Practices
+### WPF (۸۰–۸۷)
+- [ ] ۸۰ WPF و XAML
+- [ ] ۸۱ کنترل‌ها و Panel
+- [ ] ۸۲ Data Binding
+- [ ] ۸۳ Command و MVVM
+- [ ] ۸۴ MVVM Toolkit
+- [ ] ۸۵ Style و Template
+- [ ] ۸۶ Navigation و Dialog
+- [ ] ۸۷ Performance
+### WinUI 3 (۸۸–۹۰)
+- [ ] ۸۸ WinUI 3 مقدمه
+- [ ] ۸۹ MVVM و Navigation
+- [ ] ۹۰ بسته‌بندی MSIX
+
+## فاز ۷ — موبایل و Blazor (۹۱–۱۰۶)
+### MAUI (۹۱–۹۸)
+- [ ] ۹۱ MAUI Setup
+- [ ] ۹۲ XAML و Shell
+- [ ] ۹۳ Layout و کنترل‌ها
+- [ ] ۹۴ Navigation
+- [ ] ۹۵ Data Binding و MVVM
+- [ ] ۹۶ Essentials
+- [ ] ۹۷ Handlers و Custom Renderers
+- [ ] ۹۸ انتشار
+### Xamarin Legacy (۹۹–۱۰۰)
+- [ ] ۹۹ Xamarin.Forms
+- [ ] ۱۰۰ مهاجرت به MAUI
+### Blazor (۱۰۱–۱۰۶)
+- [ ] ۱۰۱ Blazor Server در برابر WASM
+- [ ] ۱۰۲ Component و Parameter
+- [ ] ۱۰۳ State Management
+- [ ] ۱۰۴ Form و Validation
+- [ ] ۱۰۵ JS Interop
+- [ ] ۱۰۶ Auth و Deployment
+
+## فاز ۸ — ASP.NET Core (۱۰۷–۱۲۲)
+- [ ] ۱۰۷ معرفی و Hosting
+- [ ] ۱۰۸ Minimal API
+- [ ] ۱۰۹ MVC
+- [ ] ۱۱۰ Razor Pages
+- [ ] ۱۱۱ Web API و Versioning
+- [ ] ۱۱۲ Middleware
+- [ ] ۱۱۳ Dependency Injection
+- [ ] ۱۱۴ Configuration و Logging
+- [ ] ۱۱۵ Model Validation
+- [ ] ۱۱۶ Authentication با Identity
+- [ ] ۱۱۷ JWT Bearer
+- [ ] ۱۱۸ Authorization و Policy
+- [ ] ۱۱۹ SignalR
+- [ ] ۱۲۰ Caching و Response Compression
+- [ ] ۱۲۱ Health Check و OpenAPI
+- [ ] ۱۲۲ امنیت API
+
+## فاز ۹ — تست، معماری و CLR (۱۲۳–۱۳۸)
+### Testing (۱۲۳–۱۲۸)
+- [ ] ۱۲۳ xUnit
+- [ ] ۱۲۴ Mocking
+- [ ] ۱۲۵ Unit Testing Practices
+- [ ] ۱۲۶ Integration Testing
+- [ ] ۱۲۷ Testcontainers
+- [ ] ۱۲۸ TDD
+### Architecture (۱۲۹–۱۳۴)
+- [ ] ۱۲۹ Design Patterns: Creational
+- [ ] ۱۳۰ Design Patterns: Structural/Behavioral
+- [ ] ۱۳۱ Clean Architecture
+- [ ] ۱۳۲ CQRS و MediatR
+- [ ] ۱۳۳ DDD مقدمه
+- [ ] ۱۳۴ Vertical Slice
+### CLR (۱۳۵–۱۳۸)
+- [ ] ۱۳۵ CLR/JIT/GC
+- [ ] ۱۳۶ مدیریت حافظه
+- [ ] ۱۳۷ Profiling و Diagnostics
+- [ ] ۱۳۸ BenchmarkDotNet
+
+## فاز ۱۰ — امنیت، DevOps و Capstone (۱۳۹–۱۵۰)
+### Security (۱۳۹–۱۴۲)
+- [ ] ۱۳۹ Hashing و رمزنگاری
+- [ ] ۱۴۰ Security Header و CORS
+- [ ] ۱۴۱ مدیریت Secrets
+- [ ] ۱۴۲ OWASP برای .NET
+### DevOps (۱۴۳–۱۴۷)
+- [ ] ۱۴۳ Docker برای .NET
+- [ ] ۱۴۴ GitHub Actions CI
+- [ ] ۱۴۵ Publish و Deploy
+- [ ] ۱۴۶ Azure App Service
+- [ ] ۱۴۷ Monitoring و OpenTelemetry
+### Capstone (۱۴۸–۱۵۰)
+- [ ] ۱۴۸ اپ دسکتاپ
+- [ ] ۱۴۹ وب API با دیتابیس
+- [ ] ۱۵۰ Worker Service
