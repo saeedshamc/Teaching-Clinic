@@ -39,7 +39,7 @@
 ## فاز ۴ — Server Actions، API و UI (۳۱–۴۳)
 - [x] ۳۱ Server Actions مقدمه
 - [x] ۳۲ فرم‌ها با Server Actions
-- [ ] ۳۳ اعتبارسنجی با Zod
+- [x] ۳۳ اعتبارسنجی با Zod
 - [ ] ۳۴ Mutations و داده
 - [ ] ۳۵ Route Handlers مقدمه
 - [ ] ۳۶ الگوهای Route Handler
