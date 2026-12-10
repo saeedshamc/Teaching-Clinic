@@ -41,7 +41,7 @@
 - [x] ۳۲ فرم‌ها با Server Actions
 - [x] ۳۳ اعتبارسنجی با Zod
 - [x] ۳۴ Mutations و داده
-- [ ] ۳۵ Route Handlers مقدمه
+- [x] ۳۵ Route Handlers مقدمه
 - [ ] ۳۶ الگوهای Route Handler
 - [ ] ۳۷ امنیت Server Actions
 - [ ] ۳۸ CSS Modules
