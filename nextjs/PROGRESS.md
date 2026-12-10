@@ -89,7 +89,7 @@
 - [ ] ۷۴ RTL و hreflang
 - [ ] ۷۵ Vitest/Jest
 - [ ] ۷۶ React Testing Library
-- [ ] ۷۷ Playwright E2E
+- [x] ۷۷ Playwright E2E
 - [ ] ۷۸ Mocking و API testing
 - [ ] ۷۹ Capstone: Testing
 - [ ] ۸۰ آپلود فایل
