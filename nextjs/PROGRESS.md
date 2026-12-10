@@ -44,7 +44,7 @@
 - [x] ۳۵ Route Handlers مقدمه
 - [x] ۳۶ الگوهای Route Handler
 - [x] ۳۷ امنیت Server Actions
-- [ ] ۳۸ CSS Modules
+- [x] ۳۸ CSS Modules
 - [ ] ۳۹ Tailwind CSS
 - [ ] ۴۰ shadcn/ui
 - [ ] ۴۱ فونت‌ها و next/image
