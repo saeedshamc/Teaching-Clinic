@@ -104,7 +104,7 @@
 - [x] ۸۷ CI/CD با GitHub Actions
 - [x] ۸۸ Environment Variables
 - [ ] ۸۹ Monitoring و Logging
-- [ ] ۹۰ Pages Router مقدمه
+- [x] ۹۰ Pages Router مقدمه
 - [ ] ۹۱ getServerSideProps و getStaticProps
 - [ ] ۹۲ API Routes
 - [ ] ۹۳ _app و _document
