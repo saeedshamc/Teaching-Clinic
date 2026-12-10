@@ -88,7 +88,7 @@
 - [x] ۷۳ Capstone Testing
 - [x] ۷۴ بهینه‌سازی زمان راه‌اندازی
 - [x] ۷۵ Memory Profiling
-- [ ] ۷۶ بهینه‌سازی Renderer و Bundle
+- [x] ۷۶ بهینه‌سازی Renderer و Bundle
 - [ ] ۷۷ Capstone Performance
 
 ## فاز ۸ — بسته‌بندی و توزیع (۷۸–۸۵)
