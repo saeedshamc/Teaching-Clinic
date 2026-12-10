@@ -8,7 +8,7 @@
 - [x] ۵ Async/Await و Promises
 - [x] ۶ TypeScript مبانی
 - [x] ۷ کامپوننت‌ها و Props در React
-- [ ] ۸ هوک‌ها در React
+- [x] ۸ هوک‌ها در React
 - [ ] ۹ اکوسیستم React و npm
 
 ## فاز ۲ — مبانی Next.js و Routing (۱۰–۲۲)
