@@ -15,7 +15,7 @@
 - [x] ۱۰ App Router مبانی
 - [x] ۱۱ ساختار پروژه
 - [x] ۱۲ File-based Routing
-- [ ] ۱۳ Layoutها
+- [x] ۱۳ Layoutها
 - [ ] ۱۴ Link و Navigation
 - [ ] ۱۵ Metadata پایه
 - [ ] ۱۶ DevTools و Error Overlay
