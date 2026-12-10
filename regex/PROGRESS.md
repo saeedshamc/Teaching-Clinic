@@ -49,7 +49,7 @@
 - [x] session-34 — JavaScript API
 - [x] session-35 — Python API
 - [x] session-36 — PHP
-- [ ] session-37 — Java
+- [x] session-37 — Java
 - [ ] session-38 — Go
 - [ ] session-39 — Bash: grep/sed/awk
 - [ ] session-40 — ripgrep
@@ -87,6 +87,6 @@
 | ۱ | ✅ کامل — گزارش: [`PHASE-1-REPORT.md`](PHASE-1-REPORT.md) |
 | ۲ | ✅ کامل — گزارش: [`PHASE-2-REPORT.md`](PHASE-2-REPORT.md) |
 | ۳ | ✅ کامل — گزارش: [`PHASE-3-REPORT.md`](PHASE-3-REPORT.md) |
-| ۴ | 🚧 در حال انجام — ۳ از ۱۱ |
+| ۴ | 🚧 در حال انجام — ۴ از ۱۱ |
 | ۵ | ⬜ شروع نشده |
 | ۶ | ⬜ شروع نشده |
