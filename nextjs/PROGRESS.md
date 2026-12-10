@@ -53,7 +53,7 @@
 
 ## فاز ۵ — State، فرم و دیتابیس (۴۴–۵۶)
 - [ ] ۴۴ React Context
-- [ ] ۴۵ Zustand
+- [x] ۴۵ Zustand
 - [ ] ۴۶ React Hook Form
 - [ ] ۴۷ TanStack Query
 - [ ] ۴۸ الگوهای Client Data
