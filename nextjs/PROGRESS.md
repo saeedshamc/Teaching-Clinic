@@ -1,6 +1,6 @@
 # پیشرفت دورهٔ Next.js
 
-## فاز ۱ — Setup و پیش‌نیازها (۱–۹)
+## فاز ۱ ✅ — Setup و پیش‌نیازها (۱–۹)
 - [x] ۱ Next.js چیست و چه مشکلی را حل می‌کند
 - [x] ۲ create-next-app و اولین پروژه
 - [x] ۳ Git، VS Code و تنظیمات محیط توسعه
@@ -9,7 +9,7 @@
 - [x] ۶ TypeScript مبانی
 - [x] ۷ کامپوننت‌ها و Props در React
 - [x] ۸ هوک‌ها در React
-- [ ] ۹ اکوسیستم React و npm
+- [x] ۹ اکوسیستم React و npm
 
 ## فاز ۲ — مبانی Next.js و Routing (۱۰–۲۲)
 - [ ] ۱۰ App Router مبانی
