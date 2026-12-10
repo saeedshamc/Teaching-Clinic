@@ -46,7 +46,7 @@
 - [x] ۳۷ امنیت Server Actions
 - [x] ۳۸ CSS Modules
 - [x] ۳۹ Tailwind CSS
-- [ ] ۴۰ shadcn/ui
+- [x] ۴۰ shadcn/ui
 - [ ] ۴۱ فونت‌ها و next/image
 - [ ] ۴۲ Dark Mode
 - [ ] ۴۳ RTL و رابط فارسی
