@@ -1,68 +1,156 @@
 "use client";
 
-import { useState, useEffect } from "react";
-import type { Booking } from "@/lib/types";
+import { useState, useEffect, useMemo } from "react";
+import { services, timeSlots, getService, type Booking } from "@/lib/booking";
 
-const TIMES = ["09:00", "10:00", "11:00", "12:00", "14:00", "15:00", "16:00", "17:00"];
-const KEY = "bookings-v1";
+const KEY = "bookings-v2";
+type Step = 1 | 2 | 3 | 4;
+
+function today() { return new Date().toISOString().slice(0, 10); }
 
 export default function BookingApp() {
-  const [date, setDate] = useState(new Date().toISOString().slice(0, 10));
-  const [time, setTime] = useState<string | null>(null);
+  const [step, setStep] = useState<Step>(1);
+  const [serviceId, setServiceId] = useState("");
+  const [date, setDate] = useState(today());
+  const [time, setTime] = useState("");
   const [name, setName] = useState("");
+  const [phone, setPhone] = useState("");
   const [bookings, setBookings] = useState<Booking[]>([]);
+  const [tab, setTab] = useState<"new" | "mine">("new");
+  const [error, setError] = useState("");
+  const [loaded, setLoaded] = useState(false);
 
   useEffect(() => {
     try { setBookings(JSON.parse(localStorage.getItem(KEY) ?? "[]")); } catch {}
+    setLoaded(true);
   }, []);
+  useEffect(() => { if (loaded) localStorage.setItem(KEY, JSON.stringify(bookings)); }, [bookings, loaded]);
 
-  function save(list: Booking[]) {
-    setBookings(list);
-    localStorage.setItem(KEY, JSON.stringify(list));
+  const service = getService(serviceId);
+  const slots = useMemo(() => service ? timeSlots(service.duration) : [], [service]);
+
+  // روزهای ماه جاری
+  const days = useMemo(() => {
+    const d = new Date(date.slice(0, 7) + "-01");
+    const count = new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate();
+    return Array.from({ length: count }, (_, i) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(i + 1).padStart(2, "0")}`);
+  }, [date]);
+
+  const myBookings = bookings.filter((b) => b.status === "confirmed" && b.date >= today());
+
+  function confirm() {
+    setError("");
+    if (!name.trim() || !phone.trim()) { setError("نام و تلفن الزامی است"); return; }
+    setBookings((p) => [...p, {
+      id: Date.now(), serviceId, date, time, name, phone, status: "confirmed",
+    }]);
+    setStep(4);
   }
 
-  const dayBookings = bookings.filter((b) => b.date === date);
-
-  function book() {
-    if (!time || !name) return;
-    save([...bookings, { id: Date.now(), date, time, name }]);
-    setTime(null); setName("");
+  function cancel(id: number) {
+    setBookings((p) => p.map((b) => (b.id === id ? { ...b, status: "cancelled" as const } : b)));
   }
+
+  const monthLabel = new Date(date + "T00:00:00").toLocaleDateString("fa-IR", { month: "long", year: "numeric" });
 
   return (
     <>
-      <div className="card">
-        <label>تاریخ</label>
-        <input type="date" value={date} onChange={(e) => setDate(e.target.value)} />
-        <label>نام و نام خانوادگی</label>
-        <input type="text" value={name} onChange={(e) => setName(e.target.value)} placeholder="نام شما" />
-        <label>ساعت</label>
-        <div className="slots">
-          {TIMES.map((t) => {
-            const booked = dayBookings.some((b) => b.time === t);
+      <div className="tabs">
+        <button className={tab === "new" ? "on" : ""} onClick={() => setTab("new")}>رزرو جدید</button>
+        <button className={tab === "mine" ? "on" : ""} onClick={() => setTab("mine")}>رزروهای من ({myBookings.length})</button>
+      </div>
+
+      {tab === "mine" ? (
+        <div className="bookings-list">
+          {myBookings.length === 0 && <p className="empty">رزروی فعالی ندارید.</p>}
+          {myBookings.map((b) => {
+            const s = getService(b.serviceId);
             return (
-              <div
-                key={t}
-                className={`slot ${booked ? "booked" : ""} ${time === t ? "selected" : ""}`}
-                onClick={() => !booked && setTime(t)}
-              >
-                {t}
+              <div key={b.id} className="card booking">
+                <div>
+                  <strong>{s?.name}</strong>
+                  <div className="meta">{b.date} — {b.time} • {b.name}</div>
+                </div>
+                <button className="cancel" onClick={() => cancel(b.id)}>لغو</button>
               </div>
             );
           })}
         </div>
-        <button style={{ marginTop: "1rem" }} onClick={book} disabled={!time || !name}>رزرو نوبت</button>
-      </div>
+      ) : step === 4 ? (
+        <div className="success">
+          <div className="check">✓</div>
+          <h2>رزرو شما ثبت شد!</h2>
+          <p>{service?.name} — {date} ساعت {time}</p>
+          <button className="btn-primary" onClick={() => { setStep(1); setTab("mine"); }}>مشاهده رزروها</button>
+        </div>
+      ) : (
+        <div className="wizard">
+          <div className="steps">
+            {["خدمت", "زمان", "اطلاعات"].map((s, i) => (
+              <div key={s} className={`step ${step > i + 1 ? "done" : ""} ${step === i + 1 ? "active" : ""}`}>
+                <span className="num">{i + 1}</span> {s}
+              </div>
+            ))}
+          </div>
 
-      {bookings.length > 0 && (
-        <div className="card">
-          <h3 style={{ marginBottom: ".8rem" }}>نوبت‌های من</h3>
-          {bookings.map((b) => (
-            <div key={b.id} className="booking" style={{ padding: ".5rem 0", borderBottom: "1px solid #f1f5f9" }}>
-              <span>{b.date} — {b.time} — {b.name}</span>
-              <button className="cancel" onClick={() => save(bookings.filter((x) => x.id !== b.id))}>لغو</button>
+          {step === 1 && (
+            <div className="services">
+              {services.map((s) => (
+                <button key={s.id} className={`service ${serviceId === s.id ? "selected" : ""}`} onClick={() => setServiceId(s.id)}>
+                  <strong>{s.name}</strong>
+                  <span>{s.description}</span>
+                  <span className="price">{s.price.toLocaleString()} تومان • {s.duration} دقیقه</span>
+                </button>
+              ))}
+              <button className="btn-primary" disabled={!serviceId} onClick={() => setStep(2)}>ادامه</button>
             </div>
-          ))}
+          )}
+
+          {step === 2 && (
+            <div>
+              <h3>{monthLabel}</h3>
+              <div className="calendar">
+                {["ش", "ی", "د", "س", "چ", "پ", "ج"].map((d) => <div key={d} className="cal-head">{d}</div>)}
+                {days.map((d) => (
+                  <button
+                    key={d}
+                    className={`cal-day ${date === d ? "selected" : ""} ${d < today() ? "past" : ""}`}
+                    disabled={d < today()}
+                    onClick={() => setDate(d)}
+                  >{Number(d.slice(8))}</button>
+                ))}
+              </div>
+              <h3 style={{ marginTop: "1.5rem" }}>ساعت</h3>
+              <div className="slots">
+                {slots.map((s) => (
+                  <button key={s} className={`slot ${time === s ? "selected" : ""}`} onClick={() => setTime(s)}>{s}</button>
+                ))}
+              </div>
+              <div className="wizard-nav">
+                <button onClick={() => setStep(1)}>قبلی</button>
+                <button className="btn-primary" disabled={!time} onClick={() => setStep(3)}>ادامه</button>
+              </div>
+            </div>
+          )}
+
+          {step === 3 && (
+            <div className="confirm">
+              <div className="summary">
+                <div><span>خدمت:</span> <strong>{service?.name}</strong></div>
+                <div><span>تاریخ:</span> <strong>{date}</strong></div>
+                <div><span>ساعت:</span> <strong>{time}</strong></div>
+                <div><span>مدت:</span> <strong>{service?.duration} دقیقه</strong></div>
+                <div className="total"><span>قیمت:</span> <strong>{service?.price.toLocaleString()} تومان</strong></div>
+              </div>
+              <input placeholder="نام و نام خانوادگی" value={name} onChange={(e) => setName(e.target.value)} />
+              <input placeholder="شماره تلفن" value={phone} onChange={(e) => setPhone(e.target.value)} />
+              {error && <p className="error">{error}</p>}
+              <div className="wizard-nav">
+                <button onClick={() => setStep(2)}>قبلی</button>
+                <button className="btn-primary" onClick={confirm}>تأیید رزرو</button>
+              </div>
+            </div>
+          )}
         </div>
       )}
     </>

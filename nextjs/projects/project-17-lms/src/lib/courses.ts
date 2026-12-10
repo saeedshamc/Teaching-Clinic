@@ -1,48 +1,68 @@
+export interface Lesson {
+  id: string;
+  title: string;
+  duration: number; // دقیقه
+  free: boolean;
+}
+
 export interface Course {
-  id: number;
+  id: string;
   title: string;
   instructor: string;
+  category: string;
   level: "مقدماتی" | "متوسط" | "پیشرفته";
-  lessons: number;
-  hours: number;
   price: number;
   description: string;
-  syllabus: { title: string; duration: string }[];
+  lessons: Lesson[];
 }
 
 export const courses: Course[] = [
   {
-    id: 1, title: "Next.js از صفر تا صد", instructor: "علی محمدی", level: "مقدماتی",
-    lessons: 40, hours: 20, price: 0,
-    description: "آموزش کامل Next.js 15 با App Router",
-    syllabus: [
-      { title: "مبانی React", duration: "2h" },
-      { title: "App Router", duration: "4h" },
-      { title: "Server Components", duration: "3h" },
-      { title: "Server Actions", duration: "3h" },
+    id: "nextjs", title: "Next.js از صفر", instructor: "علی رضایی", category: "برنامه‌نویسی",
+    level: "مقدماتی", price: 0,
+    description: "آموزش کامل Next.js از نصب تا استقرار",
+    lessons: [
+      { id: "l1", title: "معرفی Next.js", duration: 20, free: true },
+      { id: "l2", title: "App Router", duration: 35, free: true },
+      { id: "l3", title: "Server Components", duration: 45, free: false },
+      { id: "l4", title: "Server Actions", duration: 40, free: false },
+      { id: "l5", title: "دیتابیس و Prisma", duration: 60, free: false },
+      { id: "l6", title: "استقرار روی Vercel", duration: 30, free: false },
     ],
   },
   {
-    id: 2, title: "TypeScript پیشرفته", instructor: "سارا احمدی", level: "پیشرفته",
-    lessons: 25, hours: 15, price: 500000,
-    description: "Generics، utility types و advanced patterns",
-    syllabus: [
-      { title: "Generics", duration: "4h" },
-      { title: "Conditional Types", duration: "3h" },
-      { title: "Type Guards", duration: "2h" },
+    id: "react", title: "React پیشرفته", instructor: "مریم کاظمی", category: "برنامه‌نویسی",
+    level: "متوسط", price: 500000,
+    description: "هوک‌های پیشرفته، Performance و الگوهای طراحی",
+    lessons: [
+      { id: "l1", title: "مرور هوک‌ها", duration: 30, free: true },
+      { id: "l2", title: "useReducer و Context", duration: 45, free: false },
+      { id: "l3", title: "Performance Optimization", duration: 50, free: false },
+      { id: "l4", title: "Custom Hooks", duration: 40, free: false },
     ],
   },
   {
-    id: 3, title: "React Hooks عمیق", instructor: "رضا کریمی", level: "متوسط",
-    lessons: 30, hours: 12, price: 300000,
-    description: "useEffect، useMemo، useCallback و custom hooks",
-    syllabus: [
-      { title: "useEffect عمیق", duration: "3h" },
-      { title: "Custom Hooks", duration: "4h" },
-      { title: "Performance", duration: "2h" },
+    id: "ts", title: "TypeScript", instructor: "رضا محمدی", category: "برنامه‌نویسی",
+    level: "مقدماتی", price: 300000,
+    description: "تایپ‌ها، جنریک‌ها و ابزارهای TS",
+    lessons: [
+      { id: "l1", title: "چرا TypeScript؟", duration: 25, free: true },
+      { id: "l2", title: "Interface و Type", duration: 40, free: false },
+      { id: "l3", title: "Generics", duration: 50, free: false },
+    ],
+  },
+  {
+    id: "ui", title: "طراحی UI با Tailwind", instructor: "سارا احمدی", category: "طراحی",
+    level: "مقدماتی", price: 0,
+    description: "ساخت رابط کاربری مدرن با Tailwind CSS",
+    lessons: [
+      { id: "l1", title: "مبانی Tailwind", duration: 30, free: true },
+      { id: "l2", title: "Responsive Design", duration: 40, free: false },
+      { id: "l3", title: "Dark Mode", duration: 35, free: false },
     ],
   },
 ];
 
-export async function getCourses(): Promise<Course[]> { return courses; }
-export async function getCourse(id: number): Promise<Course | undefined> { return courses.find((c) => c.id === id); }
+export function getCourse(id: string) {
+  return courses.find((c) => c.id === id);
+}
