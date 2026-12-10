@@ -97,7 +97,7 @@
 - [x] ۸۰ ASAR و Integrity
 - [x] ۸۱ NSIS/MSI ویندوز
 - [x] ۸۲ DMG مک
-- [ ] ۸۳ AppImage/deb/rpm لینوکس
+- [x] ۸۳ AppImage/deb/rpm لینوکس
 - [ ] ۸۴ Code Signing
 - [ ] ۸۵ Notarization و Capstone
 

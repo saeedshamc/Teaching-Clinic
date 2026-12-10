@@ -1,0 +1,48 @@
+appId: com.example.session83
+productName: Session83 App
+copyright: Copyright © 2025
+
+directories:
+  output: dist
+  buildResources: build
+
+files:
+  - "src/**/*"
+  - "package.json"
+
+asar: true
+asarUnpack:
+  - "**/*.node"
+
+linux:
+  target:
+    - AppImage
+    - deb
+    - rpm
+  category: Utility
+  icon: build/icons
+  maintainer: "Teaching Clinic <dev@example.com>"
+  vendor: Teaching Clinic
+  synopsis: Session83 Linux demo app
+  description: |
+    A demo Electron app for Linux packaging.
+    Demonstrates AppImage, deb, and rpm targets.
+  desktop:
+    entry:
+      Name: Session83 App
+      Comment: Linux packaging demo
+      Categories: Utility;Development;
+      Keywords: electron;demo;linux;
+      StartupNotify: true
+      StartupWMClass: session83-app
+  artifactName: "${productName}-${version}-${arch}.${ext}"
+  executableName: session83-app
+
+appImage:
+  artifactName: "${productName}-${version}-${arch}.AppImage"
+
+deb:
+  artifactName: "${productName}_${version}_${arch}.deb"
+
+rpm:
+  artifactName: "${productName}-${version}-${arch}.rpm"
