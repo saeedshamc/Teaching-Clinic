@@ -7,7 +7,7 @@
 - [x] ۴ JavaScript مدرن
 - [x] ۵ Async/Await و Promises
 - [x] ۶ TypeScript مبانی
-- [ ] ۷ کامپوننت‌ها و Props در React
+- [x] ۷ کامپوننت‌ها و Props در React
 - [ ] ۸ هوک‌ها در React
 - [ ] ۹ اکوسیستم React و npm
 
