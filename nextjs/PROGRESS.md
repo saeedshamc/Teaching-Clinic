@@ -17,7 +17,7 @@
 - [x] ۱۲ File-based Routing
 - [x] ۱۳ Layoutها
 - [x] ۱۴ Link و Navigation
-- [ ] ۱۵ Metadata پایه
+- [x] ۱۵ Metadata پایه
 - [ ] ۱۶ DevTools و Error Overlay
 - [ ] ۱۷ Dynamic Routes
 - [ ] ۱۸ Route Groups
