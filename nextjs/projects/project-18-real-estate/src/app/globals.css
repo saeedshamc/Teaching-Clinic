@@ -1,14 +1,48 @@
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body { font-family: system-ui, sans-serif; background: #f8fafc; color: #1e293b; }
-.container { max-width: 1000px; margin: 0 auto; padding: 1.5rem; }
-h1 { margin-bottom: 1rem; }
-.filters { display: flex; gap: .8rem; margin-bottom: 1.5rem; flex-wrap: wrap; }
-.filters input, .filters select { padding: .6rem 1rem; border: 1px solid #cbd5e1; border-radius: 8px; }
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.2rem; }
-.property { background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
-.property .img { height: 160px; background: linear-gradient(135deg,#94a3b8,#64748b); display: flex; align-items: center; justify-content: center; font-size: 2rem; }
-.property .body { padding: 1rem; }
-.property h3 { font-size: 1rem; margin-bottom: .3rem; }
-.property .price { color: #059669; font-weight: 700; }
-.property .specs { color: #64748b; font-size: .85rem; margin-top: .4rem; }
-.specs span { margin-left: 1rem; }
+.container { max-width: 1100px; margin: 0 auto; padding: 1.5rem; }
+h1 { margin-bottom: 1.5rem; }
+.filters { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 1fr auto; gap: .8rem; margin-bottom: 1.5rem; }
+.filters input, .filters select { padding: .7rem .9rem; border: 1px solid #cbd5e1; border-radius: 8px; }
+.filters button { padding: .7rem 1.2rem; border: none; border-radius: 8px; background: #0ea5e9; color: #fff; cursor: pointer; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.2rem; }
+.card { background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,.08); position: relative; text-decoration: none; color: inherit; display: block; }
+.card img { width: 100%; height: 200px; object-fit: cover; }
+.card .info { padding: 1rem; }
+.type { font-size: .75rem; padding: .15rem .6rem; border-radius: 999px; }
+.type.sale { background: #dbeafe; color: #1d4ed8; }
+.type.rent { background: #dcfce7; color: #166534; }
+.card h3 { margin: .5rem 0; font-size: 1.05rem; }
+.price { font-weight: 700; color: #0ea5e9; }
+.meta { font-size: .8rem; color: #64748b; margin-top: .3rem; }
+.address { font-size: .8rem; color: #94a3b8; margin-top: .3rem; }
+.fav-btn { position: absolute; top: .8rem; left: .8rem; background: rgba(255,255,255,.9); border: none; border-radius: 50%; width: 40px; height: 40px; font-size: 1.2rem; cursor: pointer; }
+.fav-btn.on { background: #fff; }
+.empty { text-align: center; color: #64748b; margin-top: 3rem; }
+.back { display: inline-block; color: #0ea5e9; margin-bottom: 1rem; }
+.detail-hero { position: relative; margin-bottom: 1.5rem; }
+.main-img { width: 100%; height: 400px; object-fit: cover; border-radius: 16px; }
+.detail-hero .fav-btn { top: 1rem; left: 1rem; }
+.detail-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 1.5rem; }
+.detail-main h1 { margin-bottom: .5rem; }
+.price-big { font-size: 1.5rem; font-weight: 800; color: #0ea5e9; margin-bottom: 1rem; }
+.desc { color: #475569; line-height: 1.7; margin-bottom: 1.5rem; }
+.specs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; background: #fff; border-radius: 12px; padding: 1rem; margin-bottom: 1.5rem; }
+.specs div { text-align: center; }
+.specs span { display: block; font-size: .8rem; color: #64748b; }
+.specs strong { font-size: 1.1rem; }
+.features { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.5rem; }
+.feat { background: #f0f9ff; color: #0369a1; padding: .3rem .8rem; border-radius: 999px; font-size: .85rem; }
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; }
+.gallery img { width: 100%; height: 150px; object-fit: cover; border-radius: 10px; }
+.agent-card { background: #fff; border-radius: 12px; padding: 1.2rem; margin-bottom: 1rem; }
+.agent-card h3 { margin-bottom: .5rem; }
+.call { display: inline-block; background: #0ea5e9; color: #fff; padding: .7rem 1.2rem; border-radius: 8px; text-decoration: none; margin: .8rem 0; }
+.address { color: #64748b; font-size: .9rem; }
+.calc-card { background: #fff; border-radius: 12px; padding: 1.2rem; }
+.calc-card h3 { margin-bottom: 1rem; }
+.calc-card label { display: block; font-size: .85rem; color: #64748b; margin: .8rem 0 .3rem; }
+.calc-card input[type="range"] { width: 100%; }
+.calc-result { margin-top: 1rem; border-top: 1px solid #e2e8f0; padding-top: 1rem; }
+.calc-result div { display: flex; justify-content: space-between; margin-bottom: .5rem; }
+.calc-result span { color: #64748b; }

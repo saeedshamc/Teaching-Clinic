@@ -1,33 +1,32 @@
-import { getEvent, getEvents } from "@/lib/events";
+import Link from "next/link";
 import { notFound } from "next/navigation";
-import RsvpButton from "./rsvp-button";
-
-export async function generateStaticParams() {
-  const events = await getEvents();
-  return events.map((e) => ({ id: String(e.id) }));
-}
+import { getEvent } from "@/lib/events";
+import { TicketForm } from "./ticket-form";
 
 export default async function EventPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
-  const event = await getEvent(Number(id));
+  const event = getEvent(Number(id));
   if (!event) notFound();
 
-  const d = new Date(event.date);
-  const dateStr = d.toLocaleDateString("fa-IR", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
-  const timeStr = d.toLocaleTimeString("fa-IR", { hour: "2-digit", minute: "2-digit" });
-
   return (
-    <main className="container" style={{ maxWidth: "700px" }}>
-      <div className="detail">
-        <h1>{event.title}</h1>
-        <p style={{ color: "#64748b", marginTop: ".5rem" }}>{event.description}</p>
-        <div style={{ margin: "1.5rem 0", lineHeight: 2 }}>
-          <div>📅 {dateStr} — {timeStr}</div>
-          <div>📍 {event.location}</div>
-          <div>👤 برگزارکننده: {event.organizer}</div>
+    <main className="container">
+      <Link href="/" className="back">→ همه رویدادها</Link>
+      <div className="event-hero">
+        <img src={event.image} alt={event.title} />
+        <div className="event-info">
+          <span className="cat">{event.category}</span>
+          <h1>{event.title}</h1>
+          <div className="meta">
+            <span>📅 {new Date(event.date).toLocaleString("fa-IR", { weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" })}</span>
+            <span>📍 {event.venue}، {event.city}</span>
+            <span>🎤 {event.organizer}</span>
+          </div>
+          <p className="desc">{event.description}</p>
         </div>
-        <RsvpButton capacity={event.capacity} />
       </div>
+
+      <h2>خرید بلیت</h2>
+      <TicketForm event={event} />
     </main>
   );
 }
