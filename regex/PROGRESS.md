@@ -46,7 +46,7 @@
 
 ## فاز ۴ — Regex در زبان‌ها و ابزارها (۱۱ جلسه)
 
-- [ ] session-34 — JavaScript API
+- [x] session-34 — JavaScript API
 - [ ] session-35 — Python API
 - [ ] session-36 — PHP
 - [ ] session-37 — Java
@@ -87,6 +87,6 @@
 | ۱ | ✅ کامل — گزارش: [`PHASE-1-REPORT.md`](PHASE-1-REPORT.md) |
 | ۲ | ✅ کامل — گزارش: [`PHASE-2-REPORT.md`](PHASE-2-REPORT.md) |
 | ۳ | ✅ کامل — گزارش: [`PHASE-3-REPORT.md`](PHASE-3-REPORT.md) |
-| ۴ | ⬜ شروع نشده |
+| ۴ | 🚧 در حال انجام — ۱ از ۱۱ |
 | ۵ | ⬜ شروع نشده |
 | ۶ | ⬜ شروع نشده |
