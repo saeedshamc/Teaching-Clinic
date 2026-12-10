@@ -117,5 +117,5 @@
 - [x] ۹۶ Offscreen Rendering و Accessibility
 - [x] ۹۷ i18n
 - [x] ۹۸ Capstone: اپ یادداشت
-- [ ] ۹۹ Capstone: ابزار سیستمی
+- [x] ۹۹ Capstone: ابزار سیستمی
 - [ ] ۱۰۰ Capstone نهایی

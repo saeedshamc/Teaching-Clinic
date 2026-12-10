@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'">
+  <title>System Monitor</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, sans-serif; background: #1e1e2e; color: #cdd6f4; padding: 20px; }
+    .header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+    h1 { font-size: 24px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-bottom: 20px; }
+    .card { background: #313244; border-radius: 8px; padding: 15px; }
+    .card h3 { font-size: 12px; color: #a6adc8; text-transform: uppercase; margin-bottom: 8px; }
+    .card .value { font-size: 28px; font-weight: bold; }
+    .card .sub { font-size: 12px; color: #a6adc8; margin-top: 4px; }
+    .bar { height: 6px; background: #45475a; border-radius: 3px; margin-top: 8px; overflow: hidden; }
+    .bar-fill { height: 100%; background: linear-gradient(90deg, #89b4fa, #cba6f7); transition: width 0.5s; }
+    .bar-fill.warning { background: #f9e2af; }
+    .bar-fill.critical { background: #f38ba8; }
+    .section { background: #313244; border-radius: 8px; padding: 15px; margin-bottom: 15px; }
+    .section h2 { font-size: 16px; margin-bottom: 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { padding: 8px; text-align: left; border-bottom: 1px solid #45475a; }
+    th { color: #a6adc8; font-weight: 600; }
+    .btn { padding: 6px 12px; border: none; border-radius: 4px; cursor: pointer; font-size: 12px; }
+    .btn-danger { background: #f38ba8; color: #1e1e2e; }
+    .btn-sm { padding: 4px 8px; font-size: 11px; }
+    .controls { display: flex; gap: 10px; margin-bottom: 15px; }
+    .controls button { background: #45475a; color: #cdd6f4; border: none; padding: 8px 16px; border-radius: 4px; cursor: pointer; }
+    .controls button:hover { background: #585b70; }
+    canvas { width: 100%; height: 200px; background: #1e1e2e; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>⚡ System Monitor</h1>
+    <div class="controls">
+      <button onclick="exportReport()">Export Report</button>
+      <button onclick="toggleAlerts()">Alerts</button>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>CPU</h3>
+      <div class="value" id="cpu-value">--%</div>
+      <div class="sub" id="cpu-model">--</div>
+      <div class="bar"><div class="bar-fill" id="cpu-bar" style="width:0%"></div></div>
+    </div>
+    <div class="card">
+      <h3>Memory</h3>
+      <div class="value" id="mem-value">--%</div>
+      <div class="sub" id="mem-detail">-- / -- MB</div>
+      <div class="bar"><div class="bar-fill" id="mem-bar" style="width:0%"></div></div>
+    </div>
+    <div class="card">
+      <h3>Disk</h3>
+      <div class="value" id="disk-value">--%</div>
+      <div class="sub" id="disk-detail">-- / -- GB</div>
+      <div class="bar"><div class="bar-fill" id="disk-bar" style="width:0%"></div></div>
+    </div>
+    <div class="card">
+      <h3>Uptime</h3>
+      <div class="value" id="uptime-value">--h</div>
+      <div class="sub" id="platform-value">--</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>CPU History (2 min)</h2>
+    <canvas id="cpu-chart"></canvas>
+  </div>
+
+  <div class="section">
+    <h2>Processes <span id="proc-count" style="font-size:12px;color:#a6adc8"></span></h2>
+    <div style="margin-bottom:10px">
+      <input type="text" id="proc-filter" placeholder="Filter..." oninput="filterProcesses()" 
+        style="background:#1e1e2e;color:#cdd6f4;border:1px solid #45475a;padding:6px 10px;border-radius:4px;width:200px">
+    </div>
+    <table>
+      <thead>
+        <tr><th>PID</th><th>Name</th><th>CPU %</th><th>Memory</th><th>Action</th></tr>
+      </thead>
+      <tbody id="proc-body"></tbody>
+    </table>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
