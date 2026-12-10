@@ -1,0 +1,9 @@
+{
+  "home": {
+    "title": "Home",
+    "welcome": "Welcome to our site",
+    "date": "Today",
+    "price": "Price",
+    "currency": "USD"
+  }
+}
