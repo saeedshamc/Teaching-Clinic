@@ -32,7 +32,7 @@
 - [x] ۲۵ Streaming و Suspense
 - [x] ۲۶ Caching و Revalidation
 - [x] ۲۷ الگوهای Fetching
-- [ ] ۲۸ Dynamic APIs
+- [x] ۲۸ Dynamic APIs
 - [ ] ۲۹ Partial Prerendering
 - [ ] ۳۰ Capstone: Rendering و Data Fetching
 
