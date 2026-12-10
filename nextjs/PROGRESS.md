@@ -21,7 +21,7 @@
 - [x] ۱۶ DevTools و Error Overlay
 - [x] ۱۷ Dynamic Routes
 - [x] ۱۸ Route Groups
-- [ ] ۱۹ Parallel و Intercepting Routes
+- [x] ۱۹ Parallel و Intercepting Routes
 - [ ] ۲۰ Middleware / Proxy
 - [ ] ۲۱ Redirect و Rewrite
 - [ ] ۲۲ loading، error و not-found
