@@ -12,7 +12,7 @@
 - [x] ۹ اکوسیستم React و npm
 
 ## فاز ۲ — مبانی Next.js و Routing (۱۰–۲۲)
-- [ ] ۱۰ App Router مبانی
+- [x] ۱۰ App Router مبانی
 - [ ] ۱۱ ساختار پروژه
 - [ ] ۱۲ File-based Routing
 - [ ] ۱۳ Layoutها
