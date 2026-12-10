@@ -31,7 +31,7 @@
 - [x] ۲۴ SSR، SSG، ISR و CSR
 - [x] ۲۵ Streaming و Suspense
 - [x] ۲۶ Caching و Revalidation
-- [ ] ۲۷ الگوهای Fetching
+- [x] ۲۷ الگوهای Fetching
 - [ ] ۲۸ Dynamic APIs
 - [ ] ۲۹ Partial Prerendering
 - [ ] ۳۰ Capstone: Rendering و Data Fetching
