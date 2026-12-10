@@ -80,7 +80,7 @@
 - [x] ۶۷ Security Audit Capstone
 
 ## فاز ۷ — تست، دیباگ و Performance (۶۸–۷۷)
-- [ ] ۶۸ Vitest
+- [x] ۶۸ Vitest
 - [ ] ۶۹ Jest و Mocking
 - [ ] ۷۰ Playwright برای Electron
 - [ ] ۷۱ دیباگ Main و Renderer

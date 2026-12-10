@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Vitest Demo</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'">
+<style>
+body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px}
+.card{background:#313244;padding:20px;border-radius:12px;max-width:500px;margin:20px auto}
+input{padding:8px;border-radius:6px;border:1px solid #45475a;background:#1e1e2e;color:#cdd6f4;margin:4px}
+button{background:#89b4fa;border:none;padding:8px 16px;border-radius:6px;margin:4px;cursor:pointer;font-weight:600}
+#result{font-family:monospace;font-size:.85rem;color:#a6e3a1;margin:10px 0}
+.note{background:#1e1e2e;padding:8px;border-radius:6px;margin:4px 0;display:flex;justify-content:space-between}
+.note button{background:#f38ba8;padding:2px 8px;font-size:.75rem}
+</style>
+</head><body>
+<h1 style="text-align:center">🧪 Vitest Demo App</h1>
+<div class="card">
+<h3>Calculator</h3>
+<input id="a" type="number" value="10"><input id="b" type="number" value="3">
+<button onclick="calc('add')">+</button>
+<button onclick="calc('divide')">÷</button>
+<button onclick="fmt()">Format $</button>
+<div id="result"></div>
+</div>
+<div class="card">
+<h3>Notes</h3>
+<input id="nt" placeholder="Note title">
+<input id="ntag" placeholder="tag">
+<button onclick="addNote()">Add</button>
+<div id="notes"></div>
+</div>
+<script src="app.js"></script>
+</body></html>
