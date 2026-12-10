@@ -42,7 +42,7 @@
 - [x] ۳۳ اعتبارسنجی با Zod
 - [x] ۳۴ Mutations و داده
 - [x] ۳۵ Route Handlers مقدمه
-- [ ] ۳۶ الگوهای Route Handler
+- [x] ۳۶ الگوهای Route Handler
 - [ ] ۳۷ امنیت Server Actions
 - [ ] ۳۸ CSS Modules
 - [ ] ۳۹ Tailwind CSS
