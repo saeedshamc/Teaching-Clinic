@@ -11,7 +11,7 @@
 - [x] ۸ هوک‌ها در React
 - [x] ۹ اکوسیستم React و npm
 
-## فاز ۲ — مبانی Next.js و Routing (۱۰–۲۲)
+## فاز ۲ ✅ — مبانی Next.js و Routing (۱۰–۲۲)
 - [x] ۱۰ App Router مبانی
 - [x] ۱۱ ساختار پروژه
 - [x] ۱۲ File-based Routing
@@ -24,7 +24,7 @@
 - [x] ۱۹ Parallel و Intercepting Routes
 - [x] ۲۰ Middleware / Proxy
 - [x] ۲۱ Redirect و Rewrite
-- [ ] ۲۲ loading، error و not-found
+- [x] ۲۲ loading، error و not-found
 
 ## فاز ۳ — Rendering و Data Fetching (۲۳–۳۰)
 - [ ] ۲۳ Server و Client Components
