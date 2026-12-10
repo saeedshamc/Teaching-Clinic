@@ -1,0 +1,16 @@
+{
+  "name": "session-80-asar",
+  "version": "1.0.0",
+  "main": "src/main/index.js",
+  "scripts": {
+    "start": "electron .",
+    "pack:asar": "node scripts/pack-asar.js",
+    "inspect:asar": "npx asar list dist/app.asar"
+  },
+  "devDependencies": {
+    "electron": "^33.4.0",
+    "electron-builder": "^25.1.8",
+    "@electron/asar": "^3.2.10",
+    "@electron/fuses": "^1.8.0"
+  }
+}

@@ -94,7 +94,7 @@
 ## فاز ۸ — بسته‌بندی و توزیع (۷۸–۸۵)
 - [x] ۷۸ electron-builder مقدمه
 - [x] ۷۹ electron-builder پیکربندی عمیق
-- [ ] ۸۰ ASAR و Integrity
+- [x] ۸۰ ASAR و Integrity
 - [ ] ۸۱ NSIS/MSI ویندوز
 - [ ] ۸۲ DMG مک
 - [ ] ۸۳ AppImage/deb/rpm لینوکس
