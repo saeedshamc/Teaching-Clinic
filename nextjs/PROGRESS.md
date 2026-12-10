@@ -6,7 +6,7 @@
 - [x] ۳ Git، VS Code و تنظیمات محیط توسعه
 - [x] ۴ JavaScript مدرن
 - [x] ۵ Async/Await و Promises
-- [ ] ۶ TypeScript مبانی
+- [x] ۶ TypeScript مبانی
 - [ ] ۷ کامپوننت‌ها و Props در React
 - [ ] ۸ هوک‌ها در React
 - [ ] ۹ اکوسیستم React و npm
