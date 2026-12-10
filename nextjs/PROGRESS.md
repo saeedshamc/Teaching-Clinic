@@ -49,7 +49,7 @@
 - [x] ۴۰ shadcn/ui
 - [x] ۴۱ فونت‌ها و next/image
 - [ ] ۴۲ Dark Mode
-- [ ] ۴۳ RTL و رابط فارسی
+- [x] ۴۳ RTL و رابط فارسی
 
 ## فاز ۵ — State، فرم و دیتابیس (۴۴–۵۶)
 - [ ] ۴۴ React Context
