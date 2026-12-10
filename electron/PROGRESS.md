@@ -109,7 +109,7 @@
 - [x] ۹۰ Capstone Auto-update
 - [x] ۹۱ Legacy: remote module
 - [x] ۹۲ Legacy: nodeIntegration و IPC قدیمی
-- [ ] ۹۳ Legacy: electron-packager و مهاجرت
+- [x] ۹۳ Legacy: electron-packager و مهاجرت
 - [ ] ۹۴ Breaking Changes
 
 ## فاز ۱۰ — پیشرفته و Capstone (۹۵–۱۰۰)

@@ -1,0 +1,26 @@
+appId: com.example.session93
+productName: Session93 App
+copyright: Copyright © 2025
+
+directories:
+  output: dist
+
+files:
+  - "src/**/*"
+  - "package.json"
+
+asar: true
+
+win:
+  target: nsis
+
+mac:
+  target: dmg
+
+linux:
+  target: AppImage
+
+publish:
+  provider: github
+  owner: yourorg
+  repo: yourapp
