@@ -60,7 +60,7 @@
 
 ## فاز ۵ — الگوهای دنیای واقعی (۸ جلسه)
 
-- [ ] session-45 — ایمیل
+- [x] session-45 — ایمیل
 - [ ] session-46 — URL
 - [ ] session-47 — تلفن و تاریخ
 - [ ] session-48 — IP و MAC
@@ -88,5 +88,5 @@
 | ۲ | ✅ کامل — گزارش: [`PHASE-2-REPORT.md`](PHASE-2-REPORT.md) |
 | ۳ | ✅ کامل — گزارش: [`PHASE-3-REPORT.md`](PHASE-3-REPORT.md) |
 | ۴ | ✅ کامل — گزارش: [`PHASE-4-REPORT.md`](PHASE-4-REPORT.md) |
-| ۵ | ⬜ شروع نشده |
+| ۵ | 🚧 در حال انجام — ۱ از ۸ |
 | ۶ | ⬜ شروع نشده |
