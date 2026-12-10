@@ -1,0 +1,26 @@
+appId: com.example.session88
+productName: Session88 App
+copyright: Copyright © 2025
+
+directories:
+  output: dist
+
+files:
+  - "src/**/*"
+  - "package.json"
+
+asar: true
+
+win:
+  target: [nsis]
+
+mac:
+  target: [dmg, zip]
+
+linux:
+  target: [AppImage, deb]
+
+publish:
+  provider: github
+  owner: yourorg
+  repo: yourapp

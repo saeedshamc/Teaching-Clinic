@@ -104,7 +104,7 @@
 ## فاز ۹ — آپدیت خودکار و Legacy (۸۶–۹۴)
 - [x] ۸۶ electron-updater مبانی
 - [x] ۸۷ سرور آپدیت
-- [ ] ۸۸ GitHub Actions CI
+- [x] ۸۸ GitHub Actions CI
 - [ ] ۸۹ بیلد چندسیستم‌عاملی
 - [ ] ۹۰ Capstone Auto-update
 - [ ] ۹۱ Legacy: remote module

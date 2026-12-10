@@ -1,0 +1,15 @@
+{
+  "name": "session-88-ci",
+  "version": "1.0.0",
+  "main": "src/main/index.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "echo 'Build placeholder'",
+    "test": "echo 'No tests'",
+    "dist": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^33.4.0",
+    "electron-builder": "^25.1.8"
+  }
+}
