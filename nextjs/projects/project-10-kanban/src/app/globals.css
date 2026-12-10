@@ -1,12 +1,18 @@
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body { font-family: system-ui, sans-serif; background: #f1f5f9; color: #1e293b; }
-.board { display: flex; gap: 1rem; padding: 1.5rem; min-height: 100vh; }
+.filters { display: flex; gap: .8rem; padding: 1rem 1.5rem; background: #fff; border-bottom: 1px solid #e2e8f0; }
+.filters input { flex: 1; max-width: 300px; padding: .6rem .9rem; border: 1px solid #cbd5e1; border-radius: 8px; }
+.filters select { padding: .6rem .9rem; border: 1px solid #cbd5e1; border-radius: 8px; }
+.board { display: flex; gap: 1rem; padding: 1.5rem; min-height: calc(100vh - 120px); }
 .column { flex: 1; background: #e2e8f0; border-radius: 12px; padding: 1rem; display: flex; flex-direction: column; }
-.column h2 { font-size: 1rem; margin-bottom: 1rem; color: #475569; }
+.column h2 { font-size: .95rem; margin-bottom: 1rem; color: #475569; display: flex; align-items: center; gap: .5rem; }
+.col-dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
 .card-item { background: #fff; border-radius: 8px; padding: .8rem; margin-bottom: .6rem; cursor: grab; box-shadow: 0 1px 2px rgba(0,0,0,.08); }
 .card-item:active { cursor: grabbing; }
-.card-item .label { color: #64748b; font-size: .8rem; margin-top: .3rem; }
-.add-form { display: flex; margin-top: auto; gap: .4rem; }
-.add-form input { flex: 1; padding: .5rem; border: 1px solid #cbd5e1; border-radius: 6px; }
+.label-chip { display: inline-block; color: #fff; font-size: .7rem; padding: .1rem .5rem; border-radius: 999px; margin-top: .4rem; }
+.due { color: #64748b; font-size: .75rem; margin-top: .3rem; }
+.add-form { display: flex; gap: .4rem; margin-top: auto; }
+.add-form input { flex: 1; min-width: 0; padding: .5rem; border: 1px solid #cbd5e1; border-radius: 6px; }
+.add-form select { max-width: 80px; padding: .5rem; border: 1px solid #cbd5e1; border-radius: 6px; }
 .add-form button { padding: .5rem .8rem; border: none; background: #2563eb; color: #fff; border-radius: 6px; cursor: pointer; }
 .column.drag-over { outline: 2px dashed #2563eb; }

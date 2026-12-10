@@ -1,9 +1,21 @@
 import { NextRequest, NextResponse } from "next/server";
-import { getLink } from "@/lib/store";
+import { redirect } from "next/navigation";
+import { cookies } from "next/headers";
 
-export async function GET(_req: NextRequest, { params }: { params: Promise<{ code: string }> }) {
+export async function GET(
+  req: NextRequest,
+  { params }: { params: Promise<{ code: string }> }
+) {
   const { code } = await params;
-  const link = getLink(code);
-  if (!link) return NextResponse.json({ error: "not found" }, { status: 404 });
-  return NextResponse.redirect(link.url);
+
+  // در نسخهٔ واقعی: DB lookup → record click → redirect
+  // اینجا از کوکی برای دموی redirect استفاده می‌کنیم
+  const cookieStore = await cookies();
+  const stored = cookieStore.get(`link-${code}`)?.value;
+
+  if (stored) {
+    return NextResponse.redirect(stored);
+  }
+
+  return NextResponse.redirect(new URL("/", req.url));
 }

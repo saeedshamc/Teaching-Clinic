@@ -1,5 +1,10 @@
-import Player from "./player";
+import MusicPlayer from "./music-player";
 
 export default function Home() {
-  return <Player />;
+  return (
+    <main className="container">
+      <h1>🎧 پخش موسیقی</h1>
+      <MusicPlayer />
+    </main>
+  );
 }

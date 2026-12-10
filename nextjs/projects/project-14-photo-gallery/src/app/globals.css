@@ -1,19 +1,25 @@
 * { box-sizing: border-box; margin: 0; padding: 0; }
-body { font-family: system-ui, sans-serif; background: #0f172a; color: #e2e8f0; }
-.container { max-width: 1000px; margin: 0 auto; padding: 1.5rem; }
-h1 { margin-bottom: 1rem; }
-.cats { display: flex; gap: .5rem; margin-bottom: 1.5rem; flex-wrap: wrap; }
-.cat { padding: .4rem 1rem; border-radius: 999px; background: #1e293b; border: 1px solid #334155; cursor: pointer; color: #cbd5e1; }
-.cat.active { background: #3b82f6; color: #fff; border-color: #3b82f6; }
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; }
-.photo { aspect-ratio: 1; border-radius: 12px; cursor: pointer; position: relative; overflow: hidden; }
-.photo .overlay { position: absolute; inset: 0; background: linear-gradient(transparent, rgba(0,0,0,.6)); opacity: 0; transition: opacity .2s; display: flex; align-items: flex-end; padding: 1rem; }
-.photo:hover .overlay { opacity: 1; }
-.photo .title { font-size: .9rem; }
+body { font-family: system-ui, sans-serif; background: #0f172a; color: #fff; }
+.container { max-width: 1200px; margin: 0 auto; padding: 1.5rem; }
+h1 { text-align: center; margin-bottom: 1.5rem; }
+.toolbar { display: flex; gap: .8rem; margin-bottom: 1.5rem; flex-wrap: wrap; }
+.toolbar input { flex: 1; min-width: 200px; padding: .7rem 1rem; border: 1px solid #334155; border-radius: 10px; background: #1e293b; color: #fff; }
+.toolbar select { padding: .7rem 1rem; border: 1px solid #334155; border-radius: 10px; background: #1e293b; color: #fff; }
+.fav-filter { padding: .7rem 1rem; border: 1px solid #334155; border-radius: 10px; background: #1e293b; color: #fff; cursor: pointer; }
+.fav-filter.on { background: #be123c; border-color: #be123c; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 1rem; }
+.photo { position: relative; border-radius: 12px; overflow: hidden; cursor: pointer; aspect-ratio: 4/3; }
+.photo img { width: 100%; height: 100%; object-fit: cover; transition: transform .3s; }
+.photo:hover img { transform: scale(1.05); }
+.heart { position: absolute; top: .6rem; left: .6rem; background: rgba(0,0,0,.5); border: none; border-radius: 50%; width: 36px; height: 36px; font-size: 1.1rem; cursor: pointer; }
+.overlay { position: absolute; bottom: 0; left: 0; right: 0; padding: .8rem; background: linear-gradient(transparent, rgba(0,0,0,.8)); display: flex; justify-content: space-between; align-items: center; }
+.overlay .cat { font-size: .75rem; color: #94a3b8; }
 .lightbox { position: fixed; inset: 0; background: rgba(0,0,0,.9); display: flex; align-items: center; justify-content: center; z-index: 100; }
-.lightbox img { max-width: 90%; max-height: 85%; border-radius: 12px; }
-.lightbox .close { position: absolute; top: 1rem; left: 1rem; background: none; border: none; color: #fff; font-size: 2rem; cursor: pointer; }
-.lightbox .nav { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(255,255,255,.1); border: none; color: #fff; font-size: 2rem; padding: .5rem 1rem; cursor: pointer; border-radius: 8px; }
-.lightbox .nav.prev { right: 1rem; }
-.lightbox .nav.next { left: 1rem; }
-.lightbox .caption { position: absolute; bottom: 1rem; color: #cbd5e1; }
+.lightbox img { max-width: 85%; max-height: 75%; border-radius: 8px; }
+.lb-close { position: absolute; top: 1.5rem; left: 1.5rem; background: none; border: none; color: #fff; font-size: 1.8rem; cursor: pointer; }
+.lb-nav { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(255,255,255,.1); border: none; color: #fff; font-size: 2.5rem; width: 50px; height: 50px; border-radius: 50%; cursor: pointer; }
+.lb-nav.prev { right: 1.5rem; }
+.lb-nav.next { left: 1.5rem; }
+.lb-info { position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%); text-align: center; }
+.lb-info span { display: block; color: #94a3b8; font-size: .85rem; margin-top: .3rem; }
+.fav-big { margin-top: .8rem; padding: .5rem 1.2rem; border: none; border-radius: 999px; background: rgba(255,255,255,.15); color: #fff; cursor: pointer; }

@@ -1,11 +1,16 @@
-# پروژه ۱۱ — کوتاه‌کننده لینک
+# پروژه ۱۱ — کوتاه‌کنندهٔ لینک (نسخهٔ پیشرفته)
 
-سرویس کوتاه‌کننده URL با Route Handler — ایجاد لینک کوتاه، redirect با `NextResponse.redirect` و ذخیره‌سازی در حافظه. الگوی API-first.
+URL shortener با مدیریت کامل لینک‌ها: افزودن، ویرایش، حذف، شمارش کلیک، کپی، QR code ساده و صفحهٔ آمار.
 
 ## اجرا
 ```bash
 npm install
 npm run dev
-# POST /api/shorten {url} → {code}
-# GET /s/{code} → redirect
 ```
+
+## ویژگی‌ها
+- Route Handler redirect (`/s/[code]`)
+- ذخیره در localStorage (دمو) — جایگزینی با DB در production
+- کلیک counter روی هر لینک
+- کپی به کلیپ‌بورد + QR code
+- صفحهٔ لیست با آمار

@@ -2,12 +2,23 @@ export interface Track {
   id: number;
   title: string;
   artist: string;
-  duration: number; // seconds
-  notes: number[]; // frequencies for synth melody
+  album: string;
+  duration: number; // ثانیه
+  // نت‌های ملودی: [فرکانس Hz, مدت ms]
+  melody: [number, number][];
 }
 
 export const tracks: Track[] = [
-  { id: 1, title: "صبح روشن", artist: "AI Composer", duration: 30, notes: [261, 329, 392, 523, 392, 329, 261, 329] },
-  { id: 2, title: "شب آرام", artist: "AI Composer", duration: 30, notes: [220, 261, 293, 349, 293, 261, 220, 196] },
-  { id: 3, title: "انرژی", artist: "AI Composer", duration: 30, notes: [440, 523, 659, 880, 659, 523, 440, 523] },
+  {
+    id: 1, title: "صبحگاهی", artist: "آرمان", album: "طبیعت", duration: 30,
+    melody: [[523,400],[587,400],[659,400],[784,800],[659,400],[587,400],[523,800],[0,400],[587,400],[659,400],[784,800],[659,400],[587,800],[523,1600]],
+  },
+  {
+    id: 2, title: "جاده", artist: "نیما", album: "سفر", duration: 35,
+    melody: [[440,500],[494,500],[587,500],[659,1000],[587,500],[494,500],[440,1000],[392,500],[440,500],[523,1000],[0,500],[440,500],[392,1500]],
+  },
+  {
+    id: 3, title: "باران", artist: "سارا", album: "آرامش", duration: 40,
+    melody: [[349,600],[392,600],[440,600],[523,1200],[440,600],[392,600],[349,1200],[330,600],[349,600],[392,1800]],
+  },
 ];
