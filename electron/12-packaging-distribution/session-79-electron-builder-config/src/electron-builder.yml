@@ -1,0 +1,79 @@
+appId: com.example.session79
+productName: Session 79 Config Demo
+copyright: Copyright © 2025
+
+directories:
+  output: dist
+  buildResources: build
+
+files:
+  - "src/**/*"
+  - "package.json"
+  - "!**/*.map"
+  - "!**/*.ts"
+  - "!**/*.test.js"
+
+extraResources:
+  - from: "resources/"
+    to: "resources/"
+    filter:
+      - "**/*"
+
+asar: true
+asarUnpack:
+  - "**/*.node"
+  - "**/*.dll"
+
+npmRebuild: true
+nodeGypRebuild: false
+
+# Publish config for auto-updates (used in later sessions)
+publish:
+  provider: generic
+  url: https://example.com/updates
+
+win:
+  target:
+    - target: nsis
+      arch: [x64]
+    - target: portable
+      arch: [x64]
+  icon: build/icon.ico
+  legalTrademarks: "Teaching Clinic"
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Session79
+  installerIcon: build/icon.ico
+  uninstallerIcon: build/icon.ico
+
+mac:
+  target: [dmg, zip]
+  category: public.app-category.productivity
+  icon: build/icon.icns
+  hardenedRuntime: true
+  gatekeeperAssess: false
+
+linux:
+  target: [AppImage, deb]
+  maintainer: "Teaching Clinic <dev@example.com>"
+  vendor: Teaching Clinic
+  synopsis: Session 79 config demo
+  description: A demo app for electron-builder configuration
+  category: Utility
+  icon: build/icons
+
+fileAssociations:
+  - ext: demo
+    name: Session79 Document
+    role: Editor
+    icon: build/icons/256x256.png
+
+protocols:
+  - name: Session79 Protocol
+    schemes:
+      - session79
