@@ -38,7 +38,7 @@
 - [x] session-26 — Unicode و propertyها
 - [x] session-27 — متن فارسی/عربی و RTL
 - [x] session-28 — PCRE
-- [ ] session-29 — JavaScript
+- [x] session-29 — JavaScript
 - [ ] session-30 — Python `re` و `regex`
 - [ ] session-31 — Java و .NET
 - [ ] session-32 — Go (RE2) و Rust
@@ -86,7 +86,7 @@
 |---|---|
 | ۱ | ✅ کامل — گزارش: [`PHASE-1-REPORT.md`](PHASE-1-REPORT.md) |
 | ۲ | ✅ کامل — گزارش: [`PHASE-2-REPORT.md`](PHASE-2-REPORT.md) |
-| ۳ | 🚧 در حال انجام — ۷ از ۱۲ |
+| ۳ | 🚧 در حال انجام — ۸ از ۱۲ |
 | ۴ | ⬜ شروع نشده |
 | ۵ | ⬜ شروع نشده |
 | ۶ | ⬜ شروع نشده |
