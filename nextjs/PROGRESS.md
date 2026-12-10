@@ -59,7 +59,7 @@
 - [ ] ۴۸ الگوهای Client Data
 - [x] ۴۹ SQLite راه‌اندازی
 - [ ] ۵۰ PostgreSQL
-- [ ] ۵۱ Prisma
+- [x] ۵۱ Prisma
 - [ ] ۵۲ Drizzle ORM
 - [ ] ۵۳ Migrationها
 - [ ] ۵۴ رابطه‌های دیتابیس
