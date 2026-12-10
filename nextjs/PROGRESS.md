@@ -23,7 +23,7 @@
 - [x] ۱۸ Route Groups
 - [x] ۱۹ Parallel و Intercepting Routes
 - [x] ۲۰ Middleware / Proxy
-- [ ] ۲۱ Redirect و Rewrite
+- [x] ۲۱ Redirect و Rewrite
 - [ ] ۲۲ loading، error و not-found
 
 ## فاز ۳ — Rendering و Data Fetching (۲۳–۳۰)
