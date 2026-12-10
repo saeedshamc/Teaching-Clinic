@@ -91,7 +91,7 @@
 - [ ] ۷۶ React Testing Library
 - [x] ۷۷ Playwright E2E
 - [ ] ۷۸ Mocking و API testing
-- [ ] ۷۹ Capstone: Testing
+- [x] ۷۹ Capstone: Testing
 - [ ] ۸۰ آپلود فایل
 - [ ] ۸۱ ارسال ایمیل
 - [ ] ۸۲ پرداخت (Stripe)
