@@ -101,7 +101,7 @@
 - [x] ۸۴ Code Signing
 - [x] ۸۵ Notarization و Capstone
 
-## فاز ۹ — آپدیت خودکار و Legacy (۸۶–۹۴)
+## فاز ۹ — آپدیت خودکار و Legacy (۸۶–۹۴) ✅
 - [x] ۸۶ electron-updater مبانی
 - [x] ۸۷ سرور آپدیت
 - [x] ۸۸ GitHub Actions CI
@@ -110,7 +110,7 @@
 - [x] ۹۱ Legacy: remote module
 - [x] ۹۲ Legacy: nodeIntegration و IPC قدیمی
 - [x] ۹۳ Legacy: electron-packager و مهاجرت
-- [ ] ۹۴ Breaking Changes
+- [x] ۹۴ Breaking Changes
 
 ## فاز ۱۰ — پیشرفته و Capstone (۹۵–۱۰۰)
 - [ ] ۹۵ WebContentsView

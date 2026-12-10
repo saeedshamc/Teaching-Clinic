@@ -1,0 +1,13 @@
+{
+  "name": "session-94-breaking",
+  "version": "1.0.0",
+  "main": "src/main/index.js",
+  "scripts": {
+    "start": "electron .",
+    "check": "node scripts/check-version.js",
+    "migrate": "node scripts/migrate.js"
+  },
+  "devDependencies": {
+    "electron": "^33.4.0"
+  }
+}
