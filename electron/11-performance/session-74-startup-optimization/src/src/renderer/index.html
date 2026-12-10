@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Startup Optimization</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'">
+<style>
+body{font-family:sans-serif;background:#1e1e2e;color:#cdd6f4;padding:30px;text-align:center}
+.card{background:#313244;padding:20px;border-radius:12px;max-width:600px;margin:20px auto}
+table{width:100%;border-collapse:collapse;font-family:monospace;font-size:.85rem}
+th,td{padding:6px 12px;border-bottom:1px solid #45475a;text-align:left}
+th{color:#89dceb}
+td:last-child{text-align:right;color:#a6e3a1}
+button{background:#89b4fa;border:none;padding:8px 16px;border-radius:6px;margin:4px;cursor:pointer;font-weight:600}
+</style>
+</head><body>
+<h1>⚡ Startup Optimization</h1>
+<div class="card">
+<h3>Startup Timings</h3>
+<table id="timings"><tr><td colspan="2">Loading...</td></tr></table>
+<button onclick="refresh()">Refresh</button>
+<button onclick="markRenderer()">Mark renderer-ready</button>
+</div>
+<div class="card">
+<h3>Tips</h3>
+<ul style="text-align:left;color:#a6adc8;font-size:.9rem">
+<li><code>show:false</code> + <code>ready-to-show</code> — window appears when content is ready</li>
+<li>Lazy load heavy modules with <code>require()</code> inside functions</li>
+<li>Deferred init with <code>setImmediate</code> for non-critical tasks</li>
+<li>Keep renderer JS bundle small</li>
+</ul>
+</div>
+<script src="app.js"></script>
+</body></html>

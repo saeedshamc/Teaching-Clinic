@@ -86,7 +86,7 @@
 - [x] ۷۱ دیباگ Main و Renderer
 - [x] ۷۲ Logging و Error Tracking
 - [x] ۷۳ Capstone Testing
-- [ ] ۷۴ بهینه‌سازی زمان راه‌اندازی
+- [x] ۷۴ بهینه‌سازی زمان راه‌اندازی
 - [ ] ۷۵ Memory Profiling
 - [ ] ۷۶ بهینه‌سازی Renderer و Bundle
 - [ ] ۷۷ Capstone Performance
