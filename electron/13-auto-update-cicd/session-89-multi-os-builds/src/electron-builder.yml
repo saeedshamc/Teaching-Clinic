@@ -1,0 +1,46 @@
+appId: com.example.session89
+productName: Session89 App
+copyright: Copyright © 2025
+
+directories:
+  output: dist
+
+files:
+  - "src/**/*"
+  - "package.json"
+
+asar: true
+
+# Windows: x64 + arm64
+win:
+  target:
+    - target: nsis
+      arch: [x64, arm64]
+    - target: portable
+      arch: [x64]
+  artifactName: "${productName}-${version}-${os}-${arch}.${ext}"
+
+# macOS: x64 + arm64 (or universal)
+mac:
+  target:
+    - target: dmg
+      arch: [x64, arm64]
+    - target: zip
+      arch: [x64, arm64]
+  artifactName: "${productName}-${version}-${os}-${arch}.${ext}"
+  # For universal binary (single file for both arch):
+  # universal: true
+
+# Linux: x64 + arm64
+linux:
+  target:
+    - target: AppImage
+      arch: [x64, arm64]
+    - target: deb
+      arch: [x64]
+  artifactName: "${productName}-${version}-${os}-${arch}.${ext}"
+
+publish:
+  provider: github
+  owner: yourorg
+  repo: yourapp
