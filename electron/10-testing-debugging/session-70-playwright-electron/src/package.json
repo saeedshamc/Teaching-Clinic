@@ -1,0 +1,14 @@
+{
+  "name": "session-70-playwright",
+  "version": "1.0.0",
+  "main": "src/main/index.js",
+  "scripts": {
+    "start": "electron .",
+    "test:e2e": "playwright test",
+    "test:e2e:ui": "playwright test --ui"
+  },
+  "devDependencies": {
+    "electron": "^33.4.0",
+    "@playwright/test": "^1.48.0"
+  }
+}
