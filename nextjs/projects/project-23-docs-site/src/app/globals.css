@@ -1,0 +1,16 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, sans-serif; background: #fff; color: #1e293b; }
+.docs { display: flex; min-height: 100vh; }
+.sidebar { width: 260px; border-left: 1px solid #e2e8f0; padding: 1.5rem; background: #f8fafc; flex-shrink: 0; }
+.sidebar h2 { font-size: 1rem; margin-bottom: 1rem; }
+.sidebar a { display: block; padding: .5rem .8rem; border-radius: 6px; color: #475569; text-decoration: none; margin-bottom: .2rem; font-size: .9rem; }
+.sidebar a:hover, .sidebar a.active { background: #e2e8f0; color: #1e293b; }
+.sidebar .section { margin-top: 1.5rem; }
+.sidebar .section-title { font-size: .75rem; color: #94a3b8; text-transform: uppercase; margin-bottom: .5rem; }
+.main { flex: 1; padding: 2rem 3rem; max-width: 800px; }
+.main h1 { font-size: 2rem; margin-bottom: 1rem; }
+.main h2 { font-size: 1.4rem; margin: 1.5rem 0 .8rem; }
+.main p, .main li { line-height: 1.9; color: #334155; }
+.main pre { background: #1e293b; color: #e2e8f0; padding: 1rem; border-radius: 8px; overflow-x: auto; margin: 1rem 0; }
+.main code { background: #f1f5f9; padding: .15rem .4rem; border-radius: 4px; font-size: .9em; }
+.search { width: 100%; padding: .6rem .9rem; border: 1px solid #cbd5e1; border-radius: 8px; margin-bottom: 1rem; font-size: .9rem; }

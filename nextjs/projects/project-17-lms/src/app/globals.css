@@ -1,0 +1,15 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, sans-serif; background: #f8fafc; color: #1e293b; }
+.container { max-width: 1000px; margin: 0 auto; padding: 1.5rem; }
+header { text-align: center; padding: 3rem 0 2rem; }
+header h1 { font-size: 2.2rem; margin-bottom: .5rem; }
+header p { color: #64748b; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.2rem; }
+.course { background: #fff; border-radius: 12px; padding: 1.4rem; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.course .level { font-size: .75rem; padding: .2rem .6rem; border-radius: 999px; background: #dbeafe; color: #1d4ed8; }
+.course h3 { margin: .6rem 0 .3rem; }
+.course .meta { color: #64748b; font-size: .85rem; }
+.course a { display: inline-block; margin-top: .8rem; color: #2563eb; font-weight: 600; }
+.syllabus { margin-top: 1rem; }
+.syllabus li { padding: .6rem 0; border-bottom: 1px solid #f1f5f9; }
+.syllabus .dur { color: #94a3b8; font-size: .85rem; }

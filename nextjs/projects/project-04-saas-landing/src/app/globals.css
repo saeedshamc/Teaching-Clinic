@@ -1,0 +1,20 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, sans-serif; color: #0f172a; }
+.hero { text-align: center; padding: 6rem 1rem 4rem; background: linear-gradient(180deg, #eff6ff, #fff); }
+.hero h1 { font-size: 3rem; margin-bottom: 1rem; }
+.hero p { color: #64748b; font-size: 1.2rem; max-width: 600px; margin: 0 auto 2rem; }
+.section { max-width: 1000px; margin: 0 auto; padding: 4rem 1rem; }
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; }
+.feature { padding: 1.5rem; border: 1px solid #e2e8f0; border-radius: 12px; }
+.feature h3 { margin-bottom: .5rem; }
+.feature p { color: #64748b; }
+.pricing { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+.plan { border: 1px solid #e2e8f0; border-radius: 16px; padding: 2rem; text-align: center; }
+.plan.popular { border-color: #2563eb; box-shadow: 0 4px 20px rgba(37,99,235,.15); }
+.plan .price { font-size: 2.5rem; font-weight: 800; margin: 1rem 0; }
+.plan ul { list-style: none; margin: 1.5rem 0; color: #64748b; }
+.plan li { padding: .4rem 0; }
+.btn { display: inline-block; background: #2563eb; color: #fff; padding: .8rem 2rem; border-radius: 10px; text-decoration: none; font-weight: 600; }
+.waitlist { background: #0f172a; color: #fff; text-align: center; padding: 4rem 1rem; }
+.waitlist input { max-width: 400px; padding: .9rem 1.2rem; border: none; border-radius: 10px; font-size: 1rem; }
+.waitlist button { padding: .9rem 2rem; border: none; border-radius: 10px; background: #3b82f6; color: #fff; font-size: 1rem; cursor: pointer; margin-right: .5rem; }
