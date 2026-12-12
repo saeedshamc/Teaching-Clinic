@@ -67,7 +67,7 @@
 - [x] session-49 — رمز عبور
 - [x] session-50 — پارس لاگ
 - [x] session-51 — CSV و متن جداشده
-- [ ] session-52 — استخراج داده و پاک‌سازی متن
+- [x] session-52 — استخراج داده و پاک‌سازی متن
 
 ## فاز ۶ — کارایی، امنیت و پروژه‌های نهایی (۸ جلسه)
 
@@ -88,5 +88,5 @@
 | ۲ | ✅ کامل — گزارش: [`PHASE-2-REPORT.md`](PHASE-2-REPORT.md) |
 | ۳ | ✅ کامل — گزارش: [`PHASE-3-REPORT.md`](PHASE-3-REPORT.md) |
 | ۴ | ✅ کامل — گزارش: [`PHASE-4-REPORT.md`](PHASE-4-REPORT.md) |
-| ۵ | 🚧 در حال انجام — ۷ از ۸ |
+| ۵ | ✅ کامل — گزارش: [`PHASE-5-REPORT.md`](PHASE-5-REPORT.md) |
 | ۶ | ⬜ شروع نشده |
