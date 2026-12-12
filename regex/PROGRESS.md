@@ -75,7 +75,7 @@
 - [x] session-54 — backtracking فاجعه‌بار
 - [x] session-55 — ReDoS و دفاع
 - [x] session-56 — بهینه‌سازی
-- [ ] session-57 — اعتبارسنجی امن و RE2
+- [x] session-57 — اعتبارسنجی امن و RE2
 - [ ] session-58 — پروژهٔ نهایی: پارسر لاگ
 - [ ] session-59 — پروژهٔ نهایی: ابزار پاک‌سازی متن
 - [ ] session-60 — پروژهٔ نهایی: کتابخانهٔ الگو با تست
@@ -89,4 +89,4 @@
 | ۳ | ✅ کامل — گزارش: [`PHASE-3-REPORT.md`](PHASE-3-REPORT.md) |
 | ۴ | ✅ کامل — گزارش: [`PHASE-4-REPORT.md`](PHASE-4-REPORT.md) |
 | ۵ | ✅ کامل — گزارش: [`PHASE-5-REPORT.md`](PHASE-5-REPORT.md) |
-| ۶ | 🚧 در حال انجام — ۴ از ۸ |
+| ۶ | 🚧 در حال انجام — ۵ از ۸ |
