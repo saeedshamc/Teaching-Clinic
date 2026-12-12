@@ -36,20 +36,20 @@
 - [x] ۳۱ LINQ Query Syntax
 - [x] ۳۲ Comparer و Sorting
 
-## فاز ۳ — Exception، I/O و Async (۳۳–۴۵)
-- [ ] ۳۳ Exception مبانی
-- [ ] ۳۴ Exception سفارشی
-- [ ] ۳۵ File I/O
-- [ ] ۳۶ Stream و Binary I/O
-- [ ] ۳۷ JSON با System.Text.Json
-- [ ] ۳۸ XML و Serialization
-- [ ] ۳۹ Task و ThreadPool
-- [ ] ۴۰ async/await
-- [ ] ۴۱ الگوهای غلط async
-- [ ] ۴۲ Thread و Locking
-- [ ] ۴۳ Parallel و PLINQ
-- [ ] ۴۴ Channels
-- [ ] ۴۵ CancellationToken
+## فاز ۳ — Exception، I/O و Async (۳۳–۴۵) ✅
+- [x] ۳۳ Exception مبانی
+- [x] ۳۴ Exception سفارشی
+- [x] ۳۵ File I/O
+- [x] ۳۶ Stream و Binary I/O
+- [x] ۳۷ JSON با System.Text.Json
+- [x] ۳۸ XML و Serialization
+- [x] ۳۹ Task و ThreadPool
+- [x] ۴۰ async/await
+- [x] ۴۱ الگوهای غلط async
+- [x] ۴۲ Thread و Locking
+- [x] ۴۳ Parallel و PLINQ
+- [x] ۴۴ Channels
+- [x] ۴۵ CancellationToken
 
 ## فاز ۴ — C# مدرن، Legacy و Build (۴۶–۵۹)
 - [ ] ۴۶ Nullable Reference Types
