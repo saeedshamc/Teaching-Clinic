@@ -72,7 +72,7 @@
 ## فاز ۶ — کارایی، امنیت و پروژه‌های نهایی (۸ جلسه)
 
 - [x] session-53 — هزینهٔ backtracking
-- [ ] session-54 — backtracking فاجعه‌بار
+- [x] session-54 — backtracking فاجعه‌بار
 - [ ] session-55 — ReDoS و دفاع
 - [ ] session-56 — بهینه‌سازی
 - [ ] session-57 — اعتبارسنجی امن و RE2
@@ -89,4 +89,4 @@
 | ۳ | ✅ کامل — گزارش: [`PHASE-3-REPORT.md`](PHASE-3-REPORT.md) |
 | ۴ | ✅ کامل — گزارش: [`PHASE-4-REPORT.md`](PHASE-4-REPORT.md) |
 | ۵ | ✅ کامل — گزارش: [`PHASE-5-REPORT.md`](PHASE-5-REPORT.md) |
-| ۶ | 🚧 در حال انجام — ۱ از ۸ |
+| ۶ | 🚧 در حال انجام — ۲ از ۸ |
