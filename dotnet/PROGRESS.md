@@ -17,24 +17,24 @@
 - [x] ۱۴ Value Type در برابر Reference Type
 - [x] ۱۵ انواع متداول
 
-## فاز ۲ — شی‌گرایی و LINQ (۱۶–۳۲)
-- [ ] ۱۶ کلاس و آبجکت
-- [ ] ۱۷ Constructor و Property
-- [ ] ۱۸ Encapsulation
-- [ ] ۱۹ ارث‌بری
-- [ ] ۲۰ Polymorphism
-- [ ] ۲۱ Interface
-- [ ] ۲۲ Abstract و Sealed
-- [ ] ۲۳ Enum و Struct
-- [ ] ۲۴ Delegate و Event
-- [ ] ۲۵ نمای کلی شن‌ها
-- [ ] ۲۶ Dictionary/HashSet/Queue/Stack
-- [ ] ۲۷ Generics
-- [ ] ۲۸ IEnumerable و Iterator
-- [ ] ۲۹ LINQ مبانی
-- [ ] ۳۰ LINQ پیشرفته
-- [ ] ۳۱ LINQ Query Syntax
-- [ ] ۳۲ Comparer و Sorting
+## فاز ۲ — شی‌گرایی و LINQ (۱۶–۳۲) ✅
+- [x] ۱۶ کلاس و آبجکت
+- [x] ۱۷ Constructor و Property
+- [x] ۱۸ Encapsulation
+- [x] ۱۹ ارث‌بری
+- [x] ۲۰ Polymorphism
+- [x] ۲۱ Interface
+- [x] ۲۲ Abstract و Sealed
+- [x] ۲۳ Enum و Struct
+- [x] ۲۴ Delegate و Event
+- [x] ۲۵ نمای کلی کالکشن‌ها
+- [x] ۲۶ Dictionary/HashSet/Queue/Stack
+- [x] ۲۷ Generics
+- [x] ۲۸ IEnumerable و Iterator
+- [x] ۲۹ LINQ مبانی
+- [x] ۳۰ LINQ پیشرفته
+- [x] ۳۱ LINQ Query Syntax
+- [x] ۳۲ Comparer و Sorting
 
 ## فاز ۳ — Exception، I/O و Async (۳۳–۴۵)
 - [ ] ۳۳ Exception مبانی
