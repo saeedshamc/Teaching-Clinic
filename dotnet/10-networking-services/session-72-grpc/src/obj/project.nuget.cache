@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "mSHUyYUX35g=",
+  "success": true,
+  "projectFilePath": "D:\\Saeed\\GitHub\\Taching-Clinic\\dotnet\\10-networking-services\\session-72-grpc\\src\\App.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\shams\\.nuget\\packages\\google.protobuf\\3.28.1\\google.protobuf.3.28.1.nupkg.sha512",
+    "C:\\Users\\shams\\.nuget\\packages\\grpc.core.api\\2.66.0\\grpc.core.api.2.66.0.nupkg.sha512",
+    "C:\\Users\\shams\\.nuget\\packages\\grpc.net.client\\2.66.0\\grpc.net.client.2.66.0.nupkg.sha512",
+    "C:\\Users\\shams\\.nuget\\packages\\grpc.net.common\\2.66.0\\grpc.net.common.2.66.0.nupkg.sha512",
+    "C:\\Users\\shams\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\6.0.0\\microsoft.extensions.logging.abstractions.6.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -67,21 +67,21 @@
 - [x] ۵۸ Solution/Project و MSBuild
 - [x] ۵۹ NuGet و انتشار پکیج
 
-## فاز ۵ — دسترسی به داده و شبکه (۶۰–۷۳)
-- [ ] ۶۰ ADO.NET مدرن
-- [ ] ۶۱ Dapper
-- [ ] ۶۲ EF Core: Setup و Model
-- [ ] ۶۳ EF Core: Migration
-- [ ] ۶۴ EF Core: روابط
-- [ ] ۶۵ EF Core: کوئری
-- [ ] ۶۶ EF Core: Performance
-- [ ] ۶۷ SQL Server
-- [ ] ۶۸ SQLite
-- [ ] ۶۹ Repository با EF Core
-- [ ] ۷۰ HttpClient
-- [ ] ۷۱ Socket (TCP/UDP)
-- [ ] ۷۲ gRPC
-- [ ] ۷۳ Background Service و Worker
+## فاز ۵ — دسترسی به داده و شبکه (۶۰–۷۳) ✅
+- [x] ۶۰ ADO.NET مدرن
+- [x] ۶۱ Dapper
+- [x] ۶۲ EF Core: Setup و Model
+- [x] ۶۳ EF Core: Migration
+- [x] ۶۴ EF Core: روابط
+- [x] ۶۵ EF Core: کوئری
+- [x] ۶۶ EF Core: Performance
+- [x] ۶۷ SQL Server
+- [x] ۶۸ SQLite
+- [x] ۶۹ Repository با EF Core
+- [x] ۷۰ HttpClient
+- [x] ۷۱ Socket (TCP/UDP)
+- [x] ۷۲ gRPC
+- [x] ۷۳ Background Service و Worker
 
 ## فاز ۶ — دسکتاپ (۷۴–۹۰)
 ### WinForms (۷۴–۷۹)
