@@ -1,0 +1,20 @@
+// پاسخ پروژهٔ جلسه ۵۶ — Migration Assessment
+Console.WriteLine("=== Migration Assessment: Legacy ERP System ===");
+Console.WriteLine("Current: .NET Framework 4.8, WebForms, WCF, SQL Server");
+Console.WriteLine("");
+Console.WriteLine("Tech Stack Analysis:");
+Console.WriteLine("- WebForms → ASP.NET Core MVC (HIGH effort)");
+Console.WriteLine("- WCF services → gRPC or Web API (MEDIUM)");
+Console.WriteLine("- ADO.NET → EF Core (MEDIUM)");
+Console.WriteLine("- BinaryFormatter → System.Text.Json (LOW)");
+Console.WriteLine("- ArrayList → List<T> (LOW)");
+Console.WriteLine("");
+Console.WriteLine("Migration Path:");
+Console.WriteLine("1. Create .NET 8 class library for shared logic");
+Console.WriteLine("2. Port WCF → gRPC services first (backend)");
+Console.WriteLine("3. Port WebForms → Razor Pages (frontend)");
+Console.WriteLine("4. Replace ADO.NET → EF Core");
+Console.WriteLine("5. Update serialization");
+Console.WriteLine("6. Test integration points");
+Console.WriteLine("");
+Console.WriteLine("Estimated effort: 3-6 months for medium app");

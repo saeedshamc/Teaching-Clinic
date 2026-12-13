@@ -51,21 +51,21 @@
 - [x] ۴۴ Channels
 - [x] ۴۵ CancellationToken
 
-## فاز ۴ — C# مدرن، Legacy و Build (۴۶–۵۹)
-- [ ] ۴۶ Nullable Reference Types
-- [ ] ۴۷ Record و init
-- [ ] ۴۸ Pattern Matching
-- [ ] ۴۹ Top-level statements و File-scoped namespace
-- [ ] ۵۰ Primary Constructors و Collection Expressions
-- [ ] ۵۱ Span/Memory
-- [ ] ۵۲ نمای کلی .NET Framework
-- [ ] ۵۳ کالکشن‌های قدیمی
-- [ ] ۵۴ ADO.NET قدیمی
-- [ ] ۵۵ WebForms/WCF/ASMX/Remoting
-- [ ] ۵۶ مهاجرت به .NET مدرن
-- [ ] ۵۷ dotnet CLI
-- [ ] ۵۸ Solution/Project و MSBuild
-- [ ] ۵۹ NuGet و انتشار پکیج
+## فاز ۴ — C# مدرن، Legacy و Build (۴۶–۵۹) ✅
+- [x] ۴۶ Nullable Reference Types
+- [x] ۴۷ Record و init
+- [x] ۴۸ Pattern Matching
+- [x] ۴۹ Top-level statements و File-scoped namespace
+- [x] ۵۰ Primary Constructors و Collection Expressions
+- [x] ۵۱ Span/Memory
+- [x] ۵۲ نمای کلی .NET Framework
+- [x] ۵۳ کالکشن‌های قدیمی
+- [x] ۵۴ ADO.NET قدیمی
+- [x] ۵۵ WebForms/WCF/ASMX/Remoting
+- [x] ۵۶ مهاجرت به .NET مدرن
+- [x] ۵۷ dotnet CLI
+- [x] ۵۸ Solution/Project و MSBuild
+- [x] ۵۹ NuGet و انتشار پکیج
 
 ## فاز ۵ — دسترسی به داده و شبکه (۶۰–۷۳)
 - [ ] ۶۰ ADO.NET مدرن
