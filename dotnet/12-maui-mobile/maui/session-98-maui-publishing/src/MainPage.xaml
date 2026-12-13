@@ -1,0 +1,30 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Session98.MainPage"
+             Title="Publishing">
+    <VerticalStackLayout Padding="20" Spacing="15">
+        <Label Text="MAUI Publishing Guide" FontSize="24" FontAttributes="Bold" HorizontalOptions="Center"/>
+        <Border BackgroundColor="#E3F2FD" Padding="15">
+            <VerticalStackLayout Spacing="8">
+                <Label Text="Android (Google Play)" FontAttributes="Bold"/>
+                <Label Text="dotnet publish -f net10.0-android -c Release" FontFamily="Courier" FontSize="12"/>
+                <Label Text="Creates .aab (Android App Bundle)" FontSize="12" TextColor="Gray"/>
+            </VerticalStackLayout>
+        </Border>
+        <Border BackgroundColor="#FFF3E0" Padding="15">
+            <VerticalStackLayout Spacing="8">
+                <Label Text="iOS (App Store)" FontAttributes="Bold"/>
+                <Label Text="dotnet publish -f net10.0-ios -c Release" FontFamily="Courier" FontSize="12"/>
+                <Label Text="Requires Mac + Apple Developer account" FontSize="12" TextColor="Gray"/>
+            </VerticalStackLayout>
+        </Border>
+        <Border BackgroundColor="#E8F5E9" Padding="15">
+            <VerticalStackLayout Spacing="8">
+                <Label Text="Windows (MSIX)" FontAttributes="Bold"/>
+                <Label Text="dotnet publish -f net10.0-windows... -c Release" FontFamily="Courier" FontSize="12"/>
+                <Label Text="Creates .msix package" FontSize="12" TextColor="Gray"/>
+            </VerticalStackLayout>
+        </Border>
+        <Label Text="{Binding VersionInfo}" FontSize="12" HorizontalOptions="Center"/>
+    </VerticalStackLayout>
+</ContentPage>

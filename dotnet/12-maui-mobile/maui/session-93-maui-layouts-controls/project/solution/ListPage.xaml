@@ -1,0 +1,18 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ControlsApp.ListPage" Title="List">
+    <VerticalStackLayout Padding="15" Spacing="10">
+        <Label Text="Items" FontSize="24" FontAttributes="Bold"/>
+        <Entry x:Name="txtItem" Placeholder="Add item"/>
+        <Button Text="Add" Clicked="OnAdd"/>
+        <CollectionView ItemsSource="{Binding Items}">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Border Padding="10" Margin="0,2" BackgroundColor="#F5F5F5">
+                        <Label Text="{Binding}"/>
+                    </Border>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </VerticalStackLayout>
+</ContentPage>

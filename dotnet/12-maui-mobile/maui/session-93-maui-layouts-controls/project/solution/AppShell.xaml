@@ -1,0 +1,10 @@
+<Shell xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+       xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+       xmlns:local="clr-namespace:ControlsApp"
+       x:Class="ControlsApp.AppShell"
+       Title="ControlsApp">
+    <TabBar>
+        <ShellContent Title="Form" Route="FormPage" ContentTemplate="{DataTemplate local:FormPage}"/>
+        <ShellContent Title="List" Route="ListPage" ContentTemplate="{DataTemplate local:ListPage}"/>
+    </TabBar>
+</Shell>

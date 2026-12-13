@@ -1,0 +1,27 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ControlsApp.FormPage" Title="Form">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="12">
+            <Label Text="Contact Form" FontSize="24" FontAttributes="Bold"/>
+            <Label Text="Name" FontAttributes="Bold"/>
+            <Entry x:Name="txtName" Placeholder="Your name"/>
+            <Label Text="Email" FontAttributes="Bold"/>
+            <Entry x:Name="txtEmail" Placeholder="email@example.com" Keyboard="Email"/>
+            <Label Text="Category" FontAttributes="Bold"/>
+            <Picker x:Name="pickerCat">
+                <Picker.Items>
+                    <x:String>General</x:String>
+                    <x:String>Support</x:String>
+                    <x:String>Sales</x:String>
+                </Picker.Items>
+            </Picker>
+            <Label Text="Priority" FontAttributes="Bold"/>
+            <Slider x:Name="sliderPriority" Minimum="1" Maximum="5" Value="3"/>
+            <Label x:Name="lblPriority" Text="Priority: 3"/>
+            <CheckBox x:Name="chkAgree" Content="I agree to terms"/>
+            <Button Text="Submit" Clicked="OnSubmit"/>
+            <Label x:Name="lblResult" TextColor="Green"/>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

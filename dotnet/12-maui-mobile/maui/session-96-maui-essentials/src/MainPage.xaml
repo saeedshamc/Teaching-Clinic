@@ -1,0 +1,19 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Session96.MainPage"
+             Title="MAUI Essentials">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="12">
+            <Label Text="MAUI Essentials" FontSize="28" FontAttributes="Bold" HorizontalOptions="Center"/>
+            <Label Text="{Binding DeviceText}" FontSize="14"/>
+            <Label Text="{Binding BatteryText}" FontSize="14"/>
+            <Label Text="{Binding NetworkText}" FontSize="14"/>
+            <Button Text="Get Location" Clicked="OnLocation"/>
+            <Label x:Name="lblLocation" Text="Location: -" FontSize="14"/>
+            <Button Text="Open Browser" Clicked="OnBrowser"/>
+            <Button Text="Share Text" Clicked="OnShare"/>
+            <Button Text="Check Connectivity" Clicked="OnConnectivity"/>
+            <Label x:Name="lblStatus" TextColor="Green"/>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

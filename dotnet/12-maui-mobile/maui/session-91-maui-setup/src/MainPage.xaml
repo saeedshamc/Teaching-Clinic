@@ -1,0 +1,22 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Session91.MainPage"
+             Title="MAUI Hello">
+
+    <VerticalStackLayout Padding="30" Spacing="20">
+        <Label
+            Text="Hello .NET MAUI!"
+            FontSize="32"
+            HorizontalOptions="Center" />
+        <Label
+            x:Name="lblInfo"
+            Text="Loading..."
+            FontSize="16"
+            HorizontalOptions="Center" />
+        <Button
+            Text="Get Device Info"
+            Clicked="OnGetInfoClicked"
+            HorizontalOptions="Center" />
+    </VerticalStackLayout>
+
+</ContentPage>

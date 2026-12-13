@@ -1,0 +1,14 @@
+@page "/counter"
+@rendermode InteractiveServer
+@inject CounterState CounterState
+@implements IDisposable
+<PageTitle>Counter</PageTitle>
+<h1>Counter with State</h1>
+<p>Count: @CounterState.Count</p>
+<button class="btn btn-primary" @onclick="CounterState.Increment">+1</button>
+<button class="btn btn-secondary" @onclick="CounterState.Reset">Reset</button>
+@code {
+    protected override void OnInitialized()
+        => CounterState.OnChange += StateHasChanged;
+    public void Dispose() => CounterState.OnChange -= StateHasChanged;
+}

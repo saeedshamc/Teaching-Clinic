@@ -1,0 +1,7 @@
+<Shell xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+       xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+       xmlns:local="clr-namespace:Session95"
+       x:Class="Session95.AppShell"
+       Title="Session95">
+    <ShellContent Title="Products" ContentTemplate="{DataTemplate local:ProductsPage}" Route="ProductsPage"/>
+</Shell>

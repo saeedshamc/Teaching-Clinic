@@ -1,0 +1,10 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ShopNav.HomePage" Title="Home">
+    <VerticalStackLayout Padding="20" Spacing="15">
+        <Label Text="Welcome to Shop" FontSize="32" FontAttributes="Bold" HorizontalOptions="Center"/>
+        <Label Text="Browse products and manage your cart" HorizontalOptions="Center"/>
+        <Button Text="Browse Products" Clicked="OnProducts"/>
+        <Button Text="My Orders" Clicked="OnOrders"/>
+    </VerticalStackLayout>
+</ContentPage>

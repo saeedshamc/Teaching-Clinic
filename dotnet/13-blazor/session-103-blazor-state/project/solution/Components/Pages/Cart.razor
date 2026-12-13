@@ -1,0 +1,35 @@
+@page "/cart"
+@rendermode InteractiveServer
+@inject CartState CartState
+@implements IDisposable
+<PageTitle>Cart</PageTitle>
+<h1>Shopping Cart</h1>
+@if (CartState.Items.Count == 0)
+{
+    <p>Cart is empty.</p>
+}
+else
+{
+    <table class="table">
+        <thead><tr><th>Item</th><th>Price</th><th>Qty</th><th>Total</th><th></th></tr></thead>
+        <tbody>
+            @foreach (var item in CartState.Items)
+            {
+                <tr>
+                    <td>@item.Name</td>
+                    <td>@item.Price.ToString("C")</td>
+                    <td>@item.Quantity</td>
+                    <td>@((item.Price * item.Quantity).ToString("C"))</td>
+                    <td><button class="btn btn-danger" @onclick="() => CartState.RemoveItem(item.Name)">Remove</button></td>
+                </tr>
+            }
+        </tbody>
+    </table>
+    <p><strong>Total: @CartState.Total.ToString("C")</strong></p>
+    <button class="btn btn-primary" @onclick="CartState.Clear">Clear Cart</button>
+}
+@code {
+    protected override void OnInitialized()
+        => CartState.OnChange += StateHasChanged;
+    public void Dispose() => CartState.OnChange -= StateHasChanged;
+}

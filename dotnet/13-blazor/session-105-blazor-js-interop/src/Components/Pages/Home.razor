@@ -1,0 +1,125 @@
+@page "/"
+@rendermode InteractiveServer
+@inject IJSRuntime JS
+@implements IAsyncDisposable
+<PageTitle>JS Interop</PageTitle>
+<h1>JavaScript Interop Demo</h1>
+
+<Card Title="Browser Info">
+    <p>User Agent: @userAgent</p>
+    <p>Screen: @screenWidth x @screenHeight</p>
+    <button class="btn btn-primary" @onclick="LoadBrowserInfo">Load Info</button>
+</Card>
+
+<Card Title="LocalStorage">
+    <div class="form-group">
+        <label>Key:</label>
+        <InputText @bind-Value="storageKey" class="form-control" placeholder="myKey" />
+    </div>
+    <div class="form-group">
+        <label>Value:</label>
+        <InputText @bind-Value="storageValue" class="form-control" placeholder="myValue" />
+    </div>
+    <button class="btn btn-primary" @onclick="SaveToStorage">Save</button>
+    <button class="btn btn-secondary" @onclick="LoadFromStorage">Load</button>
+    <button class="btn btn-danger" @onclick="ClearStorage">Clear</button>
+    <p>Stored: @storedValue</p>
+</Card>
+
+<Card Title="Actions">
+    <button class="btn btn-primary" @onclick="ShowAlert">Alert</button>
+    <button class="btn btn-primary" @onclick="ShowConfirm">Confirm</button>
+    <button class="btn btn-primary" @onclick="CopyText">Copy Text</button>
+    <button class="btn btn-primary" @onclick="PlaySound">Play Sound</button>
+    <button class="btn btn-primary" @onclick="Vibrate">Vibrate</button>
+    <button class="btn btn-primary" @onclick="ToggleFullscreen">Fullscreen</button>
+    <button class="btn btn-primary" @onclick="GetLocation">Get Location</button>
+    <p>@statusMessage</p>
+</Card>
+
+@code {
+    private string userAgent = "";
+    private int screenWidth, screenHeight;
+    private string storageKey = "";
+    private string storageValue = "";
+    private string storedValue = "";
+    private string statusMessage = "";
+    private DotNetObjectReference<Home>? objRef;
+
+    protected override async Task OnAfterRenderAsync(bool firstRender)
+    {
+        if (firstRender)
+        {
+            await JS.InvokeVoidAsync("blazorApp.scrollToTop");
+        }
+    }
+
+    private async Task LoadBrowserInfo()
+    {
+        userAgent = await JS.InvokeAsync<string>("blazorApp.getUserAgent");
+        var size = await JS.InvokeAsync<ScreenSize>("blazorApp.getScreenSize");
+        screenWidth = size.Width;
+        screenHeight = size.Height;
+        StateHasChanged();
+    }
+
+    private async Task SaveToStorage()
+    {
+        await JS.InvokeVoidAsync("blazorApp.setLocalStorage", storageKey, storageValue);
+        statusMessage = $"Saved {storageKey}={storageValue}";
+    }
+
+    private async Task LoadFromStorage()
+    {
+        storedValue = await JS.InvokeAsync<string?>("blazorApp.getLocalStorage", storageKey) ?? "(null)";
+    }
+
+    private async Task ClearStorage()
+    {
+        await JS.InvokeVoidAsync("blazorApp.removeLocalStorage", storageKey);
+        storedValue = "";
+    }
+
+    private async Task ShowAlert()
+        => await JS.InvokeVoidAsync("blazorApp.showAlert", "Hello from Blazor!");
+
+    private async Task ShowConfirm()
+    {
+        var result = await JS.InvokeAsync<bool>("blazorApp.showConfirm", "Are you sure?");
+        statusMessage = result ? "Confirmed!" : "Cancelled.";
+    }
+
+    private async Task CopyText()
+    {
+        await JS.InvokeVoidAsync("blazorApp.copyToClipboard", "Text copied from Blazor!");
+        statusMessage = "Copied to clipboard!";
+    }
+
+    private async Task PlaySound()
+        => await JS.InvokeVoidAsync("blazorApp.playSound", 440, 300);
+
+    private async Task Vibrate()
+        => await JS.InvokeVoidAsync("blazorApp.vibrate", new[] { 100, 50, 100 });
+
+    private async Task ToggleFullscreen()
+        => await JS.InvokeVoidAsync("blazorApp.fullscreen");
+
+    private async Task GetLocation()
+    {
+        try
+        {
+            var loc = await JS.InvokeAsync<GeoLocation>("blazorApp.getGeoLocation");
+            statusMessage = $"Location: {loc.Lat:F4}, {loc.Lng:F4}";
+        }
+        catch (Exception ex) { statusMessage = $"Error: {ex.Message}"; }
+    }
+
+    public async ValueTask DisposeAsync()
+    {
+        if (objRef != null)
+            await JS.InvokeVoidAsync("blazorApp.dispose");
+    }
+
+    public class ScreenSize { public int Width { get; set; } public int Height { get; set; } }
+    public class GeoLocation { public double Lat { get; set; } public double Lng { get; set; } }
+}

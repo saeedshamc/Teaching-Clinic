@@ -1,0 +1,19 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Session94.ProductsPage" Title="Products">
+    <VerticalStackLayout Padding="20" Spacing="10">
+        <Label Text="Products" FontSize="24" FontAttributes="Bold"/>
+        <CollectionView ItemsSource="{Binding Products}" SelectionMode="Single" SelectionChanged="OnSelect">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Border Padding="12" Margin="0,3" BackgroundColor="#F0F0F0">
+                        <VerticalStackLayout>
+                            <Label Text="{Binding Name}" FontAttributes="Bold"/>
+                            <Label Text="{Binding Price, StringFormat='${0:F2}'}" TextColor="Green"/>
+                        </VerticalStackLayout>
+                    </Border>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </VerticalStackLayout>
+</ContentPage>

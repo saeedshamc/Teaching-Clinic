@@ -1,0 +1,53 @@
+@page "/"
+@attribute [Authorize]
+@inject AuthenticationStateProvider AuthStateProvider
+@inject NavigationManager Nav
+<PageTitle>Blazor Auth</PageTitle>
+<h1>Authentication Demo</h1>
+
+@if (user != null)
+{
+    <Card Title="Logged In">
+        <p>Welcome, <strong>@user.Identity?.Name</strong>!</p>
+        <p>Email: @user.FindFirst(ClaimTypes.Email)?.Value</p>
+        <button class="btn btn-danger" @onclick="Logout">Logout</button>
+    </Card>
+
+    <Card Title="Protected Data">
+        <p>This content is only visible to authenticated users.</p>
+        <ul>
+            <li>Dashboard access</li>
+            <li>Admin panel</li>
+            <li>User settings</li>
+        </ul>
+    </Card>
+}
+else
+{
+    <Card Title="Login">
+        <p>Please log in to continue.</p>
+        <button class="btn btn-primary" @onclick="Login">Login</button>
+    </Card>
+}
+
+@code {
+    private ClaimsPrincipal? user;
+
+    protected override async Task OnInitializedAsync()
+    {
+        var authState = await AuthStateProvider.GetAuthenticationStateAsync();
+        user = authState.User;
+    }
+
+    private void Login()
+    {
+        // In real app: redirect to login page or show login form
+        Nav.NavigateTo("/login");
+    }
+
+    private async Task Logout()
+    {
+        // In real app: call logout endpoint
+        Nav.NavigateTo("/", forceLoad: true);
+    }
+}

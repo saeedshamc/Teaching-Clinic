@@ -1,0 +1,17 @@
+<Shell xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+       xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+       xmlns:local="clr-namespace:ShopNav"
+       x:Class="ShopNav.AppShell"
+       Title="ShopNav">
+    <TabBar>
+        <ShellContent Title="Home" Route="HomePage" ContentTemplate="{DataTemplate local:HomePage}"/>
+        <ShellContent Title="Cart" Route="CartPage" ContentTemplate="{DataTemplate local:CartPage}"/>
+    </TabBar>
+    <Shell.FlyoutItemList>
+        <FlyoutItem Title="Home" Route="HomePage"><ShellContent ContentTemplate="{DataTemplate local:HomePage}"/></FlyoutItem>
+        <FlyoutItem Title="Products" Route="ProductsPage"><ShellContent ContentTemplate="{DataTemplate local:ProductsPage}"/></FlyoutItem>
+        <FlyoutItem Title="Orders" Route="OrdersPage"><ShellContent ContentTemplate="{DataTemplate local:OrdersPage}"/></FlyoutItem>
+        <FlyoutItem Title="Cart" Route="CartPage"><ShellContent ContentTemplate="{DataTemplate local:CartPage}"/></FlyoutItem>
+        <FlyoutItem Title="Profile" Route="ProfilePage"><ShellContent ContentTemplate="{DataTemplate local:ProfilePage}"/></FlyoutItem>
+    </Shell.FlyoutItemList>
+</Shell>

@@ -1,0 +1,11 @@
+@page "/"
+<PageTitle>Components Demo</PageTitle>
+<h1>Component Parameters Demo</h1>
+<CounterWidget InitialCount="5" Step="2" Title="My Counter" OnCountChanged="HandleCountChanged" />
+<CounterWidget InitialCount="0" Step="1" Title="Second Counter" />
+<p>Last count from first widget: @lastCount</p>
+
+@code {
+    private int lastCount;
+    private void HandleCountChanged(int count) => lastCount = count;
+}

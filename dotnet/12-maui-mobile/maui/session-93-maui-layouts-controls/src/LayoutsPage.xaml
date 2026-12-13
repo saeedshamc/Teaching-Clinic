@@ -1,0 +1,35 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Session93.LayoutsPage"
+             Title="Layouts">
+    <ScrollView>
+        <VerticalStackLayout Padding="15" Spacing="12">
+            <Label Text="VerticalStackLayout" FontAttributes="Bold" FontSize="18"/>
+            <Border BackgroundColor="#E3F2FD" Stroke="#2196F3" StrokeThickness="1" Padding="10">
+                <VerticalStackLayout Spacing="5">
+                    <Label Text="Item 1"/>
+                    <Label Text="Item 2"/>
+                    <Label Text="Item 3"/>
+                </VerticalStackLayout>
+            </Border>
+            <Label Text="Grid" FontAttributes="Bold" FontSize="18"/>
+            <Grid HeightRequest="120">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <Border Grid.Column="0" BackgroundColor="#FFCDD2" Margin="2"><Label Text="Left" HorizontalOptions="Center" VerticalOptions="Center"/></Border>
+                <Border Grid.Column="1" BackgroundColor="#C8E6C9" Margin="2"><Label Text="Right" HorizontalOptions="Center" VerticalOptions="Center"/></Border>
+            </Grid>
+            <Label Text="AbsoluteLayout" FontAttributes="Bold" FontSize="18"/>
+            <Border BackgroundColor="#FFF9C4" HeightRequest="100">
+                <AbsoluteLayout>
+                    <BoxView Color="Red" WidthRequest="40" HeightRequest="40"
+                             AbsoluteLayout.LayoutBounds="10,10,40,40"/>
+                    <BoxView Color="Blue" WidthRequest="40" HeightRequest="40"
+                             AbsoluteLayout.LayoutBounds="60,40,40,40"/>
+                </AbsoluteLayout>
+            </Border>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

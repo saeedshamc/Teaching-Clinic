@@ -1,0 +1,16 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="NavApp.TasksPage" Title="Tasks">
+    <VerticalStackLayout Padding="20" Spacing="10">
+        <Label Text="Tasks" FontSize="24" FontAttributes="Bold"/>
+        <Entry Placeholder="New task" x:Name="txtTask"/>
+        <Button Text="Add" Clicked="OnAdd"/>
+        <CollectionView ItemsSource="{Binding Tasks}">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Label Text="{Binding Title}" Padding="5"/>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </VerticalStackLayout>
+</ContentPage>

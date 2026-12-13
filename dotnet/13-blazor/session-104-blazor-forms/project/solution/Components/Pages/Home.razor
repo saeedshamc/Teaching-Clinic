@@ -1,0 +1,101 @@
+@page "/"
+@rendermode InteractiveServer
+<PageTitle>Forms & Validation</PageTitle>
+<h1>Contact Form</h1>
+
+<EditForm Model="model" OnValidSubmit="HandleSubmit" FormName="contact">
+    <DataAnnotationsValidator />
+    <ValidationSummary />
+
+    <div class="form-group">
+        <label>Name:</label>
+        <InputText @bind-Value="model.Name" class="form-control" />
+        <ValidationMessage For="() => model.Name" />
+    </div>
+
+    <div class="form-group">
+        <label>Email:</label>
+        <InputText @bind-Value="model.Email" class="form-control" />
+        <ValidationMessage For="() => model.Email" />
+    </div>
+
+    <div class="form-group">
+        <label>Age:</label>
+        <InputNumber @bind-Value="model.Age" class="form-control" />
+        <ValidationMessage For="() => model.Age" />
+    </div>
+
+    <div class="form-group">
+        <label>Category:</label>
+        <InputSelect @bind-Value="model.Category" class="form-control">
+            <option value="">Select...</option>
+            <option value="support">Support</option>
+            <option value="sales">Sales</option>
+            <option value="feedback">Feedback</option>
+        </InputSelect>
+        <ValidationMessage For="() => model.Category" />
+    </div>
+
+    <div class="form-group">
+        <label>Message:</label>
+        <InputTextArea @bind-Value="model.Message" class="form-control" rows="4" />
+        <ValidationMessage For="() => model.Message" />
+    </div>
+
+    <div class="form-group">
+        <InputCheckbox @bind-Value="model.AgreeToTerms" />
+        <label>I agree to terms</label>
+        <ValidationMessage For="() => model.AgreeToTerms" />
+    </div>
+
+    <button type="submit" class="btn btn-primary">Submit</button>
+    <button type="button" class="btn btn-secondary" @onclick="Reset">Reset</button>
+</EditForm>
+
+@if (submitted)
+{
+    <div class="alert alert-success" style="margin-top: 20px;">
+        Form submitted successfully! Name: @model.Name, Email: @model.Email
+    </div>
+}
+
+@code {
+    private ContactModel model = new();
+    private bool submitted;
+
+    private void HandleSubmit()
+    {
+        submitted = true;
+        // Save to database, send email, etc.
+    }
+
+    private void Reset()
+    {
+        model = new ContactModel();
+        submitted = false;
+    }
+
+    public class ContactModel
+    {
+        [Required(ErrorMessage = "Name is required")]
+        [StringLength(50, MinimumLength = 2)]
+        public string Name { get; set; } = "";
+
+        [Required(ErrorMessage = "Email is required")]
+        [EmailAddress(ErrorMessage = "Invalid email")]
+        public string Email { get; set; } = "";
+
+        [Range(18, 120, ErrorMessage = "Age must be 18-120")]
+        public int Age { get; set; }
+
+        [Required(ErrorMessage = "Category is required")]
+        public string Category { get; set; } = "";
+
+        [Required]
+        [StringLength(500)]
+        public string Message { get; set; } = "";
+
+        [Range(typeof(bool), "true", "true", ErrorMessage = "You must agree to terms")]
+        public bool AgreeToTerms { get; set; }
+    }
+}

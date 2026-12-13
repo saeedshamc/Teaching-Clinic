@@ -1,0 +1,54 @@
+@page "/profile"
+@rendermode InteractiveServer
+<PageTitle>Profile</PageTitle>
+<h1>Edit Profile</h1>
+
+<EditForm Model="profile" OnValidSubmit="HandleSubmit" FormName="profile">
+    <DataAnnotationsValidator />
+    <ValidationSummary />
+
+    <div class="form-group">
+        <label>Username:</label>
+        <InputText @bind-Value="profile.Username" class="form-control" />
+        <ValidationMessage For="() => profile.Username" />
+    </div>
+
+    <div class="form-group">
+        <label>Bio:</label>
+        <InputTextArea @bind-Value="profile.Bio" class="form-control" rows="3" />
+        <ValidationMessage For="() => profile.Bio" />
+    </div>
+
+    <div class="form-group">
+        <label>Website:</label>
+        <InputText @bind-Value="profile.Website" class="form-control" placeholder="https://..." />
+        <ValidationMessage For="() => profile.Website" />
+    </div>
+
+    <button type="submit" class="btn btn-primary">Save Profile</button>
+</EditForm>
+
+@if (saved)
+{
+    <div class="alert alert-success" style="margin-top: 15px;">Profile saved!</div>
+}
+
+@code {
+    private ProfileModel profile = new();
+    private bool saved;
+
+    private void HandleSubmit() { saved = true; }
+
+    public class ProfileModel
+    {
+        [Required]
+        [RegularExpression(@"^[a-zA-Z0-9_]{3,20}$", ErrorMessage = "Username: 3-20 chars, letters/numbers/underscore")]
+        public string Username { get; set; } = "";
+
+        [StringLength(200)]
+        public string? Bio { get; set; }
+
+        [Url(ErrorMessage = "Invalid URL")]
+        public string? Website { get; set; }
+    }
+}

@@ -1,0 +1,10 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Session94.ProductDetailPage" Title="Product Detail">
+    <VerticalStackLayout Padding="20" Spacing="12">
+        <Label x:Name="lblName" FontSize="24" FontAttributes="Bold"/>
+        <Label x:Name="lblPrice" FontSize="18" TextColor="Green"/>
+        <Label x:Name="lblId" FontSize="14" TextColor="Gray"/>
+        <Button Text="Back" Clicked="OnBack"/>
+    </VerticalStackLayout>
+</ContentPage>

@@ -1,0 +1,11 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Session94.HomePage" Title="Home">
+    <VerticalStackLayout Padding="20" Spacing="12">
+        <Label Text="Navigation Demo" FontSize="28" FontAttributes="Bold" HorizontalOptions="Center"/>
+        <Button Text="Products" Clicked="OnProducts"/>
+        <Button Text="Orders" Clicked="OnOrders"/>
+        <Button Text="Profile" Clicked="OnProfile"/>
+        <Button Text="Settings" Clicked="OnSettings"/>
+    </VerticalStackLayout>
+</ContentPage>

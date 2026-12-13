@@ -1,0 +1,47 @@
+<Shell xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+       xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+       xmlns:local="clr-namespace:Session92"
+       x:Class="Session92.AppShell"
+       Title="Session92"
+       FlyoutBehavior="Flyout">
+
+    <Shell.FlyoutHeader>
+        <Grid HeightRequest="80" BackgroundColor="#512BD4">
+            <Label Text="My App Menu"
+                   TextColor="White"
+                   FontSize="20"
+                   FontAttributes="Bold"
+                   VerticalOptions="Center"
+                   HorizontalOptions="Center" />
+        </Grid>
+    </Shell.FlyoutHeader>
+
+    <TabBar>
+        <ShellContent
+            Title="Home"
+            ContentTemplate="{DataTemplate local:HomePage}"
+            Route="HomePage">
+            <ShellContent.Icon>
+                <FontImageSource Glyph="&#xf015;" FontFamily="FontAwesome" Size="20"/>
+            </ShellContent.Icon>
+        </ShellContent>
+        <ShellContent
+            Title="Settings"
+            ContentTemplate="{DataTemplate local:SettingsPage}"
+            Route="SettingsPage">
+            <ShellContent.Icon>
+                <FontImageSource Glyph="&#xf013;" FontFamily="FontAwesome" Size="20"/>
+            </ShellContent.Icon>
+        </ShellContent>
+    </TabBar>
+
+    <Shell.FlyoutItemList>
+        <FlyoutItem Title="Home" Route="HomePage">
+            <ShellContent ContentTemplate="{DataTemplate local:HomePage}" />
+        </FlyoutItem>
+        <FlyoutItem Title="Settings" Route="SettingsPage">
+            <ShellContent ContentTemplate="{DataTemplate local:SettingsPage}" />
+        </FlyoutItem>
+    </Shell.FlyoutItemList>
+
+</Shell>

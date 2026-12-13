@@ -1,0 +1,17 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CustomControlsApp.MainPage"
+             Title="Handlers &amp; Effects">
+    <VerticalStackLayout Padding="20" Spacing="15">
+        <Label Text="MAUI Handlers &amp; Effects" FontSize="24" FontAttributes="Bold" HorizontalOptions="Center"/>
+        <Label Text="Handlers = control mapping to native views&#x0a;Effects = attach platform behaviors" FontSize="14" HorizontalOptions="Center"/>
+        <Border BackgroundColor="#E8F5E9" Stroke="#4CAF50" StrokeThickness="2" Padding="15">
+            <VerticalStackLayout>
+                <Label Text="Custom Border Handler Example" FontAttributes="Bold"/>
+                <Label Text="This border uses a custom handler that adds a shadow on Android/iOS" FontSize="12"/>
+            </VerticalStackLayout>
+        </Border>
+        <Button Text="Test Shadow Effect" Clicked="OnShadow"/>
+        <Label x:Name="lblResult" HorizontalOptions="Center"/>
+    </VerticalStackLayout>
+</ContentPage>

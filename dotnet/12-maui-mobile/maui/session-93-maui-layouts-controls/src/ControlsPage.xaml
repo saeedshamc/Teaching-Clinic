@@ -1,0 +1,35 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Session93.ControlsPage"
+             Title="Controls">
+    <ScrollView>
+        <VerticalStackLayout Padding="15" Spacing="12">
+            <Label Text="Entry" FontAttributes="Bold"/>
+            <Entry Placeholder="Type here" x:Name="txtInput"/>
+            <Label Text="Editor" FontAttributes="Bold"/>
+            <Editor Placeholder="Multi-line text" HeightRequest="80"/>
+            <Label Text="Picker" FontAttributes="Bold"/>
+            <Picker x:Name="picker" SelectedIndexChanged="OnPickerChanged">
+                <Picker.Items>
+                    <x:String>Option A</x:String>
+                    <x:String>Option B</x:String>
+                    <x:String>Option C</x:String>
+                </Picker.Items>
+            </Picker>
+            <Label Text="Slider" FontAttributes="Bold"/>
+            <Slider Minimum="0" Maximum="100" ValueChanged="OnSliderChanged"/>
+            <Label x:Name="lblSlider" Text="Value: 50"/>
+            <Label Text="Switch" FontAttributes="Bold"/>
+            <HorizontalStackLayout Spacing="10">
+                <Switch IsToggled="True" Toggled="OnSwitchToggled"/>
+                <Label x:Name="lblSwitch" Text="ON" VerticalOptions="Center"/>
+            </HorizontalStackLayout>
+            <Label Text="CheckBox" FontAttributes="Bold"/>
+            <CheckBox Content="Check me" IsChecked="True"/>
+            <Label Text="Image" FontAttributes="Bold"/>
+            <Image Source="dotnet_bot.png" HeightRequest="80" Aspect="AspectFit"/>
+            <Label Text="ActivityIndicator" FontAttributes="Bold"/>
+            <ActivityIndicator IsRunning="True" Color="#512BD4"/>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

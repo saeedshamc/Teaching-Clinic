@@ -105,26 +105,26 @@
 - [x] ۸۹ MVVM و Navigation
 - [x] ۹۰ بسته‌بندی MSIX
 
-## فاز ۷ — موبایل و Blazor (۹۱–۱۰۶)
+## فاز ۷ — موبایل و Blazor (۹۱–۱۰۶) ✅
 ### MAUI (۹۱–۹۸)
-- [ ] ۹۱ MAUI Setup
-- [ ] ۹۲ XAML و Shell
-- [ ] ۹۳ Layout و کنترل‌ها
-- [ ] ۹۴ Navigation
-- [ ] ۹۵ Data Binding و MVVM
-- [ ] ۹۶ Essentials
-- [ ] ۹۷ Handlers و Custom Renderers
-- [ ] ۹۸ انتشار
+- [x] ۹۱ MAUI Setup
+- [x] ۹۲ XAML و Shell
+- [x] ۹۳ Layout و کنترل‌ها
+- [x] ۹۴ Navigation
+- [x] ۹۵ Data Binding و MVVM
+- [x] ۹۶ Essentials
+- [x] ۹۷ Handlers و Custom Renderers
+- [x] ۹۸ انتشار
 ### Xamarin Legacy (۹۹–۱۰۰)
-- [ ] ۹۹ Xamarin.Forms
-- [ ] ۱۰۰ مهاجرت به MAUI
+- [x] ۹۹ Xamarin.Forms
+- [x] ۱۰۰ مهاجرت به MAUI
 ### Blazor (۱۰۱–۱۰۶)
-- [ ] ۱۰۱ Blazor Server در برابر WASM
-- [ ] ۱۰۲ Component و Parameter
-- [ ] ۱۰۳ State Management
-- [ ] ۱۰۴ Form و Validation
-- [ ] ۱۰۵ JS Interop
-- [ ] ۱۰۶ Auth و Deployment
+- [x] ۱۰۱ Blazor Server در برابر WASM
+- [x] ۱۰۲ Component و Parameter
+- [x] ۱۰۳ State Management
+- [x] ۱۰۴ Form و Validation
+- [x] ۱۰۵ JS Interop
+- [x] ۱۰۶ Auth و Deployment
 
 ## فاز ۸ — ASP.NET Core (۱۰۷–۱۲۲)
 - [ ] ۱۰۷ معرفی و Hosting

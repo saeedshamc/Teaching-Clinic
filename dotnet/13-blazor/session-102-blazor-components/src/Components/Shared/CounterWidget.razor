@@ -1,0 +1,23 @@
+<div class="counter-widget" style="border: 1px solid #ddd; padding: 15px; margin: 10px 0; border-radius: 8px;">
+    <h3>@Title</h3>
+    <p>Count: @count</p>
+    <button class="btn btn-primary" @onclick="Increment">+@Step</button>
+    <button class="btn btn-secondary" @onclick="Reset">Reset</button>
+</div>
+
+@code {
+    [Parameter] public int InitialCount { get; set; }
+    [Parameter] public int Step { get; set; } = 1;
+    [Parameter] public string Title { get; set; } = "Counter";
+    [Parameter] public EventCallback<int> OnCountChanged { get; set; }
+
+    private int count;
+    protected override void OnParametersSet() => count = InitialCount;
+
+    private async Task Increment()
+    {
+        count += Step;
+        await OnCountChanged.InvokeAsync(count);
+    }
+    private void Reset() => count = 0;
+}

@@ -1,0 +1,68 @@
+@page "/survey"
+@rendermode InteractiveServer
+<PageTitle>Survey</PageTitle>
+<h1>Product Survey</h1>
+
+<EditForm Model="survey" OnValidSubmit="HandleSubmit" FormName="survey">
+    <DataAnnotationsValidator />
+    <ValidationSummary />
+
+    <div class="form-group">
+        <label>Rating:</label>
+        <InputSelect @bind-Value="survey.Rating" class="form-control">
+            <option value="1">1 - Poor</option>
+            <option value="2">2 - Fair</option>
+            <option value="3">3 - Good</option>
+            <option value="4">4 - Very Good</option>
+            <option value="5">5 - Excellent</option>
+        </InputSelect>
+    </div>
+
+    <div class="form-group">
+        <label>Would you recommend?</label>
+        <InputRadioGroup @bind-Value="survey.Recommend">
+            <label><InputRadio Value="true" /> Yes</label>
+            <label><InputRadio Value="false" /> No</label>
+        </InputRadioGroup>
+    </div>
+
+    <div class="form-group">
+        <label>Features (select all):</label>
+        <InputCheckbox @bind-Value="survey.Feature1" /> Fast
+        <InputCheckbox @bind-Value="survey.Feature2" /> Easy to use
+        <InputCheckbox @bind-Value="survey.Feature3" /> Good value
+    </div>
+
+    <div class="form-group">
+        <label>Comments:</label>
+        <InputTextArea @bind-Value="survey.Comments" class="form-control" rows="3" />
+    </div>
+
+    <button type="submit" class="btn btn-primary">Submit Survey</button>
+</EditForm>
+
+@if (submitted)
+{
+    <div class="alert alert-info" style="margin-top: 20px;">
+        Thank you for your feedback! Rating: @survey.Rating/5
+    </div>
+}
+
+@code {
+    private SurveyModel survey = new();
+    private bool submitted;
+
+    private void HandleSubmit() { submitted = true; }
+
+    public class SurveyModel
+    {
+        [Range(1, 5)]
+        public int Rating { get; set; } = 3;
+        public bool Recommend { get; set; }
+        public bool Feature1 { get; set; }
+        public bool Feature2 { get; set; }
+        public bool Feature3 { get; set; }
+        [StringLength(300)]
+        public string? Comments { get; set; }
+    }
+}

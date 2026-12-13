@@ -1,0 +1,26 @@
+<table class="table">
+    <thead>
+        <tr>
+            @foreach (var col in Columns)
+            {
+                <th>@col</th>
+            }
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var row in Rows)
+        {
+            <tr>
+                @foreach (var cell in row)
+                {
+                    <td>@cell</td>
+                }
+            </tr>
+        }
+    </tbody>
+</table>
+
+@code {
+    [Parameter] public List<string> Columns { get; set; } = new();
+    [Parameter] public List<List<string>> Rows { get; set; } = new();
+}

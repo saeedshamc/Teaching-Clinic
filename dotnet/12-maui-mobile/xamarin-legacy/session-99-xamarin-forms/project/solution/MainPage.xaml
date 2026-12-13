@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LegacySample.MainPage"
+             Title="Xamarin.Forms">
+    <StackLayout Padding="30" Spacing="15">
+        <Label Text="Hello Xamarin.Forms!" FontSize="28" HorizontalOptions="Center"/>
+        <Label Text="Legacy framework — migrate to MAUI" FontSize="14" TextColor="Gray" HorizontalOptions="Center"/>
+        <Button Text="Navigate" Clicked="OnNavigate"/>
+    </StackLayout>
+</ContentPage>

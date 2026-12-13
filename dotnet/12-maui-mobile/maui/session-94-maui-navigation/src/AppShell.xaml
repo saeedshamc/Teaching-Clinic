@@ -1,0 +1,31 @@
+<Shell xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+       xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+       xmlns:local="clr-namespace:Session94"
+       x:Class="Session94.AppShell"
+       Title="Session94"
+       FlyoutBehavior="Flyout">
+
+    <TabBar>
+        <ShellContent Title="Home" Route="HomePage" ContentTemplate="{DataTemplate local:HomePage}"/>
+        <ShellContent Title="Profile" Route="ProfilePage" ContentTemplate="{DataTemplate local:ProfilePage}"/>
+    </TabBar>
+
+    <Shell.FlyoutItemList>
+        <FlyoutItem Title="Home" Route="HomePage">
+            <ShellContent ContentTemplate="{DataTemplate local:HomePage}"/>
+        </FlyoutItem>
+        <FlyoutItem Title="Products" Route="ProductsPage">
+            <ShellContent ContentTemplate="{DataTemplate local:ProductsPage}"/>
+        </FlyoutItem>
+        <FlyoutItem Title="Orders" Route="OrdersPage">
+            <ShellContent ContentTemplate="{DataTemplate local:OrdersPage}"/>
+        </FlyoutItem>
+        <FlyoutItem Title="Profile" Route="ProfilePage">
+            <ShellContent ContentTemplate="{DataTemplate local:ProfilePage}"/>
+        </FlyoutItem>
+        <FlyoutItem Title="Settings" Route="SettingsPage">
+            <ShellContent ContentTemplate="{DataTemplate local:SettingsPage}"/>
+        </FlyoutItem>
+    </Shell.FlyoutItemList>
+
+</Shell>

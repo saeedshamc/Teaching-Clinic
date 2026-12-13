@@ -1,0 +1,31 @@
+@page "/"
+@rendermode InteractiveServer
+@inject CounterState CounterState
+@inject CartState CartState
+@inject ThemeState ThemeState
+<PageTitle>State Management</PageTitle>
+<h1>State Management Demo</h1>
+
+<Card Title="Counter State (Scoped)">
+    <p>Count: @CounterState.Count</p>
+    <button class="btn btn-primary" @onclick="CounterState.Increment">Increment</button>
+    <button class="btn btn-secondary" @onclick="CounterState.Reset">Reset</button>
+</Card>
+
+<Card Title="Cart State (Scoped)">
+    <p>Items: @CartState.ItemCount | Total: @CartState.Total.ToString("C")</p>
+    <button class="btn btn-primary" @onclick="AddWidget">Add Widget ($9.99)</button>
+    <button class="btn btn-primary" @onclick="AddGadget">Add Gadget ($19.99)</button>
+    <button class="btn btn-danger" @onclick="CartState.Clear">Clear</button>
+</Card>
+
+<Card Title="Theme State">
+    <p>Theme: @ThemeState.CurrentTheme</p>
+    <button class="btn btn-primary" @onclick="ToggleTheme">Toggle Theme</button>
+</Card>
+
+@code {
+    private void AddWidget() => CartState.AddItem("Widget", 9.99m);
+    private void AddGadget() => CartState.AddItem("Gadget", 19.99m);
+    private void ToggleTheme() => ThemeState.SetTheme(ThemeState.CurrentTheme == "light" ? "dark" : "light");
+}
