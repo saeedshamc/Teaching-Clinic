@@ -126,23 +126,23 @@
 - [x] ۱۰۵ JS Interop
 - [x] ۱۰۶ Auth و Deployment
 
-## فاز ۸ — ASP.NET Core (۱۰۷–۱۲۲)
-- [ ] ۱۰۷ معرفی و Hosting
-- [ ] ۱۰۸ Minimal API
-- [ ] ۱۰۹ MVC
-- [ ] ۱۱۰ Razor Pages
-- [ ] ۱۱۱ Web API و Versioning
-- [ ] ۱۱۲ Middleware
-- [ ] ۱۱۳ Dependency Injection
-- [ ] ۱۱۴ Configuration و Logging
-- [ ] ۱۱۵ Model Validation
-- [ ] ۱۱۶ Authentication با Identity
-- [ ] ۱۱۷ JWT Bearer
-- [ ] ۱۱۸ Authorization و Policy
-- [ ] ۱۱۹ SignalR
-- [ ] ۱۲۰ Caching و Response Compression
-- [ ] ۱۲۱ Health Check و OpenAPI
-- [ ] ۱۲۲ امنیت API
+## فاز ۸ — ASP.NET Core (۱۰۷–۱۲۲) ✅
+- [x] ۱۰۷ معرفی و Hosting
+- [x] ۱۰۸ Minimal API
+- [x] ۱۰۹ MVC
+- [x] ۱۱۰ Razor Pages
+- [x] ۱۱۱ Web API و Versioning
+- [x] ۱۱۲ Middleware
+- [x] ۱۱۳ Dependency Injection
+- [x] ۱۱۴ Configuration و Logging
+- [x] ۱۱۵ Model Validation
+- [x] ۱۱۶ Authentication با Identity
+- [x] ۱۱۷ JWT Bearer
+- [x] ۱۱۸ Authorization و Policy
+- [x] ۱۱۹ SignalR
+- [x] ۱۲۰ Caching و Response Compression
+- [x] ۱۲۱ Health Check و OpenAPI
+- [x] ۱۲۲ امنیت API
 
 ## فاز ۹ — تست، معماری و CLR (۱۲۳–۱۳۸)
 ### Testing (۱۲۳–۱۲۸)
