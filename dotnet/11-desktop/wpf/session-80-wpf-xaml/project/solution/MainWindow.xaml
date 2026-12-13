@@ -1,0 +1,37 @@
+<Window x:Class="DashboardApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Dashboard" Width="900" Height="600">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="60"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="30"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="200"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <Border Grid.Row="0" Grid.ColumnSpan="2" Background="#2196F3">
+            <TextBlock Text="Dashboard" Foreground="White" FontSize="20" VerticalAlignment="Center" Margin="10,0"/>
+        </Border>
+
+        <Border Grid.Row="1" Background="#F5F5F5">
+            <StackPanel Margin="10">
+                <TextBlock Text="Navigation" FontWeight="Bold" Margin="0,0,0,10"/>
+                <Button Content="Home" Margin="0,5" Padding="10,5"/>
+                <Button Content="Reports" Margin="0,5" Padding="10,5"/>
+                <Button Content="Settings" Margin="0,5" Padding="10,5"/>
+            </StackPanel>
+        </Border>
+
+        <Grid Grid.Row="1" Grid.Column="1" Margin="10">
+            <TextBlock Text="Welcome to Dashboard" FontSize="18" VerticalAlignment="Center" HorizontalAlignment="Center"/>
+        </Grid>
+
+        <Border Grid.Row="2" Grid.ColumnSpan="2" Background="#EEEEEE">
+            <TextBlock Text="Ready" VerticalAlignment="Center" Margin="10,0"/>
+        </Border>
+    </Grid>
+</Window>

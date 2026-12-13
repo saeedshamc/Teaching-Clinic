@@ -83,27 +83,27 @@
 - [x] ۷۲ gRPC
 - [x] ۷۳ Background Service و Worker
 
-## فاز ۶ — دسکتاپ (۷۴–۹۰)
+## فاز ۶ — دسکتاپ (۷۴–۹۰) ✅
 ### WinForms (۷۴–۷۹)
-- [ ] ۷۴ WinForms مقدمه
-- [ ] ۷۵ کنترل‌ها و Event
-- [ ] ۷۶ Layout و Menu
-- [ ] ۷۷ Data Binding
-- [ ] ۷۸ Dialog و FileSystemWatcher
-- [ ] ۷۹ Best Practices
+- [x] ۷۴ WinForms مقدمه
+- [x] ۷۵ کنترل‌ها و Event
+- [x] ۷۶ Layout و Menu
+- [x] ۷۷ Data Binding
+- [x] ۷۸ Dialog و FileSystemWatcher
+- [x] ۷۹ Best Practices
 ### WPF (۸۰–۸۷)
-- [ ] ۸۰ WPF و XAML
-- [ ] ۸۱ کنترل‌ها و Panel
-- [ ] ۸۲ Data Binding
-- [ ] ۸۳ Command و MVVM
-- [ ] ۸۴ MVVM Toolkit
-- [ ] ۸۵ Style و Template
-- [ ] ۸۶ Navigation و Dialog
-- [ ] ۸۷ Performance
+- [x] ۸۰ WPF و XAML
+- [x] ۸۱ کنترل‌ها و Panel
+- [x] ۸۲ Data Binding
+- [x] ۸۳ Command و MVVM
+- [x] ۸۴ MVVM Toolkit
+- [x] ۸۵ Style و Template
+- [x] ۸۶ Navigation و Dialog
+- [x] ۸۷ Performance
 ### WinUI 3 (۸۸–۹۰)
-- [ ] ۸۸ WinUI 3 مقدمه
-- [ ] ۸۹ MVVM و Navigation
-- [ ] ۹۰ بسته‌بندی MSIX
+- [x] ۸۸ WinUI 3 مقدمه
+- [x] ۸۹ MVVM و Navigation
+- [x] ۹۰ بسته‌بندی MSIX
 
 ## فاز ۷ — موبایل و Blazor (۹۱–۱۰۶)
 ### MAUI (۹۱–۹۸)

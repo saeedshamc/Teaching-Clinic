@@ -1,0 +1,17 @@
+<Page x:Class="ShopApp.ProductsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Products">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <TextBlock Text="Products" FontSize="24" FontWeight="Bold" Margin="0,0,0,15"/>
+        <ListBox Grid.Row="1" x:Name="lstProducts">
+            <ListBoxItem Content="Laptop" Tag="1"/>
+            <ListBoxItem Content="Mouse" Tag="2"/>
+            <ListBoxItem Content="Keyboard" Tag="3"/>
+        </ListBox>
+    </Grid>
+</Page>

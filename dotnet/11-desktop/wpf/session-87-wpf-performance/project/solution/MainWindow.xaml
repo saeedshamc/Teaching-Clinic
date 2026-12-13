@@ -1,0 +1,23 @@
+<Window x:Class="PerfApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Performance Dashboard" Width="900" Height="600">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="50"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="30"/>
+        </Grid.RowDefinitions>
+        <Border Grid.Row="0" Background="#673AB7">
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="10,0">
+                <TextBlock Text="Performance Dashboard" Foreground="White" FontSize="16" FontWeight="Bold" VerticalAlignment="Center"/>
+                <Button Content="Load Data" Width="100" Margin="20,0" Click="LoadData"/>
+                <Button Content="Clear" Width="80" Margin="5,0" Click="ClearData"/>
+            </StackPanel>
+        </Border>
+        <DataGrid Grid.Row="1" x:Name="grid" Margin="10" AutoGenerateColumns="True"/>
+        <Border Grid.Row="2" Background="#EEEEEE">
+            <TextBlock x:Name="lblStatus" Text="Ready" VerticalAlignment="Center" Margin="10,0"/>
+        </Border>
+    </Grid>
+</Window>

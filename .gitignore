@@ -31,3 +31,7 @@ dart-flutter/**/.dart_tool/
 dart-flutter/**/.flutter-plugins
 dart-flutter/**/.flutter-plugins-dependencies
 dart-flutter/**/.packages
+
+# .NET build artifacts
+**/bin/
+**/obj/
