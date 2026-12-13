@@ -144,26 +144,26 @@
 - [x] ۱۲۱ Health Check و OpenAPI
 - [x] ۱۲۲ امنیت API
 
-## فاز ۹ — تست، معماری و CLR (۱۲۳–۱۳۸)
+## فاز ۹ — تست، معماری و CLR (۱۲۳–۱۳۸) ✅
 ### Testing (۱۲۳–۱۲۸)
-- [ ] ۱۲۳ xUnit
-- [ ] ۱۲۴ Mocking
-- [ ] ۱۲۵ Unit Testing Practices
-- [ ] ۱۲۶ Integration Testing
-- [ ] ۱۲۷ Testcontainers
-- [ ] ۱۲۸ TDD
+- [x] ۱۲۳ xUnit
+- [x] ۱۲۴ Mocking
+- [x] ۱۲۵ Unit Testing Practices
+- [x] ۱۲۶ Integration Testing
+- [x] ۱۲۷ Testcontainers
+- [x] ۱۲۸ TDD
 ### Architecture (۱۲۹–۱۳۴)
-- [ ] ۱۲۹ Design Patterns: Creational
-- [ ] ۱۳۰ Design Patterns: Structural/Behavioral
-- [ ] ۱۳۱ Clean Architecture
-- [ ] ۱۳۲ CQRS و MediatR
-- [ ] ۱۳۳ DDD مقدمه
-- [ ] ۱۳۴ Vertical Slice
+- [x] ۱۲۹ Design Patterns: Creational
+- [x] ۱۳۰ Design Patterns: Structural/Behavioral
+- [x] ۱۳۱ Clean Architecture
+- [x] ۱۳۲ CQRS و MediatR
+- [x] ۱۳۳ DDD مقدمه
+- [x] ۱۳۴ Vertical Slice
 ### CLR (۱۳۵–۱۳۸)
-- [ ] ۱۳۵ CLR/JIT/GC
-- [ ] ۱۳۶ مدیریت حافظه
-- [ ] ۱۳۷ Profiling و Diagnostics
-- [ ] ۱۳۸ BenchmarkDotNet
+- [x] ۱۳۵ CLR/JIT/GC
+- [x] ۱۳۶ مدیریت حافظه
+- [x] ۱۳۷ Profiling و Diagnostics
+- [x] ۱۳۸ BenchmarkDotNet
 
 ## فاز ۱۰ — امنیت، DevOps و Capstone (۱۳۹–۱۵۰)
 ### Security (۱۳۹–۱۴۲)
