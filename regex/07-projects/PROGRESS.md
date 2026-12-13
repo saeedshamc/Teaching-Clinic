@@ -3,8 +3,8 @@
 - [x] project-01 — highlighter
 - [x] project-02 — log-query
 - [x] project-03 — template
-- [ ] project-04 — globstar
-- [ ] project-05 — grep-lite
+- [x] project-04 — globstar
+- [x] project-05 — grep-lite
 - [ ] project-06 — router
 - [ ] project-07 — redact
 - [ ] project-08 — config
