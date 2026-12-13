@@ -1,0 +1,22 @@
+# پیشرفت پروژه‌های پیشرفته (۲۰ پروژه)
+
+- [x] project-01 — highlighter
+- [x] project-02 — log-query
+- [x] project-03 — template
+- [ ] project-04 — globstar
+- [ ] project-05 — grep-lite
+- [ ] project-06 — router
+- [ ] project-07 — redact
+- [ ] project-08 — config
+- [ ] project-09 — csv-fix
+- [ ] project-10 — url-rewrite
+- [ ] project-11 — date-normalize
+- [ ] project-12 — duration
+- [ ] project-13 — case-convert
+- [ ] project-14 — search-index
+- [ ] project-15 — ansi-clean
+- [ ] project-16 — sql-split
+- [ ] project-17 — diff-lines
+- [ ] project-18 — mask-log
+- [ ] project-19 — lint-regex
+- [ ] project-20 — bench-regex
