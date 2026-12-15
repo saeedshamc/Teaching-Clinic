@@ -11,7 +11,7 @@
 - [x] فاز 5 — مبانی Compose (جلسات 46–53)
 - [x] فاز 6 — Layoutها و لیست‌ها (جلسات 54–61)
 - [x] فاز 7 — تم و State/Side-Effects (جلسات 62–74)
-- [ ] فاز 8 — Navigation، انیمیشن و فرم‌ها (جلسات 75–91)
+- [x] فاز 8 — Navigation، انیمیشن و فرم‌ها (جلسات 75–91)
 - [ ] فاز 9 — معماری و Dependency Injection (جلسات 92–104)
 - [ ] فاز 10 — شبکه و دادهٔ محلی (جلسات 105–118)
 - [ ] فاز 11 — Background و Media/Device (جلسات 119–132)
@@ -113,23 +113,23 @@
 - [x] جلسه 74 — `09-compose-state-and-side-effects/session-74-timer-app-project/` — پروژه تایمر
 ### فاز 8 — Navigation، انیمیشن و فرم‌ها
 
-- [ ] جلسه 75 — `10-compose-navigation/session-75-navhost-and-routes/` — NavHost و Route
-- [ ] جلسه 76 — `10-compose-navigation/session-76-type-safe-navigation/` — Type-Safe Navigation
-- [ ] جلسه 77 — `10-compose-navigation/session-77-nested-graphs-deeplinks/` — Nested Graph و Deep Link
-- [ ] جلسه 78 — `10-compose-navigation/session-78-bottom-bar-navigation/` — Bottom Bar
-- [ ] جلسه 79 — `10-compose-navigation/session-79-transitions-shared-elements/` — Transition و Shared Element
-- [ ] جلسه 80 — `10-compose-navigation/session-80-multi-screen-project/` — پروژه ناوبری چندصفحه‌ای
-- [ ] جلسه 81 — `11-compose-animation-graphics/session-81-animate-as-state/` — animate*AsState و Animatable
-- [ ] جلسه 82 — `11-compose-animation-graphics/session-82-animated-visibility-content/` — AnimatedVisibility و AnimatedContent
-- [ ] جلسه 83 — `11-compose-animation-graphics/session-83-gestures/` — Gestureها
-- [ ] جلسه 84 — `11-compose-animation-graphics/session-84-canvas-drawing/` — Canvas و Custom Drawing
-- [ ] جلسه 85 — `11-compose-animation-graphics/session-85-infinite-transitions/` — Infinite Transition
-- [ ] جلسه 86 — `11-compose-animation-graphics/session-86-drawing-app-project/` — پروژه نقاشی تعاملی
-- [ ] جلسه 87 — `12-compose-forms-input/session-87-text-input-fields/` — TextField و Input
-- [ ] جلسه 88 — `12-compose-forms-input/session-88-forms-and-validation/` — فرم و Validation
-- [ ] جلسه 89 — `12-compose-forms-input/session-89-focus-keyboard-ime/` — Focus، Keyboard و IME
-- [ ] جلسه 90 — `12-compose-forms-input/session-90-accessibility-compose/` — Accessibility در Compose
-- [ ] جلسه 91 — `12-compose-forms-input/session-91-patient-registration-project/` — پروژه فرم ثبت بیمار
+- [x] جلسه 75 — `10-compose-navigation/session-75-navhost-and-routes/` — NavHost و Route
+- [x] جلسه 76 — `10-compose-navigation/session-76-type-safe-navigation/` — Type-Safe Navigation
+- [x] جلسه 77 — `10-compose-navigation/session-77-nested-graphs-deeplinks/` — Nested Graph و Deep Link
+- [x] جلسه 78 — `10-compose-navigation/session-78-bottom-bar-navigation/` — Bottom Bar
+- [x] جلسه 79 — `10-compose-navigation/session-79-transitions-shared-elements/` — Transition و Shared Element
+- [x] جلسه 80 — `10-compose-navigation/session-80-multi-screen-project/` — پروژه ناوبری چندصفحه‌ای
+- [x] جلسه 81 — `11-compose-animation-graphics/session-81-animate-as-state/` — animate*AsState و Animatable
+- [x] جلسه 82 — `11-compose-animation-graphics/session-82-animated-visibility-content/` — AnimatedVisibility و AnimatedContent
+- [x] جلسه 83 — `11-compose-animation-graphics/session-83-gestures/` — Gestureها
+- [x] جلسه 84 — `11-compose-animation-graphics/session-84-canvas-drawing/` — Canvas و Custom Drawing
+- [x] جلسه 85 — `11-compose-animation-graphics/session-85-infinite-transitions/` — Infinite Transition
+- [x] جلسه 86 — `11-compose-animation-graphics/session-86-drawing-app-project/` — پروژه نقاشی تعاملی
+- [x] جلسه 87 — `12-compose-forms-input/session-87-text-input-fields/` — TextField و Input
+- [x] جلسه 88 — `12-compose-forms-input/session-88-forms-and-validation/` — فرم و Validation
+- [x] جلسه 89 — `12-compose-forms-input/session-89-focus-keyboard-ime/` — Focus، Keyboard و IME
+- [x] جلسه 90 — `12-compose-forms-input/session-90-accessibility-compose/` — Accessibility در Compose
+- [x] جلسه 91 — `12-compose-forms-input/session-91-patient-registration-project/` — پروژه فرم ثبت بیمار
 ### فاز 9 — معماری و Dependency Injection
 
 - [ ] جلسه 92 — `13-architecture/session-92-mvvm-intro/` — MVVM و ViewModel
