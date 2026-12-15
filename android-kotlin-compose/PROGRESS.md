@@ -7,7 +7,7 @@
 - [x] فاز 1 — راه‌اندازی و مبانی Kotlin (جلسات 1–13)
 - [x] فاز 2 — شی‌گرایی و کالکشن‌های Kotlin (جلسات 14–27)
 - [x] فاز 3 — Coroutines و Flow (جلسات 28–35)
-- [ ] فاز 4 — مبانی Android (جلسات 36–45)
+- [x] فاز 4 — مبانی Android (جلسات 36–45)
 - [ ] فاز 5 — مبانی Compose (جلسات 46–53)
 - [ ] فاز 6 — Layoutها و لیست‌ها (جلسات 54–61)
 - [ ] فاز 7 — تم و State/Side-Effects (جلسات 62–74)
@@ -66,16 +66,16 @@
 - [x] جلسه 35 — `04-kotlin-coroutines-flow/session-35-download-manager-project/` — پروژه Download Manager
 ### فاز 4 — مبانی Android
 
-- [ ] جلسه 36 — `05-android-fundamentals/session-36-android-platform-overview/` — معرفی پلتفرم و Componentها
-- [ ] جلسه 37 — `05-android-fundamentals/session-37-first-compose-app/` — اولین اپ Compose
-- [ ] جلسه 38 — `05-android-fundamentals/session-38-activity-lifecycle/` — Activity و Lifecycle
-- [ ] جلسه 39 — `05-android-fundamentals/session-39-manifest-and-intents/` — Manifest و Intent
-- [ ] جلسه 40 — `05-android-fundamentals/session-40-resources/` — Resourceها
-- [ ] جلسه 41 — `05-android-fundamentals/session-41-context/` — Context
-- [ ] جلسه 42 — `05-android-fundamentals/session-42-runtime-permissions/` — Runtime Permission
-- [ ] جلسه 43 — `05-android-fundamentals/session-43-gradle-and-build/` — Gradle و Build
-- [ ] جلسه 44 — `05-android-fundamentals/session-44-process-and-task-model/` — Process و Task Model
-- [ ] جلسه 45 — `05-android-fundamentals/session-45-debugging-and-logcat/` — دیباگ و Logcat
+- [x] جلسه 36 — `05-android-fundamentals/session-36-android-platform-overview/` — معرفی پلتفرم و Componentها
+- [x] جلسه 37 — `05-android-fundamentals/session-37-first-compose-app/` — اولین اپ Compose
+- [x] جلسه 38 — `05-android-fundamentals/session-38-activity-lifecycle/` — Activity و Lifecycle
+- [x] جلسه 39 — `05-android-fundamentals/session-39-manifest-and-intents/` — Manifest و Intent
+- [x] جلسه 40 — `05-android-fundamentals/session-40-resources/` — Resourceها
+- [x] جلسه 41 — `05-android-fundamentals/session-41-context/` — Context
+- [x] جلسه 42 — `05-android-fundamentals/session-42-runtime-permissions/` — Runtime Permission
+- [x] جلسه 43 — `05-android-fundamentals/session-43-gradle-and-build/` — Gradle و Build
+- [x] جلسه 44 — `05-android-fundamentals/session-44-process-and-task-model/` — Process و Task Model
+- [x] جلسه 45 — `05-android-fundamentals/session-45-debugging-and-logcat/` — دیباگ و Logcat
 ### فاز 5 — مبانی Compose
 
 - [ ] جلسه 46 — `06-compose-basics/session-46-composable-functions/` — Composable و Recomposition
