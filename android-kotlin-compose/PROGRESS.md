@@ -12,7 +12,7 @@
 - [x] فاز 6 — Layoutها و لیست‌ها (جلسات 54–61)
 - [x] فاز 7 — تم و State/Side-Effects (جلسات 62–74)
 - [x] فاز 8 — Navigation، انیمیشن و فرم‌ها (جلسات 75–91)
-- [ ] فاز 9 — معماری و Dependency Injection (جلسات 92–104)
+- [x] فاز 9 — معماری و Dependency Injection (جلسات 92–104)
 - [ ] فاز 10 — شبکه و دادهٔ محلی (جلسات 105–118)
 - [ ] فاز 11 — Background و Media/Device (جلسات 119–132)
 - [ ] فاز 12 — Firebase و Adaptive (جلسات 133–144)
@@ -132,21 +132,21 @@
 - [x] جلسه 91 — `12-compose-forms-input/session-91-patient-registration-project/` — پروژه فرم ثبت بیمار
 ### فاز 9 — معماری و Dependency Injection
 
-- [ ] جلسه 92 — `13-architecture/session-92-mvvm-intro/` — MVVM و ViewModel
-- [ ] جلسه 93 — `13-architecture/session-93-udf-stateflow/` — UDF و StateFlow
-- [ ] جلسه 94 — `13-architecture/session-94-repository-pattern/` — Repository Pattern
-- [ ] جلسه 95 — `13-architecture/session-95-use-cases/` — Use Case
-- [ ] جلسه 96 — `13-architecture/session-96-clean-architecture-android/` — Clean Architecture روی Android
-- [ ] جلسه 97 — `13-architecture/session-97-error-handling/` — Error Handling
-- [ ] جلسه 98 — `13-architecture/session-98-modularization/` — Modularization
-- [ ] جلسه 99 — `13-architecture/session-99-full-architecture-project/` — پروژه معماری کامل
-- [ ] جلسه 100 — `14-dependency-injection/session-100-manual-di/` — Manual DI
-- [ ] جلسه 101 — `14-dependency-injection/session-101-hilt-setup/` — Hilt Setup
-- [ ] جلسه 102 — `14-dependency-injection/session-102-hilt-advanced/` — Hilt پیشرفته
-- [ ] جلسه 103 — `14-dependency-injection/session-103-koin-and-comparison/` — Koin و مقایسه
-- [ ] جلسه 104 — `15-networking/session-104-retrofit-basics/` — Retrofit
+- [x] جلسه {n} — `13-architecture/session-92-mvvm-intro/` — MVVM و ViewModel
+- [x] جلسه {n} — `13-architecture/session-93-udf-stateflow/` — UDF و StateFlow
+- [x] جلسه {n} — `13-architecture/session-94-repository-pattern/` — Repository Pattern
+- [x] جلسه {n} — `13-architecture/session-95-use-cases/` — Use Case
+- [x] جلسه {n} — `13-architecture/session-96-clean-architecture-android/` — Clean Architecture روی Android
+- [x] جلسه {n} — `13-architecture/session-97-error-handling/` — Error Handling
+- [x] جلسه {n} — `13-architecture/session-98-modularization/` — Modularization
+- [x] جلسه {n} — `13-architecture/session-99-full-architecture-project/` — پروژه معماری کامل
+- [x] جلسه {n} — `14-dependency-injection/session-100-manual-di/` — Manual DI
+- [x] جلسه {n} — `14-dependency-injection/session-101-hilt-setup/` — Hilt Setup
+- [x] جلسه {n} — `14-dependency-injection/session-102-hilt-advanced/` — Hilt پیشرفته
+- [x] جلسه {n} — `14-dependency-injection/session-103-koin-and-comparison/` — Koin و مقایسه
 ### فاز 10 — شبکه و دادهٔ محلی
 
+- [ ] جلسه 104 — `15-networking/session-104-retrofit-basics/` — Retrofit
 - [ ] جلسه 105 — `15-networking/session-105-okhttp-interceptors/` — OkHttp و Interceptor
 - [ ] جلسه 106 — `15-networking/session-106-ktor-client/` — Ktor Client
 - [ ] جلسه 107 — `15-networking/session-107-kotlinx-serialization/` — kotlinx.serialization
