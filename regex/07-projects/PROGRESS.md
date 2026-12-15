@@ -7,8 +7,8 @@
 - [x] project-05 — grep-lite
 - [x] project-06 — router
 - [x] project-07 — redact
-- [ ] project-08 — config
-- [ ] project-09 — csv-fix
+- [x] project-08 — config
+- [x] project-09 — csv-fix
 - [ ] project-10 — url-rewrite
 - [ ] project-11 — date-normalize
 - [ ] project-12 — duration
