@@ -6,7 +6,7 @@
 
 - [x] فاز 1 — راه‌اندازی و مبانی Kotlin (جلسات 1–13)
 - [x] فاز 2 — شی‌گرایی و کالکشن‌های Kotlin (جلسات 14–27)
-- [ ] فاز 3 — Coroutines و Flow (جلسات 28–35)
+- [x] فاز 3 — Coroutines و Flow (جلسات 28–35)
 - [ ] فاز 4 — مبانی Android (جلسات 36–45)
 - [ ] فاز 5 — مبانی Compose (جلسات 46–53)
 - [ ] فاز 6 — Layoutها و لیست‌ها (جلسات 54–61)
@@ -56,14 +56,14 @@
 - [x] جلسه 27 — `03-kotlin-collections-functional/session-27-data-processing-project/` — پروژه پردازش داده
 ### فاز 3 — Coroutines و Flow
 
-- [ ] جلسه 28 — `04-kotlin-coroutines-flow/session-28-coroutines-basics/` — Coroutineهای پایه
-- [ ] جلسه 29 — `04-kotlin-coroutines-flow/session-29-dispatchers/` — Dispatchers
-- [ ] جلسه 30 — `04-kotlin-coroutines-flow/session-30-structured-concurrency/` — Structured Concurrency
-- [ ] جلسه 31 — `04-kotlin-coroutines-flow/session-31-flow-basics/` — Flow
-- [ ] جلسه 32 — `04-kotlin-coroutines-flow/session-32-stateflow-sharedflow/` — StateFlow و SharedFlow
-- [ ] جلسه 33 — `04-kotlin-coroutines-flow/session-33-channels-concurrency/` — Channel و Concurrency
-- [ ] جلسه 34 — `04-kotlin-coroutines-flow/session-34-coroutines-exceptions-testing/` — Exception و تست Coroutine
-- [ ] جلسه 35 — `04-kotlin-coroutines-flow/session-35-download-manager-project/` — پروژه Download Manager
+- [x] جلسه 28 — `04-kotlin-coroutines-flow/session-28-coroutines-basics/` — Coroutineهای پایه
+- [x] جلسه 29 — `04-kotlin-coroutines-flow/session-29-dispatchers/` — Dispatchers
+- [x] جلسه 30 — `04-kotlin-coroutines-flow/session-30-structured-concurrency/` — Structured Concurrency
+- [x] جلسه 31 — `04-kotlin-coroutines-flow/session-31-flow-basics/` — Flow
+- [x] جلسه 32 — `04-kotlin-coroutines-flow/session-32-stateflow-sharedflow/` — StateFlow و SharedFlow
+- [x] جلسه 33 — `04-kotlin-coroutines-flow/session-33-channels-concurrency/` — Channel و Concurrency
+- [x] جلسه 34 — `04-kotlin-coroutines-flow/session-34-coroutines-exceptions-testing/` — Exception و تست Coroutine
+- [x] جلسه 35 — `04-kotlin-coroutines-flow/session-35-download-manager-project/` — پروژه Download Manager
 ### فاز 4 — مبانی Android
 
 - [ ] جلسه 36 — `05-android-fundamentals/session-36-android-platform-overview/` — معرفی پلتفرم و Componentها
