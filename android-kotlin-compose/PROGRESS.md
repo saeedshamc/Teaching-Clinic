@@ -10,7 +10,7 @@
 - [x] فاز 4 — مبانی Android (جلسات 36–45)
 - [x] فاز 5 — مبانی Compose (جلسات 46–53)
 - [x] فاز 6 — Layoutها و لیست‌ها (جلسات 54–61)
-- [ ] فاز 7 — تم و State/Side-Effects (جلسات 62–74)
+- [x] فاز 7 — تم و State/Side-Effects (جلسات 62–74)
 - [ ] فاز 8 — Navigation، انیمیشن و فرم‌ها (جلسات 75–91)
 - [ ] فاز 9 — معماری و Dependency Injection (جلسات 92–104)
 - [ ] فاز 10 — شبکه و دادهٔ محلی (جلسات 105–118)
@@ -98,19 +98,19 @@
 - [x] جلسه 61 — `07-compose-layouts-and-lists/session-61-contacts-list-project/` — پروژه لیست مخاطبین
 ### فاز 7 — تم و State/Side-Effects
 
-- [ ] جلسه 62 — `08-compose-theming-material3/session-62-material3-theme/` — Material 3 Theme
-- [ ] جلسه 63 — `08-compose-theming-material3/session-63-dynamic-color-dark/` — Dynamic Color و Dark Mode
-- [ ] جلسه 64 — `08-compose-theming-material3/session-64-rtl-persian-support/` — پشتیبانی RTL و فارسی
-- [ ] جلسه 65 — `08-compose-theming-material3/session-65-typography-fonts-icons/` — Typography، Font و Icon
-- [ ] جلسه 66 — `08-compose-theming-material3/session-66-clinic-theme-project/` — پروژه تم کلینیک
-- [ ] جلسه 67 — `08-compose-theming-material3/session-67-theming-best-practices/` — بهترین‌رویه‌های Theming
-- [ ] جلسه 68 — `09-compose-state-and-side-effects/session-68-remembersaveable-derivedstate/` — rememberSaveable و derivedStateOf
-- [ ] جلسه 69 — `09-compose-state-and-side-effects/session-69-snapshotflow/` — snapshotFlow
-- [ ] جلسه 70 — `09-compose-state-and-side-effects/session-70-launchedeffect/` — LaunchedEffect
-- [ ] جلسه 71 — `09-compose-state-and-side-effects/session-71-disposableeffect/` — DisposableEffect
-- [ ] جلسه 72 — `09-compose-state-and-side-effects/session-72-producestate-coroutine-scope/` — produceState و rememberCoroutineScope
-- [ ] جلسه 73 — `09-compose-state-and-side-effects/session-73-stability-performance/` — Stability و Performance
-- [ ] جلسه 74 — `09-compose-state-and-side-effects/session-74-timer-app-project/` — پروژه تایمر
+- [x] جلسه 62 — `08-compose-theming-material3/session-62-material3-theme/` — Material 3 Theme
+- [x] جلسه 63 — `08-compose-theming-material3/session-63-dynamic-color-dark/` — Dynamic Color و Dark Mode
+- [x] جلسه 64 — `08-compose-theming-material3/session-64-rtl-persian-support/` — پشتیبانی RTL و فارسی
+- [x] جلسه 65 — `08-compose-theming-material3/session-65-typography-fonts-icons/` — Typography، Font و Icon
+- [x] جلسه 66 — `08-compose-theming-material3/session-66-clinic-theme-project/` — پروژه تم کلینیک
+- [x] جلسه 67 — `08-compose-theming-material3/session-67-theming-best-practices/` — بهترین‌رویه‌های Theming
+- [x] جلسه 68 — `09-compose-state-and-side-effects/session-68-remembersaveable-derivedstate/` — rememberSaveable و derivedStateOf
+- [x] جلسه 69 — `09-compose-state-and-side-effects/session-69-snapshotflow/` — snapshotFlow
+- [x] جلسه 70 — `09-compose-state-and-side-effects/session-70-launchedeffect/` — LaunchedEffect
+- [x] جلسه 71 — `09-compose-state-and-side-effects/session-71-disposableeffect/` — DisposableEffect
+- [x] جلسه 72 — `09-compose-state-and-side-effects/session-72-producestate-coroutine-scope/` — produceState و rememberCoroutineScope
+- [x] جلسه 73 — `09-compose-state-and-side-effects/session-73-stability-performance/` — Stability و Performance
+- [x] جلسه 74 — `09-compose-state-and-side-effects/session-74-timer-app-project/` — پروژه تایمر
 ### فاز 8 — Navigation، انیمیشن و فرم‌ها
 
 - [ ] جلسه 75 — `10-compose-navigation/session-75-navhost-and-routes/` — NavHost و Route
