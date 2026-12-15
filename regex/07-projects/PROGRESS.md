@@ -9,8 +9,8 @@
 - [x] project-07 — redact
 - [x] project-08 — config
 - [x] project-09 — csv-fix
-- [ ] project-10 — url-rewrite
-- [ ] project-11 — date-normalize
+- [x] project-10 — url-rewrite
+- [x] project-11 — date-normalize
 - [ ] project-12 — duration
 - [ ] project-13 — case-convert
 - [ ] project-14 — search-index
