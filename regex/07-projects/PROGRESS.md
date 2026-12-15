@@ -13,8 +13,8 @@
 - [x] project-11 — date-normalize
 - [x] project-12 — duration
 - [x] project-13 — case-convert
-- [ ] project-14 — search-index
-- [ ] project-15 — ansi-clean
+- [x] project-14 — search-index
+- [x] project-15 — ansi-clean
 - [ ] project-16 — sql-split
 - [ ] project-17 — diff-lines
 - [ ] project-18 — mask-log
