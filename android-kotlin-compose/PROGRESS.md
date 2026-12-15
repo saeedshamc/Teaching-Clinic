@@ -9,7 +9,7 @@
 - [x] فاز 3 — Coroutines و Flow (جلسات 28–35)
 - [x] فاز 4 — مبانی Android (جلسات 36–45)
 - [x] فاز 5 — مبانی Compose (جلسات 46–53)
-- [ ] فاز 6 — Layoutها و لیست‌ها (جلسات 54–61)
+- [x] فاز 6 — Layoutها و لیست‌ها (جلسات 54–61)
 - [ ] فاز 7 — تم و State/Side-Effects (جلسات 62–74)
 - [ ] فاز 8 — Navigation، انیمیشن و فرم‌ها (جلسات 75–91)
 - [ ] فاز 9 — معماری و Dependency Injection (جلسات 92–104)
@@ -88,14 +88,14 @@
 - [x] جلسه 53 — `06-compose-basics/session-53-notes-app-project/` — پروژه اپ Notes
 ### فاز 6 — Layoutها و لیست‌ها
 
-- [ ] جلسه 54 — `07-compose-layouts-and-lists/session-54-row-column-box/` — Row، Column و Box
-- [ ] جلسه 55 — `07-compose-layouts-and-lists/session-55-constraintlayout-compose/` — ConstraintLayout در Compose
-- [ ] جلسه 56 — `07-compose-layouts-and-lists/session-56-lazy-lists/` — LazyColumn و LazyRow
-- [ ] جلسه 57 — `07-compose-layouts-and-lists/session-57-lazy-grid-and-pager/` — LazyGrid و Pager
-- [ ] جلسه 58 — `07-compose-layouts-and-lists/session-58-scaffold-appbar/` — Scaffold و AppBar
-- [ ] جلسه 59 — `07-compose-layouts-and-lists/session-59-custom-layouts/` — Custom Layout
-- [ ] جلسه 60 — `07-compose-layouts-and-lists/session-60-large-lists-performance/` — بهینه‌سازی لیست‌های بزرگ
-- [ ] جلسه 61 — `07-compose-layouts-and-lists/session-61-contacts-list-project/` — پروژه لیست مخاطبین
+- [x] جلسه 54 — `07-compose-layouts-and-lists/session-54-row-column-box/` — Row، Column و Box
+- [x] جلسه 55 — `07-compose-layouts-and-lists/session-55-constraintlayout-compose/` — ConstraintLayout در Compose
+- [x] جلسه 56 — `07-compose-layouts-and-lists/session-56-lazy-lists/` — LazyColumn و LazyRow
+- [x] جلسه 57 — `07-compose-layouts-and-lists/session-57-lazy-grid-and-pager/` — LazyGrid و Pager
+- [x] جلسه 58 — `07-compose-layouts-and-lists/session-58-scaffold-appbar/` — Scaffold و AppBar
+- [x] جلسه 59 — `07-compose-layouts-and-lists/session-59-custom-layouts/` — Custom Layout
+- [x] جلسه 60 — `07-compose-layouts-and-lists/session-60-large-lists-performance/` — بهینه‌سازی لیست‌های بزرگ
+- [x] جلسه 61 — `07-compose-layouts-and-lists/session-61-contacts-list-project/` — پروژه لیست مخاطبین
 ### فاز 7 — تم و State/Side-Effects
 
 - [ ] جلسه 62 — `08-compose-theming-material3/session-62-material3-theme/` — Material 3 Theme
