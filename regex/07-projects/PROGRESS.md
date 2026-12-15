@@ -15,8 +15,8 @@
 - [x] project-13 — case-convert
 - [x] project-14 — search-index
 - [x] project-15 — ansi-clean
-- [ ] project-16 — sql-split
-- [ ] project-17 — diff-lines
+- [x] project-16 — sql-split
+- [x] project-17 — diff-lines
 - [ ] project-18 — mask-log
 - [ ] project-19 — lint-regex
 - [ ] project-20 — bench-regex
