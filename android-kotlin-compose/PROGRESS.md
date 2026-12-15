@@ -5,7 +5,7 @@
 ## فازها
 
 - [x] فاز 1 — راه‌اندازی و مبانی Kotlin (جلسات 1–13)
-- [ ] فاز 2 — شی‌گرایی و کالکشن‌های Kotlin (جلسات 14–27)
+- [x] فاز 2 — شی‌گرایی و کالکشن‌های Kotlin (جلسات 14–27)
 - [ ] فاز 3 — Coroutines و Flow (جلسات 28–35)
 - [ ] فاز 4 — مبانی Android (جلسات 36–45)
 - [ ] فاز 5 — مبانی Compose (جلسات 46–53)
@@ -49,11 +49,11 @@
 - [x] جلسه 20 — `02-kotlin-oop-and-idioms/session-20-scope-functions/` — Scope Functions
 - [x] جلسه 21 — `02-kotlin-oop-and-idioms/session-21-operator-overloading/` — Operator Overloading
 - [x] جلسه 22 — `02-kotlin-oop-and-idioms/session-22-oop-domain-project/` — پروژه دامنه بانکی
-- [ ] جلسه 23 — `03-kotlin-collections-functional/session-23-collections-advanced/` — کالکشن‌های پیشرفته
-- [ ] جلسه 24 — `03-kotlin-collections-functional/session-24-lambdas-hof/` — Lambda و Higher-Order
-- [ ] جلسه 25 — `03-kotlin-collections-functional/session-25-sequences/` — Sequence
-- [ ] جلسه 26 — `03-kotlin-collections-functional/session-26-functional-idioms/` — Idiomهای تابعی
-- [ ] جلسه 27 — `03-kotlin-collections-functional/session-27-data-processing-project/` — پروژه پردازش داده
+- [x] جلسه 23 — `03-kotlin-collections-functional/session-23-collections-advanced/` — کالکشن‌های پیشرفته
+- [x] جلسه 24 — `03-kotlin-collections-functional/session-24-lambdas-hof/` — Lambda و Higher-Order
+- [x] جلسه 25 — `03-kotlin-collections-functional/session-25-sequences/` — Sequence
+- [x] جلسه 26 — `03-kotlin-collections-functional/session-26-functional-idioms/` — Idiomهای تابعی
+- [x] جلسه 27 — `03-kotlin-collections-functional/session-27-data-processing-project/` — پروژه پردازش داده
 ### فاز 3 — Coroutines و Flow
 
 - [ ] جلسه 28 — `04-kotlin-coroutines-flow/session-28-coroutines-basics/` — Coroutineهای پایه
