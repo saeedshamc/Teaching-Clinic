@@ -5,7 +5,7 @@
 ## فازها
 
 - [x] فاز 1 — راه‌اندازی و مبانی Kotlin (جلسات 1–13)
-- [ ] فاز 2 — شی‌گرایی و کالکشن‌های Kotlin (جلسات 14–27)
+- [x] فاز 2 — شی‌گرایی و کالکشن‌های Kotlin (جلسات 14–27)
 - [ ] فاز 3 — Coroutines و Flow (جلسات 28–35)
 - [ ] فاز 4 — مبانی Android (جلسات 36–45)
 - [ ] فاز 5 — مبانی Compose (جلسات 46–53)
@@ -40,15 +40,15 @@
 - [x] جلسه 13 — `01-kotlin-fundamentals/session-13-console-project/` — پروژه کنسولی
 ### فاز 2 — شی‌گرایی و کالکشن‌های Kotlin
 
-- [ ] جلسه 14 — `02-kotlin-oop-and-idioms/session-14-classes-and-objects/` — کلاس و Object
-- [ ] جلسه 15 — `02-kotlin-oop-and-idioms/session-15-constructors-properties/` — Constructor و Property
-- [ ] جلسه 16 — `02-kotlin-oop-and-idioms/session-16-data-sealed-enum/` — Data، Sealed و Enum
-- [ ] جلسه 17 — `02-kotlin-oop-and-idioms/session-17-interfaces-delegation/` — Interface و Delegation
-- [ ] جلسه 18 — `02-kotlin-oop-and-idioms/session-18-generics/` — Generics
-- [ ] جلسه 19 — `02-kotlin-oop-and-idioms/session-19-extension-functions/` — Extension Functions
-- [ ] جلسه 20 — `02-kotlin-oop-and-idioms/session-20-scope-functions/` — Scope Functions
-- [ ] جلسه 21 — `02-kotlin-oop-and-idioms/session-21-operator-overloading/` — Operator Overloading
-- [ ] جلسه 22 — `02-kotlin-oop-and-idioms/session-22-oop-domain-project/` — پروژه دامنه بانکی
+- [x] جلسه 14 — `02-kotlin-oop-and-idioms/session-14-classes-and-objects/` — کلاس و Object
+- [x] جلسه 15 — `02-kotlin-oop-and-idioms/session-15-constructors-properties/` — Constructor و Property
+- [x] جلسه 16 — `02-kotlin-oop-and-idioms/session-16-data-sealed-enum/` — Data، Sealed و Enum
+- [x] جلسه 17 — `02-kotlin-oop-and-idioms/session-17-interfaces-delegation/` — Interface و Delegation
+- [x] جلسه 18 — `02-kotlin-oop-and-idioms/session-18-generics/` — Generics
+- [x] جلسه 19 — `02-kotlin-oop-and-idioms/session-19-extension-functions/` — Extension Functions
+- [x] جلسه 20 — `02-kotlin-oop-and-idioms/session-20-scope-functions/` — Scope Functions
+- [x] جلسه 21 — `02-kotlin-oop-and-idioms/session-21-operator-overloading/` — Operator Overloading
+- [x] جلسه 22 — `02-kotlin-oop-and-idioms/session-22-oop-domain-project/` — پروژه دامنه بانکی
 - [ ] جلسه 23 — `03-kotlin-collections-functional/session-23-collections-advanced/` — کالکشن‌های پیشرفته
 - [ ] جلسه 24 — `03-kotlin-collections-functional/session-24-lambdas-hof/` — Lambda و Higher-Order
 - [ ] جلسه 25 — `03-kotlin-collections-functional/session-25-sequences/` — Sequence
