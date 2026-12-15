@@ -4,7 +4,7 @@
 
 ## فازها
 
-- [ ] فاز 1 — راه‌اندازی و مبانی Kotlin (جلسات 1–13)
+- [x] فاز 1 — راه‌اندازی و مبانی Kotlin (جلسات 1–13)
 - [ ] فاز 2 — شی‌گرایی و کالکشن‌های Kotlin (جلسات 14–27)
 - [ ] فاز 3 — Coroutines و Flow (جلسات 28–35)
 - [ ] فاز 4 — مبانی Android (جلسات 36–45)
@@ -25,19 +25,19 @@
 
 ### فاز 1 — راه‌اندازی و مبانی Kotlin
 
-- [ ] جلسه 01 — `00-setup/session-01-android-setup-overview/` — نصب Android Studio و JDK
-- [ ] جلسه 02 — `00-setup/session-02-sdk-emulator-device/` — SDK، Emulator و دیباگ روی دستگاه
-- [ ] جلسه 03 — `00-setup/session-03-first-project-and-git/` — اولین پروژه و Git
-- [ ] جلسه 04 — `01-kotlin-fundamentals/session-04-kotlin-hello-world/` — اولین برنامه Kotlin
-- [ ] جلسه 05 — `01-kotlin-fundamentals/session-05-variables-and-types/` — متغیرها و انواع داده
-- [ ] جلسه 06 — `01-kotlin-fundamentals/session-06-null-safety/` — Null Safety
-- [ ] جلسه 07 — `01-kotlin-fundamentals/session-07-control-flow/` — کنترل جریان
-- [ ] جلسه 08 — `01-kotlin-fundamentals/session-08-functions/` — توابع
-- [ ] جلسه 09 — `01-kotlin-fundamentals/session-09-strings-and-templates/` — رشته‌ها و Template
-- [ ] جلسه 10 — `01-kotlin-fundamentals/session-10-collections-basics/` — کالکشن‌های پایه
-- [ ] جلسه 11 — `01-kotlin-fundamentals/session-11-exceptions-io/` — Exception و I/O
-- [ ] جلسه 12 — `01-kotlin-fundamentals/session-12-stdlib-and-tools/` — کتابخانه استاندارد و ابزارها
-- [ ] جلسه 13 — `01-kotlin-fundamentals/session-13-console-project/` — پروژه کنسولی
+- [x] جلسه 01 — `00-setup/session-01-android-setup-overview/` — نصب Android Studio و JDK
+- [x] جلسه 02 — `00-setup/session-02-sdk-emulator-device/` — SDK، Emulator و دیباگ روی دستگاه
+- [x] جلسه 03 — `00-setup/session-03-first-project-and-git/` — اولین پروژه و Git
+- [x] جلسه 04 — `01-kotlin-fundamentals/session-04-kotlin-hello-world/` — اولین برنامه Kotlin
+- [x] جلسه 05 — `01-kotlin-fundamentals/session-05-variables-and-types/` — متغیرها و انواع داده
+- [x] جلسه 06 — `01-kotlin-fundamentals/session-06-null-safety/` — Null Safety
+- [x] جلسه 07 — `01-kotlin-fundamentals/session-07-control-flow/` — کنترل جریان
+- [x] جلسه 08 — `01-kotlin-fundamentals/session-08-functions/` — توابع
+- [x] جلسه 09 — `01-kotlin-fundamentals/session-09-strings-and-templates/` — رشته‌ها و Template
+- [x] جلسه 10 — `01-kotlin-fundamentals/session-10-collections-basics/` — کالکشن‌های پایه
+- [x] جلسه 11 — `01-kotlin-fundamentals/session-11-exceptions-io/` — Exception و I/O
+- [x] جلسه 12 — `01-kotlin-fundamentals/session-12-stdlib-and-tools/` — کتابخانه استاندارد و ابزارها
+- [x] جلسه 13 — `01-kotlin-fundamentals/session-13-console-project/` — پروژه کنسولی
 ### فاز 2 — شی‌گرایی و کالکشن‌های Kotlin
 
 - [ ] جلسه 14 — `02-kotlin-oop-and-idioms/session-14-classes-and-objects/` — کلاس و Object
