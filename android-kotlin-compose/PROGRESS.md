@@ -8,7 +8,7 @@
 - [x] فاز 2 — شی‌گرایی و کالکشن‌های Kotlin (جلسات 14–27)
 - [x] فاز 3 — Coroutines و Flow (جلسات 28–35)
 - [x] فاز 4 — مبانی Android (جلسات 36–45)
-- [ ] فاز 5 — مبانی Compose (جلسات 46–53)
+- [x] فاز 5 — مبانی Compose (جلسات 46–53)
 - [ ] فاز 6 — Layoutها و لیست‌ها (جلسات 54–61)
 - [ ] فاز 7 — تم و State/Side-Effects (جلسات 62–74)
 - [ ] فاز 8 — Navigation، انیمیشن و فرم‌ها (جلسات 75–91)
@@ -78,14 +78,14 @@
 - [x] جلسه 45 — `05-android-fundamentals/session-45-debugging-and-logcat/` — دیباگ و Logcat
 ### فاز 5 — مبانی Compose
 
-- [ ] جلسه 46 — `06-compose-basics/session-46-composable-functions/` — Composable و Recomposition
-- [ ] جلسه 47 — `06-compose-basics/session-47-remember-and-state/` — State و remember
-- [ ] جلسه 48 — `06-compose-basics/session-48-basic-components/` — کامپوننت‌های پایه
-- [ ] جلسه 49 — `06-compose-basics/session-49-modifier/` — Modifier
-- [ ] جلسه 50 — `06-compose-basics/session-50-recomposition-deep/` — Recomposition عمیق و Stability
-- [ ] جلسه 51 — `06-compose-basics/session-51-previews/` — Preview
-- [ ] جلسه 52 — `06-compose-basics/session-52-state-hoisting-udf/` — State Hoisting و UDF
-- [ ] جلسه 53 — `06-compose-basics/session-53-notes-app-project/` — پروژه اپ Notes
+- [x] جلسه 46 — `06-compose-basics/session-46-composable-functions/` — Composable و Recomposition
+- [x] جلسه 47 — `06-compose-basics/session-47-remember-and-state/` — State و remember
+- [x] جلسه 48 — `06-compose-basics/session-48-basic-components/` — کامپوننت‌های پایه
+- [x] جلسه 49 — `06-compose-basics/session-49-modifier/` — Modifier
+- [x] جلسه 50 — `06-compose-basics/session-50-recomposition-deep/` — Recomposition عمیق و Stability
+- [x] جلسه 51 — `06-compose-basics/session-51-previews/` — Preview
+- [x] جلسه 52 — `06-compose-basics/session-52-state-hoisting-udf/` — State Hoisting و UDF
+- [x] جلسه 53 — `06-compose-basics/session-53-notes-app-project/` — پروژه اپ Notes
 ### فاز 6 — Layoutها و لیست‌ها
 
 - [ ] جلسه 54 — `07-compose-layouts-and-lists/session-54-row-column-box/` — Row، Column و Box
