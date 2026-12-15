@@ -13,7 +13,7 @@
 - [x] فاز 7 — تم و State/Side-Effects (جلسات 62–74)
 - [x] فاز 8 — Navigation، انیمیشن و فرم‌ها (جلسات 75–91)
 - [x] فاز 9 — معماری و Dependency Injection (جلسات 92–104)
-- [ ] فاز 10 — شبکه و دادهٔ محلی (جلسات 105–118)
+- [x] فاز 10 — شبکه و دادهٔ محلی (جلسات 105–118)
 - [ ] فاز 11 — Background و Media/Device (جلسات 119–132)
 - [ ] فاز 12 — Firebase و Adaptive (جلسات 133–144)
 - [ ] فاز 13 — تست و Performance (جلسات 145–156)
@@ -146,20 +146,20 @@
 - [x] جلسه {n} — `14-dependency-injection/session-103-koin-and-comparison/` — Koin و مقایسه
 ### فاز 10 — شبکه و دادهٔ محلی
 
-- [ ] جلسه 104 — `15-networking/session-104-retrofit-basics/` — Retrofit
-- [ ] جلسه 105 — `15-networking/session-105-okhttp-interceptors/` — OkHttp و Interceptor
-- [ ] جلسه 106 — `15-networking/session-106-ktor-client/` — Ktor Client
-- [ ] جلسه 107 — `15-networking/session-107-kotlinx-serialization/` — kotlinx.serialization
-- [ ] جلسه 108 — `15-networking/session-108-network-error-caching/` — Error Handling و Caching شبکه
-- [ ] جلسه 109 — `15-networking/session-109-offline-first-network/` — Offline-First
-- [ ] جلسه 110 — `15-networking/session-110-api-project/` — پروژه API
-- [ ] جلسه 111 — `16-local-data/session-111-room-basics/` — Room مبانی
-- [ ] جلسه 112 — `16-local-data/session-112-room-relations-flow/` — Relations و Flow در Room
-- [ ] جلسه 113 — `16-local-data/session-113-room-migrations/` — Migration در Room
-- [ ] جلسه 114 — `16-local-data/session-114-datastore/` — DataStore
-- [ ] جلسه 115 — `16-local-data/session-115-files-secure-storage/` — فایل و Secure Storage
-- [ ] جلسه 116 — `16-local-data/session-116-paging3/` — Paging 3
-- [ ] جلسه 117 — `16-local-data/session-117-offline-notes-project/` — پروژه یادداشت آفلاین
+- [x] جلسه 104 — `15-networking/session-104-retrofit-basics/` — Retrofit
+- [x] جلسه 105 — `15-networking/session-105-okhttp-interceptors/` — OkHttp و Interceptor
+- [x] جلسه 106 — `15-networking/session-106-ktor-client/` — Ktor Client
+- [x] جلسه 107 — `15-networking/session-107-kotlinx-serialization/` — kotlinx.serialization
+- [x] جلسه 108 — `15-networking/session-108-network-error-caching/` — Error Handling و Caching شبکه
+- [x] جلسه 109 — `15-networking/session-109-offline-first-network/` — Offline-First
+- [x] جلسه 110 — `15-networking/session-110-api-project/` — پروژه API
+- [x] جلسه 111 — `16-local-data/session-111-room-basics/` — Room مبانی
+- [x] جلسه 112 — `16-local-data/session-112-room-relations-flow/` — Relations و Flow در Room
+- [x] جلسه 113 — `16-local-data/session-113-room-migrations/` — Migration در Room
+- [x] جلسه 114 — `16-local-data/session-114-datastore/` — DataStore
+- [x] جلسه 115 — `16-local-data/session-115-files-secure-storage/` — فایل و Secure Storage
+- [x] جلسه 116 — `16-local-data/session-116-paging3/` — Paging 3
+- [x] جلسه 117 — `16-local-data/session-117-offline-notes-project/` — پروژه یادداشت آفلاین
 - [ ] جلسه 118 — `17-background-work/session-118-workmanager-basics/` — WorkManager
 ### فاز 11 — Background و Media/Device
 
