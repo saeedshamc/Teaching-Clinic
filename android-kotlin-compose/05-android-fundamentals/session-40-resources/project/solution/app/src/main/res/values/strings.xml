@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Resource App</string>
+    <string name="welcome">Welcome, %1$s!</string>
+    <string name="items_count">You have %1$d items</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">اپ منبع</string>
+    <string name="welcome">خوش آمدی، %1$s!</string>
+    <string name="items_count">شما %1$d آیتم دارید</string>
+</resources>
