@@ -1,3 +1,5 @@
+import kotlin.system.measureTimeMillis
+
 fun main() {
     // require
     fun divide(a: Int, b: Int): Int {
