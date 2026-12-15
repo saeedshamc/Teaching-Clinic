@@ -17,6 +17,6 @@
 - [x] project-15 — ansi-clean
 - [x] project-16 — sql-split
 - [x] project-17 — diff-lines
-- [ ] project-18 — mask-log
-- [ ] project-19 — lint-regex
+- [x] project-18 — mask-log
+- [x] project-19 — lint-regex
 - [ ] project-20 — bench-regex
