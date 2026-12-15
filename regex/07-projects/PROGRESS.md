@@ -5,8 +5,8 @@
 - [x] project-03 — template
 - [x] project-04 — globstar
 - [x] project-05 — grep-lite
-- [ ] project-06 — router
-- [ ] project-07 — redact
+- [x] project-06 — router
+- [x] project-07 — redact
 - [ ] project-08 — config
 - [ ] project-09 — csv-fix
 - [ ] project-10 — url-rewrite
