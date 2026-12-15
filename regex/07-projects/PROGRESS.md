@@ -11,8 +11,8 @@
 - [x] project-09 — csv-fix
 - [x] project-10 — url-rewrite
 - [x] project-11 — date-normalize
-- [ ] project-12 — duration
-- [ ] project-13 — case-convert
+- [x] project-12 — duration
+- [x] project-13 — case-convert
 - [ ] project-14 — search-index
 - [ ] project-15 — ansi-clean
 - [ ] project-16 — sql-split
