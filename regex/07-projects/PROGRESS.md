@@ -19,4 +19,4 @@
 - [x] project-17 — diff-lines
 - [x] project-18 — mask-log
 - [x] project-19 — lint-regex
-- [ ] project-20 — bench-regex
+- [x] project-20 — bench-regex
