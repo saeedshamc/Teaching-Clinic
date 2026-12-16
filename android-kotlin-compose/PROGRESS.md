@@ -176,18 +176,18 @@
 - [x] جلسه 129 — `18-media-and-device-features/session-129-ble-basics/` — Bluetooth LE
 - [x] جلسه 130 — `18-media-and-device-features/session-130-biometric-glance-widgets/` — Biometric و Glance Widget
 - [x] جلسه 131 — `18-media-and-device-features/session-131-photo-gallery-project/` — پروژه گالری عکس
-- [ ] جلسه 132 — `19-firebase-and-backend-services/session-132-firebase-setup-auth/` — Firebase Setup و Auth
-### فاز 12 — Firebase و Adaptive
+- [x] جلسه 132 — `19-firebase-and-backend-services/session-132-firebase-setup-auth/` — Firebase Setup و Auth
+### فاز 12 — Firebase و Adaptive ✅
 
-- [ ] جلسه 133 — `19-firebase-and-backend-services/session-133-firestore/` — Firestore
-- [ ] جلسه 134 — `19-firebase-and-backend-services/session-134-storage-fcm/` — Storage و FCM
-- [ ] جلسه 135 — `19-firebase-and-backend-services/session-135-remote-config-crashlytics/` — Remote Config و Crashlytics
-- [ ] جلسه 136 — `19-firebase-and-backend-services/session-136-analytics-updates-reviews/` — Analytics، In-App Update و Review
-- [ ] جلسه 137 — `19-firebase-and-backend-services/session-137-firebase-chat-project/` — پروژه چت Firebase
-- [ ] جلسه 138 — `20-adaptive-and-multi-form-factor/session-138-window-size-classes/` — Window Size Classes
-- [ ] جلسه 139 — `20-adaptive-and-multi-form-factor/session-139-tablets-foldables/` — تبلت و Foldable
-- [ ] جلسه 140 — `20-adaptive-and-multi-form-factor/session-140-wear-tv-auto/` — Wear OS، TV و Auto
-- [ ] جلسه 141 — `20-adaptive-and-multi-form-factor/session-141-adaptive-project/` — پروژه Adaptive
+- [x] جلسه 133 — `19-firebase-and-backend-services/session-133-firestore/` — Firestore
+- [x] جلسه 134 — `19-firebase-and-backend-services/session-134-storage-fcm/` — Storage و FCM
+- [x] جلسه 135 — `19-firebase-and-backend-services/session-135-remote-config-crashlytics/` — Remote Config و Crashlytics
+- [x] جلسه 136 — `19-firebase-and-backend-services/session-136-analytics-updates-reviews/` — Analytics، In-App Update و Review
+- [x] جلسه 137 — `19-firebase-and-backend-services/session-137-firebase-chat-project/` — پروژه چت Firebase
+- [x] جلسه 138 — `20-adaptive-and-multi-form-factor/session-138-window-size-classes/` — Window Size Classes
+- [x] جلسه 139 — `20-adaptive-and-multi-form-factor/session-139-tablets-foldables/` — تبلت و Foldable
+- [x] جلسه 140 — `20-adaptive-and-multi-form-factor/session-140-wear-tv-auto/` — Wear OS، TV و Auto
+- [x] جلسه 141 — `20-adaptive-and-multi-form-factor/session-141-adaptive-project/` — پروژه Adaptive
 - [ ] جلسه 142 — `21-testing-and-quality/session-142-junit-mockk-turbine/` — JUnit، MockK و Turbine
 - [ ] جلسه 143 — `21-testing-and-quality/session-143-compose-ui-tests/` — Compose UI Test
 - [ ] جلسه 144 — `21-testing-and-quality/session-144-espresso-legacy/` — Espresso (Legacy)
