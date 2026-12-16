@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Legacy Demo</string>
+    <string name="name_hint">نام خود را وارد کنید</string>
+    <string name="save">ذخیره</string>
+</resources>
