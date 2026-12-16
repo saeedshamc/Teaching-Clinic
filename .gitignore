@@ -35,3 +35,8 @@ dart-flutter/**/.packages
 # .NET build artifacts
 **/bin/
 **/obj/
+
+# Android/Gradle build caches
+.gradle/
+**/build/
+local.properties
