@@ -188,14 +188,14 @@
 - [x] جلسه 139 — `20-adaptive-and-multi-form-factor/session-139-tablets-foldables/` — تبلت و Foldable
 - [x] جلسه 140 — `20-adaptive-and-multi-form-factor/session-140-wear-tv-auto/` — Wear OS، TV و Auto
 - [x] جلسه 141 — `20-adaptive-and-multi-form-factor/session-141-adaptive-project/` — پروژه Adaptive
-- [ ] جلسه 142 — `21-testing-and-quality/session-142-junit-mockk-turbine/` — JUnit، MockK و Turbine
-- [ ] جلسه 143 — `21-testing-and-quality/session-143-compose-ui-tests/` — Compose UI Test
-- [ ] جلسه 144 — `21-testing-and-quality/session-144-espresso-legacy/` — Espresso (Legacy)
+- [x] جلسه 142 — `21-testing-and-quality/session-142-junit-mockk-turbine/` — JUnit، MockK و Turbine
+- [x] جلسه 143 — `21-testing-and-quality/session-143-compose-ui-tests/` — Compose UI Test
+- [x] جلسه 144 — `21-testing-and-quality/session-144-espresso-legacy/` — Espresso (Legacy)
 ### فاز 13 — تست و Performance
 
-- [ ] جلسه 145 — `21-testing-and-quality/session-145-screenshot-lint-detekt/` — Screenshot، Lint و detekt
-- [ ] جلسه 146 — `21-testing-and-quality/session-146-tdd-android/` — TDD روی Android
-- [ ] جلسه 147 — `21-testing-and-quality/session-147-testing-project/` — پروژه تست
+- [x] جلسه 145 — `21-testing-and-quality/session-145-screenshot-lint-detekt/` — Screenshot، Lint و detekt
+- [x] جلسه 146 — `21-testing-and-quality/session-146-tdd-android/` — TDD روی Android
+- [x] جلسه 147 — `21-testing-and-quality/session-147-testing-project/` — پروژه تست
 - [ ] جلسه 148 — `22-performance-and-optimization/session-148-android-profiler/` — Android Profiler
 - [ ] جلسه 149 — `22-performance-and-optimization/session-149-macrobenchmark-baseline/` — Macrobenchmark و Baseline Profile
 - [ ] جلسه 150 — `22-performance-and-optimization/session-150-r8-proguard/` — R8 و ProGuard
