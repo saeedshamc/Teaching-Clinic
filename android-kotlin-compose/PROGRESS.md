@@ -191,16 +191,16 @@
 - [x] جلسه 142 — `21-testing-and-quality/session-142-junit-mockk-turbine/` — JUnit، MockK و Turbine
 - [x] جلسه 143 — `21-testing-and-quality/session-143-compose-ui-tests/` — Compose UI Test
 - [x] جلسه 144 — `21-testing-and-quality/session-144-espresso-legacy/` — Espresso (Legacy)
-### فاز 13 — تست و Performance
+### فاز 13 — تست و Performance ✅
 
 - [x] جلسه 145 — `21-testing-and-quality/session-145-screenshot-lint-detekt/` — Screenshot، Lint و detekt
 - [x] جلسه 146 — `21-testing-and-quality/session-146-tdd-android/` — TDD روی Android
 - [x] جلسه 147 — `21-testing-and-quality/session-147-testing-project/` — پروژه تست
-- [ ] جلسه 148 — `22-performance-and-optimization/session-148-android-profiler/` — Android Profiler
-- [ ] جلسه 149 — `22-performance-and-optimization/session-149-macrobenchmark-baseline/` — Macrobenchmark و Baseline Profile
-- [ ] جلسه 150 — `22-performance-and-optimization/session-150-r8-proguard/` — R8 و ProGuard
-- [ ] جلسه 151 — `22-performance-and-optimization/session-151-compose-performance/` — Performance در Compose
-- [ ] جلسه 152 — `22-performance-and-optimization/session-152-performance-project/` — پروژه بهینه‌سازی
+- [x] جلسه 148 — `22-performance-and-optimization/session-148-android-profiler/` — Android Profiler
+- [x] جلسه 149 — `22-performance-and-optimization/session-149-macrobenchmark-baseline/` — Macrobenchmark و Baseline Profile
+- [x] جلسه 150 — `22-performance-and-optimization/session-150-r8-proguard/` — R8 و ProGuard
+- [x] جلسه 151 — `22-performance-and-optimization/session-151-compose-performance/` — Performance در Compose
+- [x] جلسه 152 — `22-performance-and-optimization/session-152-performance-project/` — پروژه بهینه‌سازی
 - [ ] جلسه 153 — `23-security/session-153-keystore-encrypted-storage/` — Keystore و Encrypted Storage
 - [ ] جلسه 154 — `23-security/session-154-network-security-config/` — Network Security Config
 - [ ] جلسه 155 — `23-security/session-155-secure-coding-owasp/` — Secure Coding و OWASP
