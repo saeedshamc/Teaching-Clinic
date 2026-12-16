@@ -1,0 +1,2 @@
+-keep class com.example.template.ApiConfig { *; }
+-keepattributes *Annotation*, Signature

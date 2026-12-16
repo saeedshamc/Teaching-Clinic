@@ -1,0 +1,3 @@
+# Copy to local.properties and fill real values — NEVER commit local.properties
+API_KEY=your-api-key-here
+API_BASE_URL=https://api.example.com
