@@ -201,19 +201,19 @@
 - [x] جلسه 150 — `22-performance-and-optimization/session-150-r8-proguard/` — R8 و ProGuard
 - [x] جلسه 151 — `22-performance-and-optimization/session-151-compose-performance/` — Performance در Compose
 - [x] جلسه 152 — `22-performance-and-optimization/session-152-performance-project/` — پروژه بهینه‌سازی
-- [ ] جلسه 153 — `23-security/session-153-keystore-encrypted-storage/` — Keystore و Encrypted Storage
-- [ ] جلسه 154 — `23-security/session-154-network-security-config/` — Network Security Config
-- [ ] جلسه 155 — `23-security/session-155-secure-coding-owasp/` — Secure Coding و OWASP
-- [ ] جلسه 156 — `23-security/session-156-obfuscation-secrets/` — Obfuscation و مدیریت Secrets
-### فاز 14 — امنیت و Gradle
+- [x] جلسه 153 — `23-security/session-153-keystore-encrypted-storage/` — Keystore و Encrypted Storage
+- [x] جلسه 154 — `23-security/session-154-network-security-config/` — Network Security Config
+- [x] جلسه 155 — `23-security/session-155-secure-coding-owasp/` — Secure Coding و OWASP
+- [x] جلسه 156 — `23-security/session-156-obfuscation-secrets/` — Obfuscation و مدیریت Secrets
+### فاز 14 — امنیت و Gradle ✅ (بخش امنیت؛ جلسات ۱۵۷–۱۶۳) — ادامه در فاز ۱۵
 
-- [ ] جلسه 157 — `23-security/session-157-security-project/` — پروژه امنیت
-- [ ] جلسه 158 — `24-gradle-and-build-systems/session-158-gradle-kotlin-dsl/` — Gradle Kotlin DSL
-- [ ] جلسه 159 — `24-gradle-and-build-systems/session-159-version-catalogs/` — Version Catalog
-- [ ] جلسه 160 — `24-gradle-and-build-systems/session-160-ksp-and-kapt-legacy/` — KSP و kapt قدیمی
-- [ ] جلسه 161 — `24-gradle-and-build-systems/session-161-build-variants-flavors/` — Build Variants و Flavors
-- [ ] جلسه 162 — `24-gradle-and-build-systems/session-162-multi-module-convention-plugins/` — Multi-Module و Convention Plugin
-- [ ] جلسه 163 — `24-gradle-and-build-systems/session-163-gradle-project/` — پروژه Gradle
+- [x] جلسه 157 — `23-security/session-157-security-project/` — پروژه امنیت
+- [x] جلسه 158 — `24-gradle-and-build-systems/session-158-gradle-kotlin-dsl/` — Gradle Kotlin DSL
+- [x] جلسه 159 — `24-gradle-and-build-systems/session-159-version-catalogs/` — Version Catalog
+- [x] جلسه 160 — `24-gradle-and-build-systems/session-160-ksp-and-kapt-legacy/` — KSP و kapt قدیمی
+- [x] جلسه 161 — `24-gradle-and-build-systems/session-161-build-variants-flavors/` — Build Variants و Flavors
+- [x] جلسه 162 — `24-gradle-and-build-systems/session-162-multi-module-convention-plugins/` — Multi-Module و Convention Plugin
+- [x] جلسه 163 — `24-gradle-and-build-systems/session-163-gradle-project/` — پروژه Gradle
 - [ ] جلسه 164 — `25-legacy-android/session-164-xml-views-viewbinding/` — XML Views و ViewBinding
 - [ ] جلسه 165 — `25-legacy-android/session-165-fragments-recyclerview-legacy/` — Fragment و RecyclerView (Legacy)
 - [ ] جلسه 166 — `25-legacy-android/session-166-asynctask-deprecated/` — AsyncTask و APIهای منسوخ
