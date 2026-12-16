@@ -160,22 +160,22 @@
 - [x] جلسه 115 — `16-local-data/session-115-files-secure-storage/` — فایل و Secure Storage
 - [x] جلسه 116 — `16-local-data/session-116-paging3/` — Paging 3
 - [x] جلسه 117 — `16-local-data/session-117-offline-notes-project/` — پروژه یادداشت آفلاین
-- [ ] جلسه 118 — `17-background-work/session-118-workmanager-basics/` — WorkManager
-### فاز 11 — Background و Media/Device
+- [x] جلسه 118 — `17-background-work/session-118-workmanager-basics/` — WorkManager
+### فاز 11 — Background و Media/Device ✅
 
-- [ ] جلسه 119 — `17-background-work/session-119-foreground-services/` — Foreground Service
-- [ ] جلسه 120 — `17-background-work/session-120-alarms-broadcasts/` — Alarm و BroadcastReceiver
-- [ ] جلسه 121 — `17-background-work/session-121-notifications/` — Notification
-- [ ] جلسه 122 — `17-background-work/session-122-services-job-scheduler/` — Serviceها و JobScheduler
-- [ ] جلسه 123 — `17-background-work/session-123-sync-worker-project/` — پروژه Sync Worker
-- [ ] جلسه 124 — `18-media-and-device-features/session-124-coil-images/` — Coil و Image Loading
-- [ ] جلسه 125 — `18-media-and-device-features/session-125-camerax/` — CameraX
-- [ ] جلسه 126 — `18-media-and-device-features/session-126-media3-exoplayer/` — Media3 و ExoPlayer
-- [ ] جلسه 127 — `18-media-and-device-features/session-127-location-maps/` — Location و Maps
-- [ ] جلسه 128 — `18-media-and-device-features/session-128-sensors/` — Sensors
-- [ ] جلسه 129 — `18-media-and-device-features/session-129-ble-basics/` — Bluetooth LE
-- [ ] جلسه 130 — `18-media-and-device-features/session-130-biometric-glance-widgets/` — Biometric و Glance Widget
-- [ ] جلسه 131 — `18-media-and-device-features/session-131-photo-gallery-project/` — پروژه گالری عکس
+- [x] جلسه 119 — `17-background-work/session-119-foreground-services/` — Foreground Service
+- [x] جلسه 120 — `17-background-work/session-120-alarms-broadcasts/` — Alarm و BroadcastReceiver
+- [x] جلسه 121 — `17-background-work/session-121-notifications/` — Notification
+- [x] جلسه 122 — `17-background-work/session-122-services-job-scheduler/` — Serviceها و JobScheduler
+- [x] جلسه 123 — `17-background-work/session-123-sync-worker-project/` — پروژه Sync Worker
+- [x] جلسه 124 — `18-media-and-device-features/session-124-coil-images/` — Coil و Image Loading
+- [x] جلسه 125 — `18-media-and-device-features/session-125-camerax/` — CameraX
+- [x] جلسه 126 — `18-media-and-device-features/session-126-media3-exoplayer/` — Media3 و ExoPlayer
+- [x] جلسه 127 — `18-media-and-device-features/session-127-location-maps/` — Location و Maps
+- [x] جلسه 128 — `18-media-and-device-features/session-128-sensors/` — Sensors
+- [x] جلسه 129 — `18-media-and-device-features/session-129-ble-basics/` — Bluetooth LE
+- [x] جلسه 130 — `18-media-and-device-features/session-130-biometric-glance-widgets/` — Biometric و Glance Widget
+- [x] جلسه 131 — `18-media-and-device-features/session-131-photo-gallery-project/` — پروژه گالری عکس
 - [ ] جلسه 132 — `19-firebase-and-backend-services/session-132-firebase-setup-auth/` — Firebase Setup و Auth
 ### فاز 12 — Firebase و Adaptive
 
