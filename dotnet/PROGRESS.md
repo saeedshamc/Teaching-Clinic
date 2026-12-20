@@ -179,5 +179,5 @@
 - [x] ۱۴۷ Monitoring و OpenTelemetry
 ### Capstone (۱۴۸–۱۵۰)
 - [x] ۱۴۸ اپ دسکتاپ
-- [ ] ۱۴۹ وب API با دیتابیس
-- [ ] ۱۵۰ Worker Service
+- [x] ۱۴۹ وب API با دیتابیس
+- [x] ۱۵۰ Worker Service
