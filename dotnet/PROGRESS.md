@@ -167,17 +167,17 @@
 
 ## فاز ۱۰ — امنیت، DevOps و Capstone (۱۳۹–۱۵۰)
 ### Security (۱۳۹–۱۴۲)
-- [ ] ۱۳۹ Hashing و رمزنگاری
-- [ ] ۱۴۰ Security Header و CORS
-- [ ] ۱۴۱ مدیریت Secrets
-- [ ] ۱۴۲ OWASP برای .NET
+- [x] ۱۳۹ Hashing و رمزنگاری
+- [x] ۱۴۰ Security Header و CORS
+- [x] ۱۴۱ مدیریت Secrets
+- [x] ۱۴۲ OWASP برای .NET
 ### DevOps (۱۴۳–۱۴۷)
-- [ ] ۱۴۳ Docker برای .NET
-- [ ] ۱۴۴ GitHub Actions CI
-- [ ] ۱۴۵ Publish و Deploy
-- [ ] ۱۴۶ Azure App Service
-- [ ] ۱۴۷ Monitoring و OpenTelemetry
+- [x] ۱۴۳ Docker برای .NET
+- [x] ۱۴۴ GitHub Actions CI
+- [x] ۱۴۵ Publish و Deploy
+- [x] ۱۴۶ Azure App Service
+- [x] ۱۴۷ Monitoring و OpenTelemetry
 ### Capstone (۱۴۸–۱۵۰)
-- [ ] ۱۴۸ اپ دسکتاپ
+- [x] ۱۴۸ اپ دسکتاپ
 - [ ] ۱۴۹ وب API با دیتابیس
 - [ ] ۱۵۰ Worker Service

@@ -1,0 +1,57 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:ClinicDesktop148"
+             x:Class="ClinicDesktop148.MainPage"
+             x:DataType="vm:MainViewModel"
+             Title="Clinic Desktop">
+    <ScrollView>
+        <VerticalStackLayout Padding="16" Spacing="12">
+
+            <Label Text="Clinic Patient Manager"
+                   FontSize="28" FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+
+            <Border StrokeShape="RoundRectangle 8" Padding="12"
+                    BackgroundColor="{StaticResource Secondary}">
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="Add New Patient" FontAttributes="Bold" />
+                    <Entry Placeholder="Name" Text="{Binding Name}" />
+                    <Entry Placeholder="Age" Keyboard="Numeric" Text="{Binding Age}" />
+                    <Entry Placeholder="Phone" Keyboard="Telephone" Text="{Binding Phone}" />
+                    <Entry Placeholder="Diagnosis" Text="{Binding Diagnosis}" />
+                    <Button Text="Add Patient" Command="{Binding AddPatientCommand}"
+                            HorizontalOptions="Fill" />
+                    <Label Text="{Binding Status}" TextColor="Gray"
+                           HorizontalOptions="Center" />
+                </VerticalStackLayout>
+            </Border>
+
+            <Label Text="{Binding Patients.Count, StringFormat='Patients: {0}'}"
+                   FontAttributes="Bold" />
+
+            <CollectionView ItemsSource="{Binding Patients}">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate x:DataType="models:Patient"
+                                  xmlns:models="clr-namespace:ClinicDesktop148.Models">
+                        <Border StrokeShape="RoundRectangle 6" Padding="10"
+                                Margin="0,4" BackgroundColor="White">
+                            <Grid ColumnDefinitions="*,Auto">
+                                <VerticalStackLayout>
+                                    <Label Text="{Binding Name}" FontAttributes="Bold" />
+                                    <Label Text="{Binding Age, StringFormat='Age: {0}'}" />
+                                    <Label Text="{Binding Phone}" />
+                                    <Label Text="{Binding Diagnosis}" TextColor="Gray" />
+                                </VerticalStackLayout>
+                                <Button Grid.Column="1" Text="Delete"
+                                        Command="{Binding Source={RelativeSource AncestorType={x:Type vm:MainViewModel}}, Path=RemovePatientCommand}"
+                                        CommandParameter="{Binding .}"
+                                        VerticalOptions="Center" />
+                            </Grid>
+                        </Border>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
