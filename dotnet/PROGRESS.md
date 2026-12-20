@@ -165,7 +165,7 @@
 - [x] ۱۳۷ Profiling و Diagnostics
 - [x] ۱۳۸ BenchmarkDotNet
 
-## فاز ۱۰ — امنیت، DevOps و Capstone (۱۳۹–۱۵۰)
+## فاز ۱۰ — امنیت، DevOps و Capstone (۱۳۹–۱۵۰) ✅
 ### Security (۱۳۹–۱۴۲)
 - [x] ۱۳۹ Hashing و رمزنگاری
 - [x] ۱۴۰ Security Header و CORS
