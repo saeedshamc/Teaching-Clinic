@@ -14,12 +14,12 @@
 - [x] فاز 8 — Navigation، انیمیشن و فرم‌ها (جلسات 75–91)
 - [x] فاز 9 — معماری و Dependency Injection (جلسات 92–104)
 - [x] فاز 10 — شبکه و دادهٔ محلی (جلسات 105–118)
-- [ ] فاز 11 — Background و Media/Device (جلسات 119–132)
-- [ ] فاز 12 — Firebase و Adaptive (جلسات 133–144)
-- [ ] فاز 13 — تست و Performance (جلسات 145–156)
-- [ ] فاز 14 — امنیت و Gradle (جلسات 157–167)
-- [ ] فاز 15 — Legacy، KMP و انتشار (جلسات 168–183)
-- [ ] فاز 16 — پروژه‌های نهایی (Capstone) (جلسات 179–182)
+- [x] فاز 11 — Background و Media/Device (جلسات 119–132)
+- [x] فاز 12 — Firebase و Adaptive (جلسات 133–144)
+- [x] فاز 13 — تست و Performance (جلسات 145–156)
+- [x] فاز 14 — امنیت و Gradle (جلسات 157–167)
+- [x] فاز 15 — Legacy، KMP و انتشار (جلسات 168–183)
+- [x] فاز 16 — پروژه‌های نهایی (Capstone) (جلسات 179–182)
 
 ## جلسات
 
@@ -193,8 +193,8 @@
 - [x] جلسه 144 — `21-testing-and-quality/session-144-espresso-legacy/` — Espresso (Legacy)
 ### فاز 13 — تست و Performance ✅
 
-- [x] جلسه 145 — `21-testing-and-quality/session-145-screenshot-lint-detekt/` — Screenshot، Lint و detekt
-- [x] جلسه 146 — `21-testing-and-quality/session-146-tdd-android/` — TDD روی Android
+- [x] جلسه 145 — `21-testing-and-quality/session-145-screenshot-tests/` — Screenshot، Lint و detekt
+- [x] جلسه 146 — `21-testing-and-quality/session-146-lint-detekt-ktlint/` — TDD روی Android
 - [x] جلسه 147 — `21-testing-and-quality/session-147-testing-project/` — پروژه تست
 - [x] جلسه 148 — `22-performance-and-optimization/session-148-android-profiler/` — Android Profiler
 - [x] جلسه 149 — `22-performance-and-optimization/session-149-macrobenchmark-baseline/` — Macrobenchmark و Baseline Profile
@@ -205,7 +205,7 @@
 - [x] جلسه 154 — `23-security/session-154-network-security-config/` — Network Security Config
 - [x] جلسه 155 — `23-security/session-155-secure-coding-owasp/` — Secure Coding و OWASP
 - [x] جلسه 156 — `23-security/session-156-obfuscation-secrets/` — Obfuscation و مدیریت Secrets
-### فاز 14 — امنیت و Gradle ✅ (بخش امنیت؛ جلسات ۱۵۷–۱۶۳) — ادامه در فاز ۱۵
+### فاز 14 — امنیت و Gradle ✅
 
 - [x] جلسه 157 — `23-security/session-157-security-project/` — پروژه امنیت
 - [x] جلسه 158 — `24-gradle-and-build-systems/session-158-gradle-kotlin-dsl/` — Gradle Kotlin DSL
@@ -213,27 +213,27 @@
 - [x] جلسه 160 — `24-gradle-and-build-systems/session-160-ksp-and-kapt-legacy/` — KSP و kapt قدیمی
 - [x] جلسه 161 — `24-gradle-and-build-systems/session-161-build-variants-flavors/` — Build Variants و Flavors
 - [x] جلسه 162 — `24-gradle-and-build-systems/session-162-multi-module-convention-plugins/` — Multi-Module و Convention Plugin
-- [x] جلسه 163 — `24-gradle-and-build-systems/session-163-gradle-project/` — پروژه Gradle
-- [ ] جلسه 164 — `25-legacy-android/session-164-xml-views-viewbinding/` — XML Views و ViewBinding
-- [ ] جلسه 165 — `25-legacy-android/session-165-fragments-recyclerview-legacy/` — Fragment و RecyclerView (Legacy)
-- [ ] جلسه 166 — `25-legacy-android/session-166-asynctask-deprecated/` — AsyncTask و APIهای منسوخ
-- [ ] جلسه 167 — `25-legacy-android/session-167-java-interop/` — Java Interop
-### فاز 15 — Legacy، KMP و انتشار
+- [x] جلسه 163 — `24-gradle-and-build-systems/session-163-gradle-capstone/` — پروژه Gradle
+- [x] جلسه 164 — `25-legacy-android/session-164-xml-views-viewbinding/` — XML Views و ViewBinding
+- [x] جلسه 165 — `25-legacy-android/session-165-fragments-recyclerview-legacy/` — Fragment و RecyclerView (Legacy)
+- [x] جلسه 166 — `25-legacy-android/session-166-asynctask-deprecated/` — AsyncTask و APIهای منسوخ
+- [x] جلسه 167 — `25-legacy-android/session-167-java-interop/` — Java Interop
+### فاز 15 — Legacy، KMP و انتشار ✅
 
-- [ ] جلسه 168 — `25-legacy-android/session-168-compose-interop/` — Compose Interop
-- [ ] جلسه 169 — `25-legacy-android/session-169-legacy-to-compose-migration/` — مهاجرت Legacy به Compose
-- [ ] جلسه 170 — `26-kotlin-multiplatform-intro/session-170-kmp-overview/` — Kotlin Multiplatform Overview
-- [ ] جلسه 171 — `26-kotlin-multiplatform-intro/session-171-compose-multiplatform/` — Compose Multiplatform
-- [ ] جلسه 172 — `26-kotlin-multiplatform-intro/session-172-kmp-project/` — پروژه KMP
-- [ ] جلسه 173 — `27-publishing-and-cicd/session-173-signing-and-keystore/` — Signing و Keystore
-- [ ] جلسه 174 — `27-publishing-and-cicd/session-174-app-bundle-play-console/` — AAB و Play Console
-- [ ] جلسه 175 — `27-publishing-and-cicd/session-175-release-tracks-versioning/` — Release Tracks و Versioning
-- [ ] جلسه 176 — `27-publishing-and-cicd/session-176-github-actions-android/` — GitHub Actions برای Android
-- [ ] جلسه 177 — `27-publishing-and-cicd/session-177-firebase-app-distribution/` — Firebase App Distribution
-- [ ] جلسه 178 — `27-publishing-and-cicd/session-178-publish-project/` — پروژه انتشار
-### فاز 16 — Capstone
+- [x] جلسه 168 — `25-legacy-android/session-168-compose-interop/` — Compose Interop
+- [x] جلسه 169 — `25-legacy-android/session-169-legacy-to-compose-migration/` — مهاجرت Legacy به Compose
+- [x] جلسه 170 — `26-kotlin-multiplatform-intro/session-170-kmp-overview/` — Kotlin Multiplatform Overview
+- [x] جلسه 171 — `26-kotlin-multiplatform-intro/session-171-compose-multiplatform/` — Compose Multiplatform
+- [x] جلسه 172 — `26-kotlin-multiplatform-intro/session-172-kmp-project/` — پروژه KMP
+- [x] جلسه 173 — `27-publishing-and-cicd/session-173-signing-and-keystore/` — Signing و Keystore
+- [x] جلسه 174 — `27-publishing-and-cicd/session-174-app-bundle-play-console/` — AAB و Play Console
+- [x] جلسه 175 — `27-publishing-and-cicd/session-175-release-tracks-versioning/` — Release Tracks و Versioning
+- [x] جلسه 176 — `27-publishing-and-cicd/session-176-github-actions-android/` — GitHub Actions برای Android
+- [x] جلسه 177 — `27-publishing-and-cicd/session-177-firebase-app-distribution/` — Firebase App Distribution
+- [x] جلسه 178 — `27-publishing-and-cicd/session-178-publish-project/` — پروژه انتشار
+### فاز 16 — Capstone ✅
 
-- [ ] جلسه 179 — `99-capstone-projects/session-179-capstone-offline-first/` — اپ آفلاین‌محور کلینیک
-- [ ] جلسه 180 — `99-capstone-projects/session-180-capstone-realtime-firebase/` — اپ چت Real-time با Firebase
-- [ ] جلسه 181 — `99-capstone-projects/session-181-capstone-clean-arch-multimodule/` — اپ Multi-Module Clean Architecture
-- [ ] جلسه 182 — `99-capstone-projects/session-182-capstone-final/` — پروژه نهایی ترکیبی
+- [x] جلسه 179 — `99-capstone-projects/session-179-capstone-offline-first/` — اپ آفلاین‌محور کلینیک
+- [x] جلسه 180 — `99-capstone-projects/session-180-capstone-realtime-firebase/` — اپ چت Real-time با Firebase
+- [x] جلسه 181 — `99-capstone-projects/session-181-capstone-clean-arch-multimodule/` — اپ Multi-Module Clean Architecture
+- [x] جلسه 182 — `99-capstone-projects/session-182-capstone-final/` — پروژه نهایی ترکیبی

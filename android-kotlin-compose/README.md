@@ -195,8 +195,8 @@
 - 144. `21-testing-and-quality/session-144-espresso-legacy/` — Espresso (Legacy)
 
 ### فاز 13 — تست و Performance (145–156)
-- 145. `21-testing-and-quality/session-145-screenshot-lint-detekt/` — Screenshot، Lint و detekt
-- 146. `21-testing-and-quality/session-146-tdd-android/` — TDD روی Android
+- 145. `21-testing-and-quality/session-145-screenshot-tests/` — Screenshot، Lint و detekt
+- 146. `21-testing-and-quality/session-146-lint-detekt-ktlint/` — TDD روی Android
 - 147. `21-testing-and-quality/session-147-testing-project/` — پروژه تست
 - 148. `22-performance-and-optimization/session-148-android-profiler/` — Android Profiler
 - 149. `22-performance-and-optimization/session-149-macrobenchmark-baseline/` — Macrobenchmark و Baseline Profile
@@ -215,7 +215,7 @@
 - 160. `24-gradle-and-build-systems/session-160-ksp-and-kapt-legacy/` — KSP و kapt قدیمی
 - 161. `24-gradle-and-build-systems/session-161-build-variants-flavors/` — Build Variants و Flavors
 - 162. `24-gradle-and-build-systems/session-162-multi-module-convention-plugins/` — Multi-Module و Convention Plugin
-- 163. `24-gradle-and-build-systems/session-163-gradle-project/` — پروژه Gradle
+- 163. `24-gradle-and-build-systems/session-163-gradle-capstone/` — پروژه Gradle
 - 164. `25-legacy-android/session-164-xml-views-viewbinding/` — XML Views و ViewBinding
 - 165. `25-legacy-android/session-165-fragments-recyclerview-legacy/` — Fragment و RecyclerView (Legacy)
 - 166. `25-legacy-android/session-166-asynctask-deprecated/` — AsyncTask و APIهای منسوخ
