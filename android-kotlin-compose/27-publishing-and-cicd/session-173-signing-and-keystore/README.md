@@ -1,6 +1,6 @@
 # جلسهٔ ۱۷۳ — Signing و Keystore
 
-## اهداف یادARNING
+## اهداف یادگیری
 - فهم APK/AAB signing و چرا لازم است
 - ساخت release keystore با `keytool`
 - `signingConfigs` در Gradle بدون hardcode secrets
