@@ -1,0 +1,41 @@
+# /etc/ssh/sshd_config — HARDENED LAB EXAMPLE
+# Test: sshd -t ; Apply: systemctl reload ssh
+
+# --- network ---
+Port 2222
+ListenAddress 0.0.0.0
+AddressFamily inet
+
+# --- crypto ---
+KexAlgorithms curve25519-sha256,curve25519-sha256@libssh.org,diffie-hellman-group16-sha512
+Ciphers chacha20-poly1305@openssh.com,aes256-gcm@openssh.com,aes128-gcm@openssh.com
+MACs hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com
+HostKeyAlgorithms ssh-ed25519,rsa-sha2-512,rsa-sha2-256
+
+# --- auth ---
+PermitRootLogin prohibit-password        # key-only for root
+PasswordAuthentication no
+PubkeyAuthentication yes
+AuthenticationMethods publickey
+MaxAuthTries 3
+MaxSessions 4
+LoginGraceTime 30
+PermitEmptyPasswords no
+ChallengeResponseAuthentication no
+UsePAM yes
+
+# --- session ---
+ClientAliveInterval 300
+ClientAliveCountMax 2
+AllowTcpForwarding no
+X11Forwarding no
+AllowAgentForwarding no
+PermitTunnel no
+GatewayPorts no
+
+# --- misc ---
+Banner /etc/ssh/banner.txt
+PrintMotd no
+LogLevel VERBOSE
+SyslogFacility AUTH
+Subsystem sftp /usr/lib/openssh/sftp-server
