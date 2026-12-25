@@ -58,7 +58,7 @@
 - [x] ۳۱ cicd-concepts
 - [x] ۳۲ git-branching-trunk-based
 - [x] ۳۳ gha-workflows-basics
-- [ ] ۳۴ gha-matrix-cache-artifacts
+- [x] ۳۴ gha-matrix-cache-artifacts
 - [ ] ۳۵ gha-secrets-environments
 - [ ] ۳۶ gha-reusable-composite
 - [ ] ۳۷ gha-self-hosted-runners

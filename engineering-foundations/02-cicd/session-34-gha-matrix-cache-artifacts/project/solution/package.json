@@ -1,0 +1,1 @@
+{"name":"m","version":"1.0.0","scripts":{"test":"node -e \"console.log('ok')\"","build":"mkdir -p dist && echo x > dist/out.txt"}}
