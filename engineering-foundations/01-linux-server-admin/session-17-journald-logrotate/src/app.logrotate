@@ -1,0 +1,17 @@
+# /etc/logrotate.d/ef-app — sample for the demo app
+/var/log/ef-app/*.log {
+    daily
+    rotate 14
+    missingok
+    notifempty
+    compress
+    delaycompress
+    dateext
+    dateformat -%Y%m%d
+    create 0640 app adm
+    sharedscripts
+    postrotate
+        # tell the app to reopen log files (app-specific)
+        /bin/systemctl reload ef-app.service >/dev/null 2>&1 || true
+    endscript
+}
