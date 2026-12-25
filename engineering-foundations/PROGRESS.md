@@ -19,21 +19,21 @@
 
 ### فاز ۱ — Setup + Linux I
 
-- [ ] ۱ lab-environment
-- [ ] ۲ install-python-node-tools
-- [ ] ۳ git-repo-conventions
-- [ ] ۴ shell-basics
-- [ ] ۵ filesystem-hierarchy
-- [ ] ۶ text-tools-grep-sed-awk
-- [ ] ۷ find-xargs-pipes
-- [ ] ۸ users-groups
-- [ ] ۹ permissions-ownership
-- [ ] ۱۰ acl-advanced-permissions
-- [ ] ۱۱ sudo-privilege
-- [ ] ۱۲ package-management
-- [ ] ۱۳ processes-signals
-- [ ] ۱۴ cron-systemd-timers
-- [ ] ۱۵ systemd-services-part1
+- [x] ۱ lab-environment
+- [x] ۲ install-python-node-tools
+- [x] ۳ git-repo-conventions
+- [x] ۴ shell-basics
+- [x] ۵ filesystem-hierarchy
+- [x] ۶ text-tools-grep-sed-awk
+- [x] ۷ find-xargs-pipes
+- [x] ۸ users-groups
+- [x] ۹ permissions-ownership
+- [x] ۱۰ acl-advanced-permissions
+- [x] ۱۱ sudo-privilege
+- [x] ۱۲ package-management
+- [x] ۱۳ processes-signals
+- [x] ۱۴ cron-systemd-timers
+- [x] ۱۵ systemd-services-part1
 
 ### فاز ۲ — Linux II
 
