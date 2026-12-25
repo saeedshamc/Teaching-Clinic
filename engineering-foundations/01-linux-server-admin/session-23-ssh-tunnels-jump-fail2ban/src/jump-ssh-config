@@ -1,0 +1,14 @@
+# ~/.ssh/config — bastion + jump host setup
+Host bastion
+    HostName bastion.example.com
+    User admin
+    IdentityFile ~/.ssh/bastion_key
+
+Host internal-db
+    HostName 10.0.0.5
+    User dbadmin
+    ProxyJump bastion
+
+Host internal-web-*
+    User deploy
+    ProxyJump bastion
