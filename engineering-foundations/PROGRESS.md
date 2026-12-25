@@ -1,0 +1,254 @@
+# Engineering Foundations — Progress
+
+## فازها
+
+- [ ] فاز ۱ — Setup + Linux I (1-15)
+- [ ] فاز ۲ — Linux II (16-30)
+- [ ] فاز ۳ — CI/CD (31-50)
+- [ ] فاز ۴ — DSA I (51-70)
+- [ ] فاز ۵ — DSA II (71-90)
+- [ ] فاز ۶ — API Design & REST (91-114)
+- [ ] فاز ۷ — NoSQL & Cache (115-134)
+- [ ] فاز ۸ — Web Security I (135-149)
+- [ ] فاز ۹ — Web Security II (150-164)
+- [ ] فاز ۱۰ — SEO & Performance I (165-179)
+- [ ] فاز ۱۱ — SEO & Performance II (180-194)
+- [ ] فاز ۱۲ — Capstone (195-200)
+
+## جلسات
+
+### فاز ۱ — Setup + Linux I
+
+- [ ] ۱ lab-environment
+- [ ] ۲ install-python-node-tools
+- [ ] ۳ git-repo-conventions
+- [ ] ۴ shell-basics
+- [ ] ۵ filesystem-hierarchy
+- [ ] ۶ text-tools-grep-sed-awk
+- [ ] ۷ find-xargs-pipes
+- [ ] ۸ users-groups
+- [ ] ۹ permissions-ownership
+- [ ] ۱۰ acl-advanced-permissions
+- [ ] ۱۱ sudo-privilege
+- [ ] ۱۲ package-management
+- [ ] ۱۳ processes-signals
+- [ ] ۱۴ cron-systemd-timers
+- [ ] ۱۵ systemd-services-part1
+
+### فاز ۲ — Linux II
+
+- [ ] ۱۶ systemd-services-part2
+- [ ] ۱۷ journald-logrotate
+- [ ] ۱۸ disk-storage
+- [ ] ۱۹ networking-fundamentals
+- [ ] ۲۰ routing-dns-tcpdump
+- [ ] ۲۱ ssh-keys-config
+- [ ] ۲۲ ssh-hardening
+- [ ] ۲۳ ssh-tunnels-jump-fail2ban
+- [ ] ۲۴ firewalls-ufw-nftables
+- [ ] ۲۵ nginx-static-reverse-proxy
+- [ ] ۲۶ nginx-advanced
+- [ ] ۲۷ tls-certbot
+- [ ] ۲۸ monitoring-basics
+- [ ] ۲۹ backups-restore
+- [ ] ۳۰ bash-scripting-deploy
+
+### فاز ۳ — CI/CD
+
+- [ ] ۳۱ cicd-concepts
+- [ ] ۳۲ git-branching-trunk-based
+- [ ] ۳۳ gha-workflows-basics
+- [ ] ۳۴ gha-matrix-cache-artifacts
+- [ ] ۳۵ gha-secrets-environments
+- [ ] ۳۶ gha-reusable-composite
+- [ ] ۳۷ gha-self-hosted-runners
+- [ ] ۳۸ gitlab-ci-basics
+- [ ] ۳۹ gitlab-ci-cache-env-includes
+- [ ] ۴۰ gitlab-ci-runners-advanced
+- [ ] ۴۱ docker-images-registries
+- [ ] ۴۲ test-lint-pipelines
+- [ ] ۴۳ security-scanning-pipelines
+- [ ] ۴۴ deploy-vps-ssh
+- [ ] ۴۵ deploy-vercel-containers
+- [ ] ۴۶ release-automation
+- [ ] ۴۷ deployment-strategies
+- [ ] ۴۸ rollbacks
+- [ ] ۴۹ pipeline-security
+- [ ] ۵۰ pipeline-performance-iac
+
+### فاز ۴ — DSA I
+
+- [ ] ۵۱ complexity-big-o
+- [ ] ۵۲ arrays-strings-basics
+- [ ] ۵۳ two-pointers
+- [ ] ۵۴ sliding-window
+- [ ] ۵۵ hashing-techniques
+- [ ] ۵۶ linked-lists
+- [ ] ۵۷ stacks
+- [ ] ۵۸ queues-deques
+- [ ] ۵۹ recursion-basics
+- [ ] ۶۰ divide-conquer
+- [ ] ۶۱ sorting-basic
+- [ ] ۶۲ sorting-merge-quick
+- [ ] ۶۳ sorting-advanced
+- [ ] ۶۴ searching
+- [ ] ۶۵ binary-search-variants
+- [ ] ۶۶ trees-traversal-bst
+- [ ] ۶۷ bst-operations
+- [ ] ۶۸ balanced-trees
+- [ ] ۶۹ heaps-priority-queues
+- [ ] ۷۰ tries
+
+### فاز ۵ — DSA II
+
+- [ ] ۷۱ graphs-intro
+- [ ] ۷۲ bfs
+- [ ] ۷۳ dfs
+- [ ] ۷۴ topological-sort
+- [ ] ۷۵ shortest-paths
+- [ ] ۷۶ minimum-spanning-trees
+- [ ] ۷۷ union-find
+- [ ] ۷۸ dp-intro-memoization
+- [ ] ۷۹ dp-knapsack
+- [ ] ۸۰ dp-classic-1
+- [ ] ۸۱ dp-classic-2
+- [ ] ۸۲ dp-interval-bitmask
+- [ ] ۸۳ greedy
+- [ ] ۸۴ backtracking-intro
+- [ ] ۸۵ backtracking-patterns
+- [ ] ۸۶ bit-manipulation
+- [ ] ۸۷ intervals-problems
+- [ ] ۸۸ segment-trees
+- [ ] ۸۹ fenwick-trees
+- [ ] ۹۰ advanced-structures-interview
+
+### فاز ۶ — API Design & REST
+
+- [ ] ۹۱ http-methods-status-headers
+- [ ] ۹۲ http-caching-negotiation
+- [ ] ۹۳ cors-done-right
+- [ ] ۹۴ rest-principles-modeling
+- [ ] ۹۵ url-design
+- [ ] ۹۶ api-versioning
+- [ ] ۹۷ pagination
+- [ ] ۹۸ filtering-sorting-search
+- [ ] ۹۹ error-format-problem-details
+- [ ] ۱۰۰ idempotency-retries
+- [ ] ۱۰۱ bulk-operations
+- [ ] ۱۰۲ file-upload
+- [ ] ۱۰۳ long-running-webhooks
+- [ ] ۱۰۴ openapi-design-first
+- [ ] ۱۰۵ openapi-code-first-docs
+- [ ] ۱۰۶ api-authn-authz
+- [ ] ۱۰۷ rate-limiting-throttling
+- [ ] ۱۰۸ api-caching-etags
+- [ ] ۱۰۹ validation
+- [ ] ۱۱۰ api-testing
+- [ ] ۱۱۱ mocking-contract
+- [ ] ۱۱۲ drf-implementation
+- [ ] ۱۱۳ nextjs-route-handlers
+- [ ] ۱۱۴ api-ecosystem-ops
+
+### فاز ۷ — NoSQL & Cache
+
+- [ ] ۱۱۵ sql-vs-nosql
+- [ ] ۱۱۶ mongodb-crud
+- [ ] ۱۱۷ mongodb-schema-design
+- [ ] ۱۱۸ mongodb-indexes
+- [ ] ۱۱۹ mongodb-aggregation
+- [ ] ۱۲۰ mongodb-transactions-replica
+- [ ] ۱۲۱ mongodb-performance-backups
+- [ ] ۱۲۲ redis-data-types
+- [ ] ۱۲۳ redis-ttl-expiration
+- [ ] ۱۲۴ caching-patterns
+- [ ] ۱۲۵ cache-invalidation
+- [ ] ۱۲۶ redis-pubsub-streams
+- [ ] ۱۲۷ rate-limiting-redis
+- [ ] ۱۲۸ distributed-locks
+- [ ] ۱۲۹ sessions-redis
+- [ ] ۱۳۰ redis-persistence
+- [ ] ۱۳۱ replication-cluster
+- [ ] ۱۳۲ eviction-memory
+- [ ] ۱۳۳ integration-django-nextjs
+- [ ] ۱۳۴ caching-layers-consistency
+
+### فاز ۸ — Web Security I
+
+- [ ] ۱۳۵ security-fundamentals-threat-modeling
+- [ ] ۱۳۶ owasp-top10-overview
+- [ ] ۱۳۷ broken-access-control-insecure-design
+- [ ] ۱۳۸ crypto-failures
+- [ ] ۱۳۹ injection-sql-nosql-cmd
+- [ ] ۱۴۰ misconfiguration-vulnerable-components
+- [ ] ۱۴۱ auth-failures-integrity
+- [ ] ۱۴۲ logging-ssrf
+- [ ] ۱۴۳ owasp-api-top10
+- [ ] ۱۴۴ secure-sdlc
+- [ ] ۱۴۵ input-validation-output-encoding
+- [ ] ۱۴۶ xss-deep-dive
+- [ ] ۱۴۷ csrf-defenses
+- [ ] ۱۴۸ ssrf-defenses
+- [ ] ۱۴۹ file-upload-security
+
+### فاز ۹ — Web Security II
+
+- [ ] ۱۵۰ password-hashing
+- [ ] ۱۵۱ sessions-vs-tokens-cookies
+- [ ] ۱۵۲ jwt-structure-signing
+- [ ] ۱۵۳ jwt-refresh-revocation
+- [ ] ۱۵۴ otp-2fa-totp
+- [ ] ۱۵۵ oauth2-oidc
+- [ ] ۱۵۶ rbac-abac
+- [ ] ۱۵۷ api-keys-scopes-abuse
+- [ ] ۱۵۸ security-headers-csp
+- [ ] ۱۵۹ cors-tls-https
+- [ ] ۱۶۰ secrets-management
+- [ ] ۱۶۱ supply-chain-security
+- [ ] ۱۶۲ logging-incident-response
+- [ ] ۱۶۳ container-server-hardening
+- [ ] ۱۶۴ security-testing-disclosure
+
+### فاز ۱۰ — SEO & Performance I
+
+- [ ] ۱۶۵ search-engines-101
+- [ ] ۱۶۶ robots-meta
+- [ ] ۱۶۷ xml-sitemaps
+- [ ] ۱۶۸ canonical-duplicates
+- [ ] ۱۶۹ status-codes-redirects
+- [ ] ۱۷۰ pagination-faceted-nav
+- [ ] ۱۷۱ site-architecture-linking
+- [ ] ۱۷۲ onpage-elements
+- [ ] ۱۷۳ structured-data-intro
+- [ ] ۱۷۴ schema-article-product
+- [ ] ۱۷۵ schema-org-localbusiness
+- [ ] ۱۷۶ schema-faq-breadcrumb
+- [ ] ۱۷۷ core-web-vitals-overview
+- [ ] ۱۷۸ lcp-fixes
+- [ ] ۱۷۹ inp-cls-fixes
+
+### فاز ۱۱ — SEO & Performance II
+
+- [ ] ۱۸۰ image-optimization
+- [ ] ۱۸۱ font-js-css-optimization
+- [ ] ۱۸۲ caching-cdn
+- [ ] ۱۸۳ rendering-strategies-seo
+- [ ] ۱۸۴ javascript-seo-hydration
+- [ ] ۱۸۵ nextjs-metadata-api
+- [ ] ۱۸۶ nextjs-sitemaps-og
+- [ ] ۱۸۷ multilingual-seo-rtl
+- [ ] ۱۸۸ site-migrations-redirects
+- [ ] ۱۸۹ log-file-analysis
+- [ ] ۱۹۰ search-console-analytics
+- [ ] ۱۹۱ lighthouse-webpagetest
+- [ ] ۱۹۲ performance-budgets-ci
+- [ ] ۱۹۳ mobile-accessibility-ranking
+- [ ] ۱۹۴ seo-audit-report
+
+### فاز ۱۲ — Capstone
+
+- [ ] ۱۹۵ capstone-architecture-api
+- [ ] ۱۹۶ capstone-data-cache
+- [ ] ۱۹۷ capstone-server-deploy
+- [ ] ۱۹۸ capstone-cicd
+- [ ] ۱۹۹ capstone-security-review
+- [ ] ۲۰۰ capstone-seo-performance
