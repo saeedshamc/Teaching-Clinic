@@ -1,0 +1,10 @@
+# Minimal always-safe lab stack: an Ubuntu container you can break freely.
+# Usage: docker compose -f lab-compose.yml up -d && docker exec -it lab bash
+services:
+  lab:
+    image: ubuntu:24.04
+    container_name: ef-lab
+    tty: true
+    stdin_open: true
+    volumes:
+      - ./workspace:/workspace
