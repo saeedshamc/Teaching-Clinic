@@ -60,7 +60,7 @@
 - [x] ۳۳ gha-workflows-basics
 - [x] ۳۴ gha-matrix-cache-artifacts
 - [x] ۳۵ gha-secrets-environments
-- [ ] ۳۶ gha-reusable-composite
+- [x] ۳۶ gha-reusable-composite
 - [ ] ۳۷ gha-self-hosted-runners
 - [ ] ۳۸ gitlab-ci-basics
 - [ ] ۳۹ gitlab-ci-cache-env-includes

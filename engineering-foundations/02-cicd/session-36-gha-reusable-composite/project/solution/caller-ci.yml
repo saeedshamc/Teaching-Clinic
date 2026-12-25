@@ -1,0 +1,7 @@
+name: Caller CI
+on: [push]
+jobs:
+  ci:
+    uses: ./.github/workflows/reusable-ci.yml
+    with: {node-version: '22'}
+    secrets: {NPM_TOKEN: "${{ secrets.NPM_TOKEN }}"}
