@@ -1,0 +1,13 @@
+# Engineering Foundations .gitignore additions
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+venv/
+.pytest_cache/
+*.db
+*.sqlite3
+lab-data/
