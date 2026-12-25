@@ -55,7 +55,7 @@
 
 ### فاز ۳ — CI/CD
 
-- [ ] ۳۱ cicd-concepts
+- [x] ۳۱ cicd-concepts
 - [ ] ۳۲ git-branching-trunk-based
 - [ ] ۳۳ gha-workflows-basics
 - [ ] ۳۴ gha-matrix-cache-artifacts
