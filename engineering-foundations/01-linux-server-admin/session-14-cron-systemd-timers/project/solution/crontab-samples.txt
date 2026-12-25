@@ -1,0 +1,17 @@
+# crontab samples — install with: crontab crontab-samples.txt (inside ef-vm)
+# format: minute hour day-of-month month day-of-week command
+
+# every day at 02:30 — backup
+30 2 * * * /usr/local/bin/backup.sh >> /var/log/backup.log 2>&1
+
+# every 15 minutes — health check
+*/15 * * * * /usr/local/bin/healthcheck.sh
+
+# every Monday 09:00 — weekly report
+0 9 * * 1 /usr/local/bin/weekly-report.sh
+
+# first day of month at midnight — cleanup
+0 0 1 * * /usr/local/bin/monthly-cleanup.sh
+
+# every hour at minute 0 on weekdays
+0 * * * 1-5 /usr/local/bin/weekday-task.sh
