@@ -59,7 +59,7 @@
 - [x] ۳۲ git-branching-trunk-based
 - [x] ۳۳ gha-workflows-basics
 - [x] ۳۴ gha-matrix-cache-artifacts
-- [ ] ۳۵ gha-secrets-environments
+- [x] ۳۵ gha-secrets-environments
 - [ ] ۳۶ gha-reusable-composite
 - [ ] ۳۷ gha-self-hosted-runners
 - [ ] ۳۸ gitlab-ci-basics

@@ -1,0 +1,17 @@
+name: Deploy
+on:
+  push: {branches: [main]}
+jobs:
+  staging:
+    runs-on: ubuntu-latest
+    environment: staging
+    steps:
+      - run: echo "deploy staging key=$DEPLOY_KEY" 
+        env: {DEPLOY_KEY: "${{ secrets.STAGING_KEY }}"}
+  production:
+    needs: staging
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - run: echo "deploy prod api=$API_URL"
+        env: {API_URL: "${{ vars.API_URL }}"}
