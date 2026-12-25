@@ -1,0 +1,4 @@
+# ~/.ssh/authorized_keys — one key per line: options keytype base64 comment
+# options (comma-separated, optional): from="ip",no-pty,no-agent-forwarding,command="..."
+from="192.168.1.0/24",no-pty ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDemoKey deploy@laptop
+ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQCdemo admin@server

@@ -1,0 +1,20 @@
+# ~/.ssh/config — Host aliases
+Host ef-vm
+    HostName 192.168.1.100
+    User alice
+    Port 22
+    IdentityFile ~/.ssh/ef_vm_key
+    IdentitiesOnly yes
+
+Host *.internal.example.com
+    User deploy
+    ProxyJump bastion.example.com
+
+Host bastion.example.com
+    User admin
+    IdentityFile ~/.ssh/bastion_key
+
+Host github.com
+    HostName github.com
+    User git
+    IdentityFile ~/.ssh/github_key
