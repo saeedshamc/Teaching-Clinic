@@ -1,0 +1,17 @@
+[Unit]
+Description=EF Heartbeat — lab demo service
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/tmp
+ExecStart=/bin/bash -c 'while true; do echo "$(date -Is) heartbeat" >> /tmp/ef-heartbeat.log; sleep 10; done'
+Restart=always
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=ef-heartbeat
+
+[Install]
+WantedBy=multi-user.target
