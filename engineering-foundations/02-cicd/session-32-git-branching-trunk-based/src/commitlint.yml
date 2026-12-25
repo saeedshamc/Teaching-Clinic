@@ -1,0 +1,5 @@
+# example commitlint config (used by commitlint in CI)
+extends: ['@commitlint/config-conventional']
+rules:
+  type-enum: [2, always, [feat, fix, chore, docs, style, refactor, perf, test, build, ci, revert]]
+  subject-case: [2, never, [start-case, pascal-case, upper-case]]
