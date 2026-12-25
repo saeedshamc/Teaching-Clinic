@@ -1,0 +1,1 @@
+{"name":"ci-demo","version":"1.0.0","scripts":{"lint":"node --check server.js","test":"node test.js","build":"mkdir -p dist && cp server.js dist/"},"dependencies":{}}
