@@ -1,0 +1,15 @@
+include:
+  - local: '/templates/node.yml'
+
+stages: [test, deploy]
+
+deploy-staging:
+  stage: deploy
+  environment:
+    name: staging
+    url: https://staging.example.com
+  script:
+    - echo "deploy staging"
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "main"'
+    - when: never

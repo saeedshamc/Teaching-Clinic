@@ -63,7 +63,7 @@
 - [x] ۳۶ gha-reusable-composite
 - [x] ۳۷ gha-self-hosted-runners
 - [x] ۳۸ gitlab-ci-basics
-- [ ] ۳۹ gitlab-ci-cache-env-includes
+- [x] ۳۹ gitlab-ci-cache-env-includes
 - [ ] ۴۰ gitlab-ci-runners-advanced
 - [ ] ۴۱ docker-images-registries
 - [ ] ۴۲ test-lint-pipelines
