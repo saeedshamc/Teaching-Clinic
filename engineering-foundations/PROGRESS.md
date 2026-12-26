@@ -203,7 +203,7 @@
 - [x] ۱۵۸ security-headers-csp
 - [x] ۱۵۹ cors-tls-https
 - [x] ۱۶۰ secrets-management
-- [ ] ۱۶۱ supply-chain-security
+- [x] ۱۶۱ supply-chain-security
 - [ ] ۱۶۲ logging-incident-response
 - [ ] ۱۶۳ container-server-hardening
 - [ ] ۱۶۴ security-testing-disclosure
