@@ -164,7 +164,7 @@
 - [x] ۱۲۵ cache-invalidation
 - [x] ۱۲۶ redis-pubsub-streams
 - [x] ۱۲۷ rate-limiting-redis
-- [ ] ۱۲۸ distributed-locks
+- [x] ۱۲۸ distributed-locks
 - [ ] ۱۲۹ sessions-redis
 - [ ] ۱۳۰ redis-persistence
 - [ ] ۱۳۱ replication-cluster
