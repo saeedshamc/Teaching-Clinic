@@ -213,7 +213,7 @@
 - [x] ۱۶۵ search-engines-101
 - [x] ۱۶۶ robots-meta
 - [x] ۱۶۷ xml-sitemaps
-- [ ] ۱۶۸ canonical-duplicates
+- [x] ۱۶۸ canonical-duplicates
 - [ ] ۱۶۹ status-codes-redirects
 - [ ] ۱۷۰ pagination-faceted-nav
 - [ ] ۱۷۱ site-architecture-linking
