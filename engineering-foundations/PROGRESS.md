@@ -178,7 +178,7 @@
 - [x] ۱۳۶ owasp-top10-overview
 - [x] ۱۳۷ broken-access-control-insecure-design
 - [x] ۱۳۸ crypto-failures
-- [ ] ۱۳۹ injection-sql-nosql-cmd
+- [x] ۱۳۹ injection-sql-nosql-cmd
 - [ ] ۱۴۰ misconfiguration-vulnerable-components
 - [ ] ۱۴۱ auth-failures-integrity
 - [ ] ۱۴۲ logging-ssrf
