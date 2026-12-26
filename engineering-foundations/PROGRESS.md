@@ -206,7 +206,7 @@
 - [x] ۱۶۱ supply-chain-security
 - [x] ۱۶۲ logging-incident-response
 - [x] ۱۶۳ container-server-hardening
-- [ ] ۱۶۴ security-testing-disclosure
+- [x] ۱۶۴ security-testing-disclosure
 
 ### فاز ۱۰ — SEO & Performance I
 
