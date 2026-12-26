@@ -146,7 +146,7 @@
 - [x] ۱۱۰ api-testing
 - [x] ۱۱۱ mocking-contract
 - [x] ۱۱۲ drf-implementation
-- [ ] ۱۱۳ nextjs-route-handlers
+- [x] ۱۱۳ nextjs-route-handlers
 - [ ] ۱۱۴ api-ecosystem-ops
 
 ### فاز ۷ — NoSQL & Cache
