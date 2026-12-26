@@ -221,7 +221,7 @@
 - [x] ۱۷۳ structured-data-intro
 - [x] ۱۷۴ schema-article-product
 - [x] ۱۷۵ schema-org-localbusiness
-- [ ] ۱۷۶ schema-faq-breadcrumb
+- [x] ۱۷۶ schema-faq-breadcrumb
 - [ ] ۱۷۷ core-web-vitals-overview
 - [ ] ۱۷۸ lcp-fixes
 - [ ] ۱۷۹ inp-cls-fixes
