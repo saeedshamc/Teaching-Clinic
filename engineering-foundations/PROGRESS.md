@@ -175,7 +175,7 @@
 ### فاز ۸ — Web Security I
 
 - [x] ۱۳۵ security-fundamentals-threat-modeling
-- [ ] ۱۳۶ owasp-top10-overview
+- [x] ۱۳۶ owasp-top10-overview
 - [ ] ۱۳۷ broken-access-control-insecure-design
 - [ ] ۱۳۸ crypto-failures
 - [ ] ۱۳۹ injection-sql-nosql-cmd
