@@ -168,7 +168,7 @@
 - [x] ۱۲۹ sessions-redis
 - [x] ۱۳۰ redis-persistence
 - [x] ۱۳۱ replication-cluster
-- [ ] ۱۳۲ eviction-memory
+- [x] ۱۳۲ eviction-memory
 - [ ] ۱۳۳ integration-django-nextjs
 - [ ] ۱۳۴ caching-layers-consistency
 
