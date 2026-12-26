@@ -201,7 +201,7 @@
 - [x] ۱۵۶ rbac-abac
 - [x] ۱۵۷ api-keys-scopes-abuse
 - [x] ۱۵۸ security-headers-csp
-- [ ] ۱۵۹ cors-tls-https
+- [x] ۱۵۹ cors-tls-https
 - [ ] ۱۶۰ secrets-management
 - [ ] ۱۶۱ supply-chain-security
 - [ ] ۱۶۲ logging-incident-response
