@@ -156,7 +156,7 @@
 - [x] ۱۱۷ mongodb-schema-design
 - [x] ۱۱۸ mongodb-indexes
 - [x] ۱۱۹ mongodb-aggregation
-- [ ] ۱۲۰ mongodb-transactions-replica
+- [x] ۱۲۰ mongodb-transactions-replica
 - [ ] ۱۲۱ mongodb-performance-backups
 - [ ] ۱۲۲ redis-data-types
 - [ ] ۱۲۳ redis-ttl-expiration
