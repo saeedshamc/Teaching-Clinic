@@ -62,7 +62,7 @@
 - [x] ۳۵ gha-secrets-environments
 - [x] ۳۶ gha-reusable-composite
 - [x] ۳۷ gha-self-hosted-runners
-- [ ] ۳۸ gitlab-ci-basics
+- [x] ۳۸ gitlab-ci-basics
 - [ ] ۳۹ gitlab-ci-cache-env-includes
 - [ ] ۴۰ gitlab-ci-runners-advanced
 - [ ] ۴۱ docker-images-registries
