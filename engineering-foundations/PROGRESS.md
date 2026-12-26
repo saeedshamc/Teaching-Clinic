@@ -160,7 +160,7 @@
 - [x] ۱۲۱ mongodb-performance-backups
 - [x] ۱۲۲ redis-data-types
 - [x] ۱۲۳ redis-ttl-expiration
-- [ ] ۱۲۴ caching-patterns
+- [x] ۱۲۴ caching-patterns
 - [ ] ۱۲۵ cache-invalidation
 - [ ] ۱۲۶ redis-pubsub-streams
 - [ ] ۱۲۷ rate-limiting-redis
