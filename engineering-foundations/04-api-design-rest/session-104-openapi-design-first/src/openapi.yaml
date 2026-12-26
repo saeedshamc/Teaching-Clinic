@@ -1,0 +1,141 @@
+openapi: 3.1.0
+info:
+  title: Clinic API
+  version: 1.0.0
+  description: REST API for clinic management
+servers:
+  - url: https://api.example.com/v1
+    description: Production
+paths:
+  /patients:
+    get:
+      summary: List patients
+      parameters:
+        - name: page
+          in: query
+          schema: {type: integer, default: 1}
+        - name: per_page
+          in: query
+          schema: {type: integer, default: 20, maximum: 100}
+        - name: status
+          in: query
+          schema: {type: string, enum: [active, inactive, all]}
+      responses:
+        '200':
+          description: Paginated patient list
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data:
+                    type: array
+                    items: {$ref: '#/components/schemas/Patient'}
+                  meta:
+                    $ref: '#/components/schemas/PaginationMeta'
+        '400': {$ref: '#/components/responses/BadRequest'}
+    post:
+      summary: Create patient
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {$ref: '#/components/schemas/PatientInput'}
+      responses:
+        '201':
+          description: Patient created
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Patient'}
+        '422': {$ref: '#/components/responses/ValidationError'}
+  /patients/{patientId}:
+    parameters:
+      - name: patientId
+        in: path
+        required: true
+        schema: {type: integer}
+    get:
+      summary: Get patient
+      responses:
+        '200':
+          description: Patient details
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Patient'}
+        '404': {$ref: '#/components/responses/NotFound'}
+    patch:
+      summary: Update patient
+      requestBody:
+        content:
+          application/json:
+            schema: {$ref: '#/components/schemas/PatientInput'}
+      responses:
+        '200':
+          description: Updated patient
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Patient'}
+        '404': {$ref: '#/components/responses/NotFound'}
+    delete:
+      summary: Delete patient
+      responses:
+        '204': {description: Deleted}
+        '404': {$ref: '#/components/responses/NotFound'}
+components:
+  schemas:
+    Patient:
+      type: object
+      required: [id, name]
+      properties:
+        id: {type: integer, readOnly: true}
+        name: {type: string, minLength: 1, maxLength: 200}
+        age: {type: integer, minimum: 0, maximum: 150}
+        email: {type: string, format: email}
+        phone: {type: string, pattern: '^\+?[0-9]{10,15}$'}
+        status: {type: string, enum: [active, inactive], default: active}
+        created_at: {type: string, format: date-time, readOnly: true}
+    PatientInput:
+      type: object
+      required: [name]
+      properties:
+        name: {type: string, minLength: 1, maxLength: 200}
+        age: {type: integer, minimum: 0, maximum: 150}
+        email: {type: string, format: email}
+        phone: {type: string}
+    PaginationMeta:
+      type: object
+      properties:
+        page: {type: integer}
+        per_page: {type: integer}
+        total: {type: integer}
+        total_pages: {type: integer}
+  responses:
+    BadRequest:
+      description: Bad request
+      content:
+        application/problem+json:
+          schema: {$ref: '#/components/schemas/ProblemDetail'}
+    NotFound:
+      description: Resource not found
+      content:
+        application/problem+json:
+          schema: {$ref: '#/components/schemas/ProblemDetail'}
+    ValidationError:
+      description: Validation failed
+      content:
+        application/problem+json:
+          schema: {$ref: '#/components/schemas/ProblemDetail'}
+    ProblemDetail:
+      type: object
+      properties:
+        type: {type: string}
+        title: {type: string}
+        status: {type: integer}
+        detail: {type: string}
+        errors:
+          type: array
+          items:
+            type: object
+            properties:
+              field: {type: string}
+              message: {type: string}

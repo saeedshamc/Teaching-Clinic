@@ -137,7 +137,7 @@
 - [ ] ۱۰۱ bulk-operations
 - [ ] ۱۰۲ file-upload
 - [ ] ۱۰۳ long-running-webhooks
-- [ ] ۱۰۴ openapi-design-first
+- [x] ۱۰۴ openapi-design-first
 - [ ] ۱۰۵ openapi-code-first-docs
 - [ ] ۱۰۶ api-authn-authz
 - [ ] ۱۰۷ rate-limiting-throttling
