@@ -161,7 +161,7 @@
 - [x] ۱۲۲ redis-data-types
 - [x] ۱۲۳ redis-ttl-expiration
 - [x] ۱۲۴ caching-patterns
-- [ ] ۱۲۵ cache-invalidation
+- [x] ۱۲۵ cache-invalidation
 - [ ] ۱۲۶ redis-pubsub-streams
 - [ ] ۱۲۷ rate-limiting-redis
 - [ ] ۱۲۸ distributed-locks
