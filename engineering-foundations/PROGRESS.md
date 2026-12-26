@@ -197,7 +197,7 @@
 - [x] ۱۵۲ jwt-structure-signing
 - [x] ۱۵۳ jwt-refresh-revocation
 - [x] ۱۵۴ otp-2fa-totp
-- [ ] ۱۵۵ oauth2-oidc
+- [x] ۱۵۵ oauth2-oidc
 - [ ] ۱۵۶ rbac-abac
 - [ ] ۱۵۷ api-keys-scopes-abuse
 - [ ] ۱۵۸ security-headers-csp
