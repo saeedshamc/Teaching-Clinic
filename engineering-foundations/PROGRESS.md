@@ -11,7 +11,7 @@
 - [x] فاز ۷ — NoSQL & Cache (115-134) ✅
 - [x] فاز ۸ — Web Security I ✅ (135-149)
 - [x] فاز ۹ — Web Security II ✅ (150-164)
-- [ ] فاز ۱۰ — SEO & Performance I (165-179)
+- [x] فاز ۱۰ — SEO & Performance I (165-179)
 - [ ] فاز ۱۱ — SEO & Performance II (180-194)
 - [ ] فاز ۱۲ — Capstone (195-200)
 
@@ -224,7 +224,7 @@
 - [x] ۱۷۶ schema-faq-breadcrumb
 - [x] ۱۷۷ core-web-vitals-overview
 - [x] ۱۷۸ lcp-fixes
-- [ ] ۱۷۹ inp-cls-fixes
+- [x] ۱۷۹ inp-cls-fixes
 
 ### فاز ۱۱ — SEO & Performance II
 
