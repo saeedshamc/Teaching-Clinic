@@ -183,7 +183,7 @@
 - [x] ۱۴۱ auth-failures-integrity
 - [x] ۱۴۲ logging-ssrf
 - [x] ۱۴۳ owasp-api-top10
-- [ ] ۱۴۴ secure-sdlc
+- [x] ۱۴۴ secure-sdlc
 - [ ] ۱۴۵ input-validation-output-encoding
 - [ ] ۱۴۶ xss-deep-dive
 - [ ] ۱۴۷ csrf-defenses
