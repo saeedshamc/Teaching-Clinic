@@ -211,7 +211,7 @@
 ### فاز ۱۰ — SEO & Performance I
 
 - [x] ۱۶۵ search-engines-101
-- [ ] ۱۶۶ robots-meta
+- [x] ۱۶۶ robots-meta
 - [ ] ۱۶۷ xml-sitemaps
 - [ ] ۱۶۸ canonical-duplicates
 - [ ] ۱۶۹ status-codes-redirects
