@@ -66,7 +66,7 @@
 - [x] ۳۹ gitlab-ci-cache-env-includes
 - [x] ۴۰ gitlab-ci-runners-advanced
 - [x] ۴۱ docker-images-registries
-- [ ] ۴۲ test-lint-pipelines
+- [x] ۴۲ test-lint-pipelines
 - [ ] ۴۳ security-scanning-pipelines
 - [ ] ۴۴ deploy-vps-ssh
 - [ ] ۴۵ deploy-vercel-containers
