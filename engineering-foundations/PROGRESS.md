@@ -115,7 +115,7 @@
 - [x] ۸۲ dp-interval-bitmask
 - [x] ۸۳ greedy
 - [x] ۸۴ backtracking-intro
-- [ ] ۸۵ backtracking-patterns
+- [x] ۸۵ backtracking-patterns
 - [ ] ۸۶ bit-manipulation
 - [ ] ۸۷ intervals-problems
 - [ ] ۸۸ segment-trees
