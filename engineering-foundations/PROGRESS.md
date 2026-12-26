@@ -214,7 +214,7 @@
 - [x] ۱۶۶ robots-meta
 - [x] ۱۶۷ xml-sitemaps
 - [x] ۱۶۸ canonical-duplicates
-- [ ] ۱۶۹ status-codes-redirects
+- [x] ۱۶۹ status-codes-redirects
 - [ ] ۱۷۰ pagination-faceted-nav
 - [ ] ۱۷۱ site-architecture-linking
 - [ ] ۱۷۲ onpage-elements
