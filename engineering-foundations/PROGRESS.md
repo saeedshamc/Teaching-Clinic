@@ -176,7 +176,7 @@
 
 - [x] ۱۳۵ security-fundamentals-threat-modeling
 - [x] ۱۳۶ owasp-top10-overview
-- [ ] ۱۳۷ broken-access-control-insecure-design
+- [x] ۱۳۷ broken-access-control-insecure-design
 - [ ] ۱۳۸ crypto-failures
 - [ ] ۱۳۹ injection-sql-nosql-cmd
 - [ ] ۱۴۰ misconfiguration-vulnerable-components
