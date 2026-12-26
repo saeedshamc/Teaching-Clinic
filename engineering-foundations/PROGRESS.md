@@ -80,7 +80,7 @@
 
 - [x] ۵۱ complexity-big-o
 - [ ] ۵۲ arrays-strings-basics
-- [ ] ۵۳ two-pointers
+- [x] ۵۳ two-pointers
 - [ ] ۵۴ sliding-window
 - [ ] ۵۵ hashing-techniques
 - [ ] ۵۶ linked-lists
