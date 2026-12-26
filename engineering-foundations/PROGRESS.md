@@ -7,7 +7,7 @@
 - [x] فاز ۳ — CI/CD ✅ (31-50)
 - [x] فاز ۴ — DSA I (51-70) ✅
 - [x] فاز ۵ — DSA II (71-90) ✅
-- [ ] فاز ۶ — API Design & REST (91-114)
+- [x] فاز ۶ — API Design & REST (91-114)
 - [ ] فاز ۷ — NoSQL & Cache (115-134)
 - [ ] فاز ۸ — Web Security I (135-149)
 - [ ] فاز ۹ — Web Security II (150-164)
@@ -129,14 +129,14 @@
 - [x] ۹۳ cors-done-right
 - [x] ۹۴ rest-principles-modeling
 - [x] ۹۵ url-design
-- [ ] ۹۶ api-versioning
-- [ ] ۹۷ pagination
-- [ ] ۹۸ filtering-sorting-search
-- [ ] ۹۹ error-format-problem-details
-- [ ] ۱۰۰ idempotency-retries
-- [ ] ۱۰۱ bulk-operations
-- [ ] ۱۰۲ file-upload
-- [ ] ۱۰۳ long-running-webhooks
+- [x] ۹۶ api-versioning
+- [x] ۹۷ pagination
+- [x] ۹۸ filtering-sorting-search
+- [x] ۹۹ error-format-problem-details
+- [x] ۱۰۰ idempotency-retries
+- [x] ۱۰۱ bulk-operations
+- [x] ۱۰۲ file-upload
+- [x] ۱۰۳ long-running-webhooks
 - [x] ۱۰۴ openapi-design-first
 - [x] ۱۰۵ openapi-code-first-docs
 - [x] ۱۰۶ api-authn-authz
