@@ -143,7 +143,7 @@
 - [x] ۱۰۷ rate-limiting-throttling
 - [x] ۱۰۸ api-caching-etags
 - [x] ۱۰۹ validation
-- [ ] ۱۱۰ api-testing
+- [x] ۱۱۰ api-testing
 - [ ] ۱۱۱ mocking-contract
 - [ ] ۱۱۲ drf-implementation
 - [ ] ۱۱۳ nextjs-route-handlers
