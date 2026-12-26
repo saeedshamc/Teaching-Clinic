@@ -158,7 +158,7 @@
 - [x] ۱۱۹ mongodb-aggregation
 - [x] ۱۲۰ mongodb-transactions-replica
 - [x] ۱۲۱ mongodb-performance-backups
-- [ ] ۱۲۲ redis-data-types
+- [x] ۱۲۲ redis-data-types
 - [ ] ۱۲۳ redis-ttl-expiration
 - [ ] ۱۲۴ caching-patterns
 - [ ] ۱۲۵ cache-invalidation
