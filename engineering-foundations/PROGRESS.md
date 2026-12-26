@@ -184,7 +184,7 @@
 - [x] ۱۴۲ logging-ssrf
 - [x] ۱۴۳ owasp-api-top10
 - [x] ۱۴۴ secure-sdlc
-- [ ] ۱۴۵ input-validation-output-encoding
+- [x] ۱۴۵ input-validation-output-encoding
 - [ ] ۱۴۶ xss-deep-dive
 - [ ] ۱۴۷ csrf-defenses
 - [ ] ۱۴۸ ssrf-defenses
