@@ -1,0 +1,9 @@
+name: Self-Hosted Job
+on: [push]
+jobs:
+  heavy-build:
+    runs-on: [self-hosted, linux, gpu]
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./build-heavy.sh
