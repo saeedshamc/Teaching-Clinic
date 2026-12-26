@@ -162,7 +162,7 @@
 - [x] ۱۲۳ redis-ttl-expiration
 - [x] ۱۲۴ caching-patterns
 - [x] ۱۲۵ cache-invalidation
-- [ ] ۱۲۶ redis-pubsub-streams
+- [x] ۱۲۶ redis-pubsub-streams
 - [ ] ۱۲۷ rate-limiting-redis
 - [ ] ۱۲۸ distributed-locks
 - [ ] ۱۲۹ sessions-redis
