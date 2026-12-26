@@ -64,7 +64,7 @@
 - [x] ۳۷ gha-self-hosted-runners
 - [x] ۳۸ gitlab-ci-basics
 - [x] ۳۹ gitlab-ci-cache-env-includes
-- [ ] ۴۰ gitlab-ci-runners-advanced
+- [x] ۴۰ gitlab-ci-runners-advanced
 - [ ] ۴۱ docker-images-registries
 - [ ] ۴۲ test-lint-pipelines
 - [ ] ۴۳ security-scanning-pipelines

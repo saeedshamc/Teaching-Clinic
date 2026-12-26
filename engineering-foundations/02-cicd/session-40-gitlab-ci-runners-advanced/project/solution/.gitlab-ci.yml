@@ -1,0 +1,27 @@
+stages: [build, test, deploy]
+
+build-a: {stage: build, script: [echo building A]}
+build-b: {stage: build, script: [echo building B]}
+
+test-a:
+  stage: test
+  needs: [build-a]
+  tags: [docker, node]
+  script: [echo test A]
+
+test-b:
+  stage: test
+  needs: [build-b]
+  tags: [docker, python]
+  script: [echo test B]
+
+deploy-prod:
+  stage: deploy
+  needs: [test-a, test-b]
+  resource_group: production
+  environment: {name: production}
+  rules:
+    - if: '$CI_COMMIT_TAG'
+      when: manual
+    - when: never
+  script: [echo deploy prod]

@@ -1,0 +1,17 @@
+concurrent = 4
+check_interval = 0
+
+[[runners]]
+  name = "node-runner-01"
+  url = "https://gitlab.com"
+  token = "REDACTED"
+  executor = "docker"
+  [runners.docker]
+    image = "node:22"
+    privileged = false
+    volumes = ["/cache", "/var/run/docker.sock:/var/run/docker.sock"]
+    pull_policy = "if-not-present"
+  [runners.cache]
+    Type = "s3"
+    Path = "gitlab-runner"
+    Shared = true
