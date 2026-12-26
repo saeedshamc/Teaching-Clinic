@@ -202,7 +202,7 @@
 - [x] ۱۵۷ api-keys-scopes-abuse
 - [x] ۱۵۸ security-headers-csp
 - [x] ۱۵۹ cors-tls-https
-- [ ] ۱۶۰ secrets-management
+- [x] ۱۶۰ secrets-management
 - [ ] ۱۶۱ supply-chain-security
 - [ ] ۱۶۲ logging-incident-response
 - [ ] ۱۶۳ container-server-hardening
