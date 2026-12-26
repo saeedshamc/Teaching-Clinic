@@ -163,7 +163,7 @@
 - [x] ۱۲۴ caching-patterns
 - [x] ۱۲۵ cache-invalidation
 - [x] ۱۲۶ redis-pubsub-streams
-- [ ] ۱۲۷ rate-limiting-redis
+- [x] ۱۲۷ rate-limiting-redis
 - [ ] ۱۲۸ distributed-locks
 - [ ] ۱۲۹ sessions-redis
 - [ ] ۱۳۰ redis-persistence
