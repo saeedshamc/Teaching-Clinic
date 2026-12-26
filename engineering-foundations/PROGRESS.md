@@ -112,7 +112,7 @@
 - [x] ۷۹ dp-knapsack
 - [x] ۸۰ dp-classic-1
 - [x] ۸۱ dp-classic-2
-- [ ] ۸۲ dp-interval-bitmask
+- [x] ۸۲ dp-interval-bitmask
 - [ ] ۸۳ greedy
 - [ ] ۸۴ backtracking-intro
 - [ ] ۸۵ backtracking-patterns
