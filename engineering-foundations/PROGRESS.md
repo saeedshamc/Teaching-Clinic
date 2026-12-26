@@ -230,7 +230,7 @@
 
 - [x] ۱۸۰ image-optimization
 - [x] ۱۸۱ font-js-css-optimization
-- [ ] ۱۸۲ caching-cdn
+- [x] ۱۸۲ caching-cdn
 - [ ] ۱۸۳ rendering-strategies-seo
 - [ ] ۱۸۴ javascript-seo-hydration
 - [ ] ۱۸۵ nextjs-metadata-api
