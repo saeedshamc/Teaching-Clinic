@@ -198,7 +198,7 @@
 - [x] ۱۵۳ jwt-refresh-revocation
 - [x] ۱۵۴ otp-2fa-totp
 - [x] ۱۵۵ oauth2-oidc
-- [ ] ۱۵۶ rbac-abac
+- [x] ۱۵۶ rbac-abac
 - [ ] ۱۵۷ api-keys-scopes-abuse
 - [ ] ۱۵۸ security-headers-csp
 - [ ] ۱۵۹ cors-tls-https
