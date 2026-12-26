@@ -93,7 +93,7 @@
 - [x] ۶۳ sorting-advanced
 - [x] ۶۴ searching
 - [x] ۶۵ binary-search-variants
-- [ ] ۶۶ trees-traversal-bst
+- [x] ۶۶ trees-traversal-bst
 - [ ] ۶۷ bst-operations
 - [ ] ۶۸ balanced-trees
 - [ ] ۶۹ heaps-priority-queues
