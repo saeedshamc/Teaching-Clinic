@@ -82,7 +82,7 @@
 - [ ] ۵۲ arrays-strings-basics
 - [x] ۵۳ two-pointers
 - [x] ۵۴ sliding-window
-- [ ] ۵۵ hashing-techniques
+- [x] ۵۵ hashing-techniques
 - [ ] ۵۶ linked-lists
 - [ ] ۵۷ stacks
 - [ ] ۵۸ queues-deques
