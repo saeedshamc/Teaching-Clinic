@@ -187,7 +187,7 @@
 - [x] ۱۴۵ input-validation-output-encoding
 - [x] ۱۴۶ xss-deep-dive
 - [x] ۱۴۷ csrf-defenses
-- [ ] ۱۴۸ ssrf-defenses
+- [x] ۱۴۸ ssrf-defenses
 - [ ] ۱۴۹ file-upload-security
 
 ### فاز ۹ — Web Security II
