@@ -166,7 +166,7 @@
 - [x] ۱۲۷ rate-limiting-redis
 - [x] ۱۲۸ distributed-locks
 - [x] ۱۲۹ sessions-redis
-- [ ] ۱۳۰ redis-persistence
+- [x] ۱۳۰ redis-persistence
 - [ ] ۱۳۱ replication-cluster
 - [ ] ۱۳۲ eviction-memory
 - [ ] ۱۳۳ integration-django-nextjs
