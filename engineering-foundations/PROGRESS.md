@@ -116,7 +116,7 @@
 - [x] ۸۳ greedy
 - [x] ۸۴ backtracking-intro
 - [x] ۸۵ backtracking-patterns
-- [ ] ۸۶ bit-manipulation
+- [x] ۸۶ bit-manipulation
 - [ ] ۸۷ intervals-problems
 - [ ] ۸۸ segment-trees
 - [ ] ۸۹ fenwick-trees
