@@ -199,7 +199,7 @@
 - [x] ۱۵۴ otp-2fa-totp
 - [x] ۱۵۵ oauth2-oidc
 - [x] ۱۵۶ rbac-abac
-- [ ] ۱۵۷ api-keys-scopes-abuse
+- [x] ۱۵۷ api-keys-scopes-abuse
 - [ ] ۱۵۸ security-headers-csp
 - [ ] ۱۵۹ cors-tls-https
 - [ ] ۱۶۰ secrets-management
