@@ -204,7 +204,7 @@
 - [x] ۱۵۹ cors-tls-https
 - [x] ۱۶۰ secrets-management
 - [x] ۱۶۱ supply-chain-security
-- [ ] ۱۶۲ logging-incident-response
+- [x] ۱۶۲ logging-incident-response
 - [ ] ۱۶۳ container-server-hardening
 - [ ] ۱۶۴ security-testing-disclosure
 
