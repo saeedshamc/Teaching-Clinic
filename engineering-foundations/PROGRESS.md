@@ -5,7 +5,7 @@
 - [x] فاز ۱ — Setup + Linux I (1-15) ✅
 - [x] فاز ۲ — Linux II (16-30) ✅
 - [x] فاز ۳ — CI/CD ✅ (31-50)
-- [ ] فاز ۴ — DSA I (51-70)
+- [x] فاز ۴ — DSA I (51-70) ✅
 - [ ] فاز ۵ — DSA II (71-90)
 - [ ] فاز ۶ — API Design & REST (91-114)
 - [ ] فاز ۷ — NoSQL & Cache (115-134)
@@ -97,7 +97,7 @@
 - [x] ۶۷ bst-operations
 - [x] ۶۸ balanced-trees
 - [x] ۶۹ heaps-priority-queues
-- [ ] ۷۰ tries
+- [x] ۷۰ tries
 
 ### فاز ۵ — DSA II
 
