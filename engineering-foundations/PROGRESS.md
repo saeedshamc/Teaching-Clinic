@@ -195,7 +195,7 @@
 - [x] ۱۵۰ password-hashing
 - [x] ۱۵۱ sessions-vs-tokens-cookies
 - [x] ۱۵۲ jwt-structure-signing
-- [ ] ۱۵۳ jwt-refresh-revocation
+- [x] ۱۵۳ jwt-refresh-revocation
 - [ ] ۱۵۴ otp-2fa-totp
 - [ ] ۱۵۵ oauth2-oidc
 - [ ] ۱۵۶ rbac-abac
