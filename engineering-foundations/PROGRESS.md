@@ -74,7 +74,7 @@
 - [x] ۴۷ deployment-strategies
 - [x] ۴۸ rollbacks
 - [x] ۴۹ pipeline-security
-- [ ] ۵۰ pipeline-performance-iac
+- [x] ۵۰ pipeline-performance-iac
 
 ### فاز ۴ — DSA I
 
