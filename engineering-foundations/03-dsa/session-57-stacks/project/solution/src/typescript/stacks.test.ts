@@ -1,0 +1,10 @@
+import { test } from 'node:test';
+import assert from 'node:assert';
+import { Stack, nextGreater, dailyTemperatures, isValidParens, evalRpn, largestRectangle, MinStack } from './stacks.ts';
+test('stack',()=>{const s=new Stack<number>();s.push(1);s.push(2);assert.strictEqual(s.peek(),2);assert.strictEqual(s.pop(),2);assert.strictEqual(s.size(),1);});
+test('nextGreater',()=>assert.deepStrictEqual(nextGreater([2,1,2,4,3]),[4,2,4,-1,-1]));
+test('temps',()=>assert.deepStrictEqual(dailyTemperatures([73,74,75,71,69,72,76,73]),[1,1,4,2,1,1,0,0]));
+test('parens',()=>{assert.ok(isValidParens('()[]{}'));assert.ok(!isValidParens('([)]'));});
+test('rpn',()=>assert.strictEqual(evalRpn(['2','1','+','3','*']),9));
+test('histogram',()=>assert.strictEqual(largestRectangle([2,1,5,6,2,3]),10));
+test('minstack',()=>{const m=new MinStack();m.push(-2);m.push(0);m.push(-3);assert.strictEqual(m.getMin(),-3);m.pop();assert.strictEqual(m.getMin(),-2);});

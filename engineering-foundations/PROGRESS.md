@@ -84,7 +84,7 @@
 - [x] ۵۴ sliding-window
 - [x] ۵۵ hashing-techniques
 - [x] ۵۶ linked-lists
-- [ ] ۵۷ stacks
+- [x] ۵۷ stacks
 - [ ] ۵۸ queues-deques
 - [ ] ۵۹ recursion-basics
 - [ ] ۶۰ divide-conquer
