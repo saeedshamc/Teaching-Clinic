@@ -127,7 +127,7 @@
 - [x] ۹۱ http-methods-status-headers
 - [x] ۹۲ http-caching-negotiation
 - [x] ۹۳ cors-done-right
-- [ ] ۹۴ rest-principles-modeling
+- [x] ۹۴ rest-principles-modeling
 - [ ] ۹۵ url-design
 - [ ] ۹۶ api-versioning
 - [ ] ۹۷ pagination
