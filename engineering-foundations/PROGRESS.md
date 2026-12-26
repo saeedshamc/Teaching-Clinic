@@ -111,7 +111,7 @@
 - [x] ۷۸ dp-intro-memoization
 - [x] ۷۹ dp-knapsack
 - [x] ۸۰ dp-classic-1
-- [ ] ۸۱ dp-classic-2
+- [x] ۸۱ dp-classic-2
 - [ ] ۸۲ dp-interval-bitmask
 - [ ] ۸۳ greedy
 - [ ] ۸۴ backtracking-intro
