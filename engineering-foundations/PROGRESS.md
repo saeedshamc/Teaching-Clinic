@@ -71,7 +71,7 @@
 - [x] ۴۴ deploy-vps-ssh
 - [x] ۴۵ deploy-vercel-containers
 - [x] ۴۶ release-automation
-- [ ] ۴۷ deployment-strategies
+- [x] ۴۷ deployment-strategies
 - [ ] ۴۸ rollbacks
 - [ ] ۴۹ pipeline-security
 - [ ] ۵۰ pipeline-performance-iac
