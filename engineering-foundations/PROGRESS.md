@@ -179,7 +179,7 @@
 - [x] ۱۳۷ broken-access-control-insecure-design
 - [x] ۱۳۸ crypto-failures
 - [x] ۱۳۹ injection-sql-nosql-cmd
-- [ ] ۱۴۰ misconfiguration-vulnerable-components
+- [x] ۱۴۰ misconfiguration-vulnerable-components
 - [ ] ۱۴۱ auth-failures-integrity
 - [ ] ۱۴۲ logging-ssrf
 - [ ] ۱۴۳ owasp-api-top10
