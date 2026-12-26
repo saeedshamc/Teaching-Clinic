@@ -92,7 +92,7 @@
 - [x] ۶۲ sorting-merge-quick
 - [x] ۶۳ sorting-advanced
 - [x] ۶۴ searching
-- [ ] ۶۵ binary-search-variants
+- [x] ۶۵ binary-search-variants
 - [ ] ۶۶ trees-traversal-bst
 - [ ] ۶۷ bst-operations
 - [ ] ۶۸ balanced-trees

@@ -1,0 +1,10 @@
+import { test } from 'node:test';
+import assert from 'node:assert';
+import { lowerBound,upperBound,searchInsert,searchWithDuplicates,minEatingSpeed,splitArrayLargestSum,aggressiveCows,medianSortedArrays } from './binary_variants.ts';
+test('bounds',()=>{const a=[1,2,2,2,3,4,4,4,5];assert.strictEqual(lowerBound(a,4),5);assert.strictEqual(upperBound(a,4),8);});
+test('insert',()=>{assert.strictEqual(searchInsert([1,3,5,6],5),2);assert.strictEqual(searchInsert([1,3,5,6],2),1);assert.strictEqual(searchInsert([1,3,5,6],7),4);});
+test('dups',()=>assert.strictEqual(searchWithDuplicates([1,2,2,2,3],2),1));
+test('eating',()=>assert.strictEqual(minEatingSpeed([3,6,7,11],8),4));
+test('split',()=>assert.strictEqual(splitArrayLargestSum([7,2,5,10,8],2),18));
+test('cows',()=>assert.strictEqual(aggressiveCows([1,2,4,8,9],3),3));
+test('median',()=>{assert.strictEqual(medianSortedArrays([1,3],[2]),2);assert.strictEqual(medianSortedArrays([1,2],[3,4]),2.5);});
