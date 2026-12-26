@@ -205,7 +205,7 @@
 - [x] ۱۶۰ secrets-management
 - [x] ۱۶۱ supply-chain-security
 - [x] ۱۶۲ logging-incident-response
-- [ ] ۱۶۳ container-server-hardening
+- [x] ۱۶۳ container-server-hardening
 - [ ] ۱۶۴ security-testing-disclosure
 
 ### فاز ۱۰ — SEO & Performance I
