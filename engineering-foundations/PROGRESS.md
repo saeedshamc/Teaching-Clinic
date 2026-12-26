@@ -215,7 +215,7 @@
 - [x] ۱۶۷ xml-sitemaps
 - [x] ۱۶۸ canonical-duplicates
 - [x] ۱۶۹ status-codes-redirects
-- [ ] ۱۷۰ pagination-faceted-nav
+- [x] ۱۷۰ pagination-faceted-nav
 - [ ] ۱۷۱ site-architecture-linking
 - [ ] ۱۷۲ onpage-elements
 - [ ] ۱۷۳ structured-data-intro
