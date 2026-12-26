@@ -182,7 +182,7 @@
 - [x] ۱۴۰ misconfiguration-vulnerable-components
 - [x] ۱۴۱ auth-failures-integrity
 - [x] ۱۴۲ logging-ssrf
-- [ ] ۱۴۳ owasp-api-top10
+- [x] ۱۴۳ owasp-api-top10
 - [ ] ۱۴۴ secure-sdlc
 - [ ] ۱۴۵ input-validation-output-encoding
 - [ ] ۱۴۶ xss-deep-dive
