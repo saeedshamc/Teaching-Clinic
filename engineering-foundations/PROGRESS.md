@@ -83,7 +83,7 @@
 - [x] ۵۳ two-pointers
 - [x] ۵۴ sliding-window
 - [x] ۵۵ hashing-techniques
-- [ ] ۵۶ linked-lists
+- [x] ۵۶ linked-lists
 - [ ] ۵۷ stacks
 - [ ] ۵۸ queues-deques
 - [ ] ۵۹ recursion-basics
