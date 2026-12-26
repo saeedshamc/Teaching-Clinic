@@ -196,7 +196,7 @@
 - [x] ۱۵۱ sessions-vs-tokens-cookies
 - [x] ۱۵۲ jwt-structure-signing
 - [x] ۱۵۳ jwt-refresh-revocation
-- [ ] ۱۵۴ otp-2fa-totp
+- [x] ۱۵۴ otp-2fa-totp
 - [ ] ۱۵۵ oauth2-oidc
 - [ ] ۱۵۶ rbac-abac
 - [ ] ۱۵۷ api-keys-scopes-abuse
