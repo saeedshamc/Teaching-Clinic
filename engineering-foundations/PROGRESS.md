@@ -167,7 +167,7 @@
 - [x] ۱۲۸ distributed-locks
 - [x] ۱۲۹ sessions-redis
 - [x] ۱۳۰ redis-persistence
-- [ ] ۱۳۱ replication-cluster
+- [x] ۱۳۱ replication-cluster
 - [ ] ۱۳۲ eviction-memory
 - [ ] ۱۳۳ integration-django-nextjs
 - [ ] ۱۳۴ caching-layers-consistency
