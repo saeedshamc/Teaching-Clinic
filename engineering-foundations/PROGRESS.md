@@ -91,7 +91,7 @@
 - [x] ۶۱ sorting-basic
 - [x] ۶۲ sorting-merge-quick
 - [x] ۶۳ sorting-advanced
-- [ ] ۶۴ searching
+- [x] ۶۴ searching
 - [ ] ۶۵ binary-search-variants
 - [ ] ۶۶ trees-traversal-bst
 - [ ] ۶۷ bst-operations
