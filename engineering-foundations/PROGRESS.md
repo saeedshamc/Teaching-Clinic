@@ -10,7 +10,7 @@
 - [x] فاز ۶ — API Design & REST (91-114)
 - [x] فاز ۷ — NoSQL & Cache (115-134) ✅
 - [x] فاز ۸ — Web Security I ✅ (135-149)
-- [ ] فاز ۹ — Web Security II (150-164)
+- [x] فاز ۹ — Web Security II ✅ (150-164)
 - [ ] فاز ۱۰ — SEO & Performance I (165-179)
 - [ ] فاز ۱۱ — SEO & Performance II (180-194)
 - [ ] فاز ۱۲ — Capstone (195-200)
