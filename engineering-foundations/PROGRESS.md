@@ -141,7 +141,7 @@
 - [x] ۱۰۵ openapi-code-first-docs
 - [x] ۱۰۶ api-authn-authz
 - [x] ۱۰۷ rate-limiting-throttling
-- [ ] ۱۰۸ api-caching-etags
+- [x] ۱۰۸ api-caching-etags
 - [ ] ۱۰۹ validation
 - [ ] ۱۱۰ api-testing
 - [ ] ۱۱۱ mocking-contract
