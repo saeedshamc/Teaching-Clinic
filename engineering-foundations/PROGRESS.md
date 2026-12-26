@@ -169,7 +169,7 @@
 - [x] ۱۳۰ redis-persistence
 - [x] ۱۳۱ replication-cluster
 - [x] ۱۳۲ eviction-memory
-- [ ] ۱۳۳ integration-django-nextjs
+- [x] ۱۳۳ integration-django-nextjs
 - [ ] ۱۳۴ caching-layers-consistency
 
 ### فاز ۸ — Web Security I
