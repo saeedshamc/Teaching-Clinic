@@ -6,7 +6,7 @@
 - [x] فاز ۲ — Linux II (16-30) ✅
 - [x] فاز ۳ — CI/CD ✅ (31-50)
 - [x] فاز ۴ — DSA I (51-70) ✅
-- [ ] فاز ۵ — DSA II (71-90)
+- [x] فاز ۵ — DSA II (71-90) ✅
 - [ ] فاز ۶ — API Design & REST (91-114)
 - [ ] فاز ۷ — NoSQL & Cache (115-134)
 - [ ] فاز ۸ — Web Security I (135-149)
@@ -120,7 +120,7 @@
 - [x] ۸۷ intervals-problems
 - [x] ۸۸ segment-trees
 - [x] ۸۹ fenwick-trees
-- [ ] ۹۰ advanced-structures-interview
+- [x] ۹۰ advanced-structures-interview
 
 ### فاز ۶ — API Design & REST
 
