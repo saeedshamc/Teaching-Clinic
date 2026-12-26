@@ -103,7 +103,7 @@
 
 - [x] ۷۱ graphs-intro
 - [x] ۷۲ bfs
-- [ ] ۷۳ dfs
+- [x] ۷۳ dfs
 - [ ] ۷۴ topological-sort
 - [ ] ۷۵ shortest-paths
 - [ ] ۷۶ minimum-spanning-trees
