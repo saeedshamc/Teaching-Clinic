@@ -193,7 +193,7 @@
 ### فاز ۹ — Web Security II
 
 - [x] ۱۵۰ password-hashing
-- [ ] ۱۵۱ sessions-vs-tokens-cookies
+- [x] ۱۵۱ sessions-vs-tokens-cookies
 - [ ] ۱۵۲ jwt-structure-signing
 - [ ] ۱۵۳ jwt-refresh-revocation
 - [ ] ۱۵۴ otp-2fa-totp
