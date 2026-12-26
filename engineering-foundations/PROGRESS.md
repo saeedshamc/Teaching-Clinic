@@ -108,7 +108,7 @@
 - [x] ۷۵ shortest-paths
 - [x] ۷۶ minimum-spanning-trees
 - [x] ۷۷ union-find
-- [ ] ۷۸ dp-intro-memoization
+- [x] ۷۸ dp-intro-memoization
 - [ ] ۷۹ dp-knapsack
 - [ ] ۸۰ dp-classic-1
 - [ ] ۸۱ dp-classic-2
