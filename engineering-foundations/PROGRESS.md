@@ -104,7 +104,7 @@
 - [x] ۷۱ graphs-intro
 - [x] ۷۲ bfs
 - [x] ۷۳ dfs
-- [ ] ۷۴ topological-sort
+- [x] ۷۴ topological-sort
 - [ ] ۷۵ shortest-paths
 - [ ] ۷۶ minimum-spanning-trees
 - [ ] ۷۷ union-find
