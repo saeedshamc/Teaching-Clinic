@@ -142,7 +142,7 @@
 - [x] ۱۰۶ api-authn-authz
 - [x] ۱۰۷ rate-limiting-throttling
 - [x] ۱۰۸ api-caching-etags
-- [ ] ۱۰۹ validation
+- [x] ۱۰۹ validation
 - [ ] ۱۱۰ api-testing
 - [ ] ۱۱۱ mocking-contract
 - [ ] ۱۱۲ drf-implementation
