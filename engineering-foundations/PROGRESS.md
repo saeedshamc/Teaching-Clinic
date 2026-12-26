@@ -154,7 +154,7 @@
 - [x] ۱۱۵ sql-vs-nosql
 - [x] ۱۱۶ mongodb-crud
 - [x] ۱۱۷ mongodb-schema-design
-- [ ] ۱۱۸ mongodb-indexes
+- [x] ۱۱۸ mongodb-indexes
 - [ ] ۱۱۹ mongodb-aggregation
 - [ ] ۱۲۰ mongodb-transactions-replica
 - [ ] ۱۲۱ mongodb-performance-backups
