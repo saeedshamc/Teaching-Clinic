@@ -140,7 +140,7 @@
 - [x] ۱۰۴ openapi-design-first
 - [x] ۱۰۵ openapi-code-first-docs
 - [x] ۱۰۶ api-authn-authz
-- [ ] ۱۰۷ rate-limiting-throttling
+- [x] ۱۰۷ rate-limiting-throttling
 - [ ] ۱۰۸ api-caching-etags
 - [ ] ۱۰۹ validation
 - [ ] ۱۱۰ api-testing
