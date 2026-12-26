@@ -145,7 +145,7 @@
 - [x] ۱۰۹ validation
 - [x] ۱۱۰ api-testing
 - [x] ۱۱۱ mocking-contract
-- [ ] ۱۱۲ drf-implementation
+- [x] ۱۱۲ drf-implementation
 - [ ] ۱۱۳ nextjs-route-handlers
 - [ ] ۱۱۴ api-ecosystem-ops
 
