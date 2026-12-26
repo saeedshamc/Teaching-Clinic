@@ -151,7 +151,7 @@
 
 ### فاز ۷ — NoSQL & Cache
 
-- [ ] ۱۱۵ sql-vs-nosql
+- [x] ۱۱۵ sql-vs-nosql
 - [ ] ۱۱۶ mongodb-crud
 - [ ] ۱۱۷ mongodb-schema-design
 - [ ] ۱۱۸ mongodb-indexes
