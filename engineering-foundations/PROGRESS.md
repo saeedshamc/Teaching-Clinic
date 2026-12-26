@@ -68,7 +68,7 @@
 - [x] ۴۱ docker-images-registries
 - [x] ۴۲ test-lint-pipelines
 - [x] ۴۳ security-scanning-pipelines
-- [ ] ۴۴ deploy-vps-ssh
+- [x] ۴۴ deploy-vps-ssh
 - [ ] ۴۵ deploy-vercel-containers
 - [ ] ۴۶ release-automation
 - [ ] ۴۷ deployment-strategies

@@ -1,0 +1,36 @@
+name: Deploy to VPS
+on:
+  push: {branches: [main]}
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: tar -czf app.tar.gz src/
+      - uses: actions/upload-artifact@v4
+        with: {name: app, path: app.tar.gz}
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - uses: webfactory/ssh-agent@v0.9.0
+        with: {ssh-private-key: "${{ secrets.DEPLOY_SSH_KEY }}"}
+      - run: ssh-keyscan -H ${{ vars.DEPLOY_HOST }} >> ~/.ssh/known_hosts
+      - uses: actions/download-artifact@v4
+        with: {name: app}
+      - run: |
+          rsync -avz app.tar.gz ${{ vars.DEPLOY_USER }}@${{ vars.DEPLOY_HOST }}:/tmp/
+          ssh ${{ vars.DEPLOY_USER }}@${{ vars.DEPLOY_HOST }} 'bash /srv/app/deploy-remote.sh /tmp/app.tar.gz'
+      - name: Health check
+        run: |
+          for i in {1..10}; do
+            curl -sf https://${{ vars.DEPLOY_HOST }}/health && exit 0
+            sleep 3
+          done
+          exit 1
+      - name: Rollback on failure
+        if: failure()
+        run: |
+          ssh ${{ vars.DEPLOY_USER }}@${{ vars.DEPLOY_HOST }} 'bash /srv/app/rollback.sh'
