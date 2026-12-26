@@ -88,7 +88,7 @@
 - [x] ۵۸ queues-deques
 - [x] ۵۹ recursion-basics
 - [x] ۶۰ divide-conquer
-- [ ] ۶۱ sorting-basic
+- [x] ۶۱ sorting-basic
 - [ ] ۶۲ sorting-merge-quick
 - [ ] ۶۳ sorting-advanced
 - [ ] ۶۴ searching
