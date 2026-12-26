@@ -119,7 +119,7 @@
 - [x] ۸۶ bit-manipulation
 - [x] ۸۷ intervals-problems
 - [x] ۸۸ segment-trees
-- [ ] ۸۹ fenwick-trees
+- [x] ۸۹ fenwick-trees
 - [ ] ۹۰ advanced-structures-interview
 
 ### فاز ۶ — API Design & REST
