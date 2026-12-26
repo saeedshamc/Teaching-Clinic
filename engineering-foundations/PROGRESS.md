@@ -110,7 +110,7 @@
 - [x] ۷۷ union-find
 - [x] ۷۸ dp-intro-memoization
 - [x] ۷۹ dp-knapsack
-- [ ] ۸۰ dp-classic-1
+- [x] ۸۰ dp-classic-1
 - [ ] ۸۱ dp-classic-2
 - [ ] ۸۲ dp-interval-bitmask
 - [ ] ۸۳ greedy
