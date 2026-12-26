@@ -85,7 +85,7 @@
 - [x] ۵۵ hashing-techniques
 - [x] ۵۶ linked-lists
 - [x] ۵۷ stacks
-- [ ] ۵۸ queues-deques
+- [x] ۵۸ queues-deques
 - [ ] ۵۹ recursion-basics
 - [ ] ۶۰ divide-conquer
 - [ ] ۶۱ sorting-basic
