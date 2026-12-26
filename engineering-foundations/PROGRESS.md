@@ -218,7 +218,7 @@
 - [x] ۱۷۰ pagination-faceted-nav
 - [x] ۱۷۱ site-architecture-linking
 - [x] ۱۷۲ onpage-elements
-- [ ] ۱۷۳ structured-data-intro
+- [x] ۱۷۳ structured-data-intro
 - [ ] ۱۷۴ schema-article-product
 - [ ] ۱۷۵ schema-org-localbusiness
 - [ ] ۱۷۶ schema-faq-breadcrumb
