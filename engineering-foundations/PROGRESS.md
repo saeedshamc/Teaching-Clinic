@@ -89,7 +89,7 @@
 - [x] ۵۹ recursion-basics
 - [x] ۶۰ divide-conquer
 - [x] ۶۱ sorting-basic
-- [ ] ۶۲ sorting-merge-quick
+- [x] ۶۲ sorting-merge-quick
 - [ ] ۶۳ sorting-advanced
 - [ ] ۶۴ searching
 - [ ] ۶۵ binary-search-variants
