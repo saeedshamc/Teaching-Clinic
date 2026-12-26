@@ -170,7 +170,7 @@
 - [x] ۱۳۱ replication-cluster
 - [x] ۱۳۲ eviction-memory
 - [x] ۱۳۳ integration-django-nextjs
-- [ ] ۱۳۴ caching-layers-consistency
+- [x] ۱۳۴ caching-layers-consistency
 
 ### فاز ۸ — Web Security I
 
