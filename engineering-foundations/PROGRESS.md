@@ -186,7 +186,7 @@
 - [x] ۱۴۴ secure-sdlc
 - [x] ۱۴۵ input-validation-output-encoding
 - [x] ۱۴۶ xss-deep-dive
-- [ ] ۱۴۷ csrf-defenses
+- [x] ۱۴۷ csrf-defenses
 - [ ] ۱۴۸ ssrf-defenses
 - [ ] ۱۴۹ file-upload-security
 
