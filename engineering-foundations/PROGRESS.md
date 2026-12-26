@@ -128,7 +128,7 @@
 - [x] ۹۲ http-caching-negotiation
 - [x] ۹۳ cors-done-right
 - [x] ۹۴ rest-principles-modeling
-- [ ] ۹۵ url-design
+- [x] ۹۵ url-design
 - [ ] ۹۶ api-versioning
 - [ ] ۹۷ pagination
 - [ ] ۹۸ filtering-sorting-search
