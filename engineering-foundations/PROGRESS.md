@@ -67,7 +67,7 @@
 - [x] ۴۰ gitlab-ci-runners-advanced
 - [x] ۴۱ docker-images-registries
 - [x] ۴۲ test-lint-pipelines
-- [ ] ۴۳ security-scanning-pipelines
+- [x] ۴۳ security-scanning-pipelines
 - [ ] ۴۴ deploy-vps-ssh
 - [ ] ۴۵ deploy-vercel-containers
 - [ ] ۴۶ release-automation
