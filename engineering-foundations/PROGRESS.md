@@ -180,7 +180,7 @@
 - [x] ۱۳۸ crypto-failures
 - [x] ۱۳۹ injection-sql-nosql-cmd
 - [x] ۱۴۰ misconfiguration-vulnerable-components
-- [ ] ۱۴۱ auth-failures-integrity
+- [x] ۱۴۱ auth-failures-integrity
 - [ ] ۱۴۲ logging-ssrf
 - [ ] ۱۴۳ owasp-api-top10
 - [ ] ۱۴۴ secure-sdlc
