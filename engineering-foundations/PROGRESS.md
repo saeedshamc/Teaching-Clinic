@@ -87,7 +87,7 @@
 - [x] ۵۷ stacks
 - [x] ۵۸ queues-deques
 - [x] ۵۹ recursion-basics
-- [ ] ۶۰ divide-conquer
+- [x] ۶۰ divide-conquer
 - [ ] ۶۱ sorting-basic
 - [ ] ۶۲ sorting-merge-quick
 - [ ] ۶۳ sorting-advanced
