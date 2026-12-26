@@ -72,7 +72,7 @@
 - [x] ۴۵ deploy-vercel-containers
 - [x] ۴۶ release-automation
 - [x] ۴۷ deployment-strategies
-- [ ] ۴۸ rollbacks
+- [x] ۴۸ rollbacks
 - [ ] ۴۹ pipeline-security
 - [ ] ۵۰ pipeline-performance-iac
 
