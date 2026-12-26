@@ -223,7 +223,7 @@
 - [x] ۱۷۵ schema-org-localbusiness
 - [x] ۱۷۶ schema-faq-breadcrumb
 - [x] ۱۷۷ core-web-vitals-overview
-- [ ] ۱۷۸ lcp-fixes
+- [x] ۱۷۸ lcp-fixes
 - [ ] ۱۷۹ inp-cls-fixes
 
 ### فاز ۱۱ — SEO & Performance II
