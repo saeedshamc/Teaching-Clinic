@@ -216,7 +216,7 @@
 - [x] ۱۶۸ canonical-duplicates
 - [x] ۱۶۹ status-codes-redirects
 - [x] ۱۷۰ pagination-faceted-nav
-- [ ] ۱۷۱ site-architecture-linking
+- [x] ۱۷۱ site-architecture-linking
 - [ ] ۱۷۲ onpage-elements
 - [ ] ۱۷۳ structured-data-intro
 - [ ] ۱۷۴ schema-article-product
