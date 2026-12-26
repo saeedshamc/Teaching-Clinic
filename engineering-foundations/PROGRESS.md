@@ -236,7 +236,7 @@
 - [x] ۱۸۵ nextjs-metadata-api
 - [x] ۱۸۶ nextjs-sitemaps-og
 - [x] ۱۸۷ multilingual-seo-rtl
-- [ ] ۱۸۸ site-migrations-redirects
+- [x] ۱۸۸ site-migrations-redirects
 - [ ] ۱۸۹ log-file-analysis
 - [ ] ۱۹۰ search-console-analytics
 - [ ] ۱۹۱ lighthouse-webpagetest
