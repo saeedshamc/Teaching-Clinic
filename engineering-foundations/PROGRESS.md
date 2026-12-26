@@ -109,7 +109,7 @@
 - [x] ۷۶ minimum-spanning-trees
 - [x] ۷۷ union-find
 - [x] ۷۸ dp-intro-memoization
-- [ ] ۷۹ dp-knapsack
+- [x] ۷۹ dp-knapsack
 - [ ] ۸۰ dp-classic-1
 - [ ] ۸۱ dp-classic-2
 - [ ] ۸۲ dp-interval-bitmask
