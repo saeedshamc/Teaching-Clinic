@@ -200,7 +200,7 @@
 - [x] ۱۵۵ oauth2-oidc
 - [x] ۱۵۶ rbac-abac
 - [x] ۱۵۷ api-keys-scopes-abuse
-- [ ] ۱۵۸ security-headers-csp
+- [x] ۱۵۸ security-headers-csp
 - [ ] ۱۵۹ cors-tls-https
 - [ ] ۱۶۰ secrets-management
 - [ ] ۱۶۱ supply-chain-security
