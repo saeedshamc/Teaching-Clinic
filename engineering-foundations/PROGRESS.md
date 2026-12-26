@@ -73,7 +73,7 @@
 - [x] ۴۶ release-automation
 - [x] ۴۷ deployment-strategies
 - [x] ۴۸ rollbacks
-- [ ] ۴۹ pipeline-security
+- [x] ۴۹ pipeline-security
 - [ ] ۵۰ pipeline-performance-iac
 
 ### فاز ۴ — DSA I
