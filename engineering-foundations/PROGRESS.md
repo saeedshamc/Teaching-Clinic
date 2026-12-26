@@ -220,7 +220,7 @@
 - [x] ۱۷۲ onpage-elements
 - [x] ۱۷۳ structured-data-intro
 - [x] ۱۷۴ schema-article-product
-- [ ] ۱۷۵ schema-org-localbusiness
+- [x] ۱۷۵ schema-org-localbusiness
 - [ ] ۱۷۶ schema-faq-breadcrumb
 - [ ] ۱۷۷ core-web-vitals-overview
 - [ ] ۱۷۸ lcp-fixes
