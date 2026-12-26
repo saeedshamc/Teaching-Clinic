@@ -228,7 +228,7 @@
 
 ### فاز ۱۱ — SEO & Performance II
 
-- [ ] ۱۸۰ image-optimization
+- [x] ۱۸۰ image-optimization
 - [ ] ۱۸۱ font-js-css-optimization
 - [ ] ۱۸۲ caching-cdn
 - [ ] ۱۸۳ rendering-strategies-seo
