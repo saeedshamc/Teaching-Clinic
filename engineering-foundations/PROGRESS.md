@@ -102,7 +102,7 @@
 ### فاز ۵ — DSA II
 
 - [x] ۷۱ graphs-intro
-- [ ] ۷۲ bfs
+- [x] ۷۲ bfs
 - [ ] ۷۳ dfs
 - [ ] ۷۴ topological-sort
 - [ ] ۷۵ shortest-paths
