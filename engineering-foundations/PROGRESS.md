@@ -138,7 +138,7 @@
 - [ ] ۱۰۲ file-upload
 - [ ] ۱۰۳ long-running-webhooks
 - [x] ۱۰۴ openapi-design-first
-- [ ] ۱۰۵ openapi-code-first-docs
+- [x] ۱۰۵ openapi-code-first-docs
 - [ ] ۱۰۶ api-authn-authz
 - [ ] ۱۰۷ rate-limiting-throttling
 - [ ] ۱۰۸ api-caching-etags
