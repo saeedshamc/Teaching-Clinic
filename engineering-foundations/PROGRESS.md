@@ -114,7 +114,7 @@
 - [x] ۸۱ dp-classic-2
 - [x] ۸۲ dp-interval-bitmask
 - [x] ۸۳ greedy
-- [ ] ۸۴ backtracking-intro
+- [x] ۸۴ backtracking-intro
 - [ ] ۸۵ backtracking-patterns
 - [ ] ۸۶ bit-manipulation
 - [ ] ۸۷ intervals-problems
