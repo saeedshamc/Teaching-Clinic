@@ -78,7 +78,7 @@
 
 ### فاز ۴ — DSA I
 
-- [ ] ۵۱ complexity-big-o
+- [x] ۵۱ complexity-big-o
 - [ ] ۵۲ arrays-strings-basics
 - [ ] ۵۳ two-pointers
 - [ ] ۵۴ sliding-window
