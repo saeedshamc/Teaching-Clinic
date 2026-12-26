@@ -238,7 +238,7 @@
 - [x] ۱۸۷ multilingual-seo-rtl
 - [x] ۱۸۸ site-migrations-redirects
 - [x] ۱۸۹ log-file-analysis
-- [ ] ۱۹۰ search-console-analytics
+- [x] ۱۹۰ search-console-analytics
 - [ ] ۱۹۱ lighthouse-webpagetest
 - [ ] ۱۹۲ performance-budgets-ci
 - [ ] ۱۹۳ mobile-accessibility-ranking
