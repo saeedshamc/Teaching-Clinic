@@ -113,7 +113,7 @@
 - [x] ۸۰ dp-classic-1
 - [x] ۸۱ dp-classic-2
 - [x] ۸۲ dp-interval-bitmask
-- [ ] ۸۳ greedy
+- [x] ۸۳ greedy
 - [ ] ۸۴ backtracking-intro
 - [ ] ۸۵ backtracking-patterns
 - [ ] ۸۶ bit-manipulation
