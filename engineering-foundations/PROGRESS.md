@@ -101,7 +101,7 @@
 
 ### فاز ۵ — DSA II
 
-- [ ] ۷۱ graphs-intro
+- [x] ۷۱ graphs-intro
 - [ ] ۷۲ bfs
 - [ ] ۷۳ dfs
 - [ ] ۷۴ topological-sort
