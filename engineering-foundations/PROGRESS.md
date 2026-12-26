@@ -90,7 +90,7 @@
 - [x] ۶۰ divide-conquer
 - [x] ۶۱ sorting-basic
 - [x] ۶۲ sorting-merge-quick
-- [ ] ۶۳ sorting-advanced
+- [x] ۶۳ sorting-advanced
 - [ ] ۶۴ searching
 - [ ] ۶۵ binary-search-variants
 - [ ] ۶۶ trees-traversal-bst
