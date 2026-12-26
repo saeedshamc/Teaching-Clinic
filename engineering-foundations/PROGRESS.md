@@ -188,7 +188,7 @@
 - [x] ۱۴۶ xss-deep-dive
 - [x] ۱۴۷ csrf-defenses
 - [x] ۱۴۸ ssrf-defenses
-- [ ] ۱۴۹ file-upload-security
+- [x] ۱۴۹ file-upload-security
 
 ### فاز ۹ — Web Security II
 
