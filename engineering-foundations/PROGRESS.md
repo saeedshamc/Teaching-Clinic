@@ -107,7 +107,7 @@
 - [x] ۷۴ topological-sort
 - [x] ۷۵ shortest-paths
 - [x] ۷۶ minimum-spanning-trees
-- [ ] ۷۷ union-find
+- [x] ۷۷ union-find
 - [ ] ۷۸ dp-intro-memoization
 - [ ] ۷۹ dp-knapsack
 - [ ] ۸۰ dp-classic-1
