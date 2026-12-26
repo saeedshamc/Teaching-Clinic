@@ -210,7 +210,7 @@
 
 ### فاز ۱۰ — SEO & Performance I
 
-- [ ] ۱۶۵ search-engines-101
+- [x] ۱۶۵ search-engines-101
 - [ ] ۱۶۶ robots-meta
 - [ ] ۱۶۷ xml-sitemaps
 - [ ] ۱۶۸ canonical-duplicates
