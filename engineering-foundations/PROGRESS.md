@@ -118,7 +118,7 @@
 - [x] ۸۵ backtracking-patterns
 - [x] ۸۶ bit-manipulation
 - [x] ۸۷ intervals-problems
-- [ ] ۸۸ segment-trees
+- [x] ۸۸ segment-trees
 - [ ] ۸۹ fenwick-trees
 - [ ] ۹۰ advanced-structures-interview
 
