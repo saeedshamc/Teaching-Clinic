@@ -233,7 +233,7 @@
 - [x] ۱۸۲ caching-cdn
 - [x] ۱۸۳ rendering-strategies-seo
 - [x] ۱۸۴ javascript-seo-hydration
-- [ ] ۱۸۵ nextjs-metadata-api
+- [x] ۱۸۵ nextjs-metadata-api
 - [ ] ۱۸۶ nextjs-sitemaps-og
 - [ ] ۱۸۷ multilingual-seo-rtl
 - [ ] ۱۸۸ site-migrations-redirects
