@@ -155,7 +155,7 @@
 - [x] ۱۱۶ mongodb-crud
 - [x] ۱۱۷ mongodb-schema-design
 - [x] ۱۱۸ mongodb-indexes
-- [ ] ۱۱۹ mongodb-aggregation
+- [x] ۱۱۹ mongodb-aggregation
 - [ ] ۱۲۰ mongodb-transactions-replica
 - [ ] ۱۲۱ mongodb-performance-backups
 - [ ] ۱۲۲ redis-data-types
