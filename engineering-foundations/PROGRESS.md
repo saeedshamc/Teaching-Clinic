@@ -222,7 +222,7 @@
 - [x] ۱۷۴ schema-article-product
 - [x] ۱۷۵ schema-org-localbusiness
 - [x] ۱۷۶ schema-faq-breadcrumb
-- [ ] ۱۷۷ core-web-vitals-overview
+- [x] ۱۷۷ core-web-vitals-overview
 - [ ] ۱۷۸ lcp-fixes
 - [ ] ۱۷۹ inp-cls-fixes
 
