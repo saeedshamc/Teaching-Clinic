@@ -185,7 +185,7 @@
 - [x] ۱۴۳ owasp-api-top10
 - [x] ۱۴۴ secure-sdlc
 - [x] ۱۴۵ input-validation-output-encoding
-- [ ] ۱۴۶ xss-deep-dive
+- [x] ۱۴۶ xss-deep-dive
 - [ ] ۱۴۷ csrf-defenses
 - [ ] ۱۴۸ ssrf-defenses
 - [ ] ۱۴۹ file-upload-security
