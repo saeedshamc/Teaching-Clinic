@@ -96,7 +96,7 @@
 - [x] ۶۶ trees-traversal-bst
 - [x] ۶۷ bst-operations
 - [x] ۶۸ balanced-trees
-- [ ] ۶۹ heaps-priority-queues
+- [x] ۶۹ heaps-priority-queues
 - [ ] ۷۰ tries
 
 ### فاز ۵ — DSA II
