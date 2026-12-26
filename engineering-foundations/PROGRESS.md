@@ -70,7 +70,7 @@
 - [x] ۴۳ security-scanning-pipelines
 - [x] ۴۴ deploy-vps-ssh
 - [x] ۴۵ deploy-vercel-containers
-- [ ] ۴۶ release-automation
+- [x] ۴۶ release-automation
 - [ ] ۴۷ deployment-strategies
 - [ ] ۴۸ rollbacks
 - [ ] ۴۹ pipeline-security
