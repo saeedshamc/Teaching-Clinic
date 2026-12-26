@@ -165,7 +165,7 @@
 - [x] ۱۲۶ redis-pubsub-streams
 - [x] ۱۲۷ rate-limiting-redis
 - [x] ۱۲۸ distributed-locks
-- [ ] ۱۲۹ sessions-redis
+- [x] ۱۲۹ sessions-redis
 - [ ] ۱۳۰ redis-persistence
 - [ ] ۱۳۱ replication-cluster
 - [ ] ۱۳۲ eviction-memory
