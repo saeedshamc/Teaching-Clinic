@@ -1,0 +1,11 @@
+import { test } from 'node:test';
+import assert from 'node:assert';
+import { factorial,fibNaive,fibMemo,power,sumDigits,isPalindromeRec,binarySearchRec,TreeNode,treeHeight,mergeSortRec } from './recursion.ts';
+test('factorial',()=>assert.strictEqual(factorial(5),120));
+test('fib',()=>{assert.strictEqual(fibNaive(10),55);assert.strictEqual(fibMemo(50),12586269025);});
+test('power',()=>{assert.strictEqual(power(2,10),1024);assert.ok(Math.abs(power(3,-1)-1/3)<1e-9);});
+test('sumDigits',()=>assert.strictEqual(sumDigits(12345),15));
+test('palindrome',()=>{assert.ok(isPalindromeRec('racecar'));assert.ok(!isPalindromeRec('hello'));});
+test('bs',()=>{assert.strictEqual(binarySearchRec([1,3,5,7,9],5),2);assert.strictEqual(binarySearchRec([1,3],4),-1);});
+test('height',()=>{const t=new TreeNode(1,new TreeNode(2),new TreeNode(3,new TreeNode(4)));assert.strictEqual(treeHeight(t),3);});
+test('mergesort',()=>assert.deepStrictEqual(mergeSortRec([3,1,4,1,5,9,2,6]),[1,1,2,3,4,5,6,9]));
