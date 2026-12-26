@@ -124,7 +124,7 @@
 
 ### فاز ۶ — API Design & REST
 
-- [ ] ۹۱ http-methods-status-headers
+- [x] ۹۱ http-methods-status-headers
 - [ ] ۹۲ http-caching-negotiation
 - [ ] ۹۳ cors-done-right
 - [ ] ۹۴ rest-principles-modeling
