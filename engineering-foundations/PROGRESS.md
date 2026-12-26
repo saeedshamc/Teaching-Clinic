@@ -37,21 +37,21 @@
 
 ### فاز ۲ — Linux II
 
-- [ ] ۱۶ systemd-services-part2
-- [ ] ۱۷ journald-logrotate
-- [ ] ۱۸ disk-storage
-- [ ] ۱۹ networking-fundamentals
-- [ ] ۲۰ routing-dns-tcpdump
-- [ ] ۲۱ ssh-keys-config
-- [ ] ۲۲ ssh-hardening
-- [ ] ۲۳ ssh-tunnels-jump-fail2ban
-- [ ] ۲۴ firewalls-ufw-nftables
-- [ ] ۲۵ nginx-static-reverse-proxy
-- [ ] ۲۶ nginx-advanced
-- [ ] ۲۷ tls-certbot
-- [ ] ۲۸ monitoring-basics
-- [ ] ۲۹ backups-restore
-- [ ] ۳۰ bash-scripting-deploy
+- [x] ۱۶ systemd-services-part2
+- [x] ۱۷ journald-logrotate
+- [x] ۱۸ disk-storage
+- [x] ۱۹ networking-fundamentals
+- [x] ۲۰ routing-dns-tcpdump
+- [x] ۲۱ ssh-keys-config
+- [x] ۲۲ ssh-hardening
+- [x] ۲۳ ssh-tunnels-jump-fail2ban
+- [x] ۲۴ firewalls-ufw-nftables
+- [x] ۲۵ nginx-static-reverse-proxy
+- [x] ۲۶ nginx-advanced
+- [x] ۲۷ tls-certbot
+- [x] ۲۸ monitoring-basics
+- [x] ۲۹ backups-restore
+- [x] ۳۰ bash-scripting-deploy
 
 ### فاز ۳ — CI/CD
 
@@ -79,7 +79,7 @@
 ### فاز ۴ — DSA I
 
 - [x] ۵۱ complexity-big-o
-- [ ] ۵۲ arrays-strings-basics
+- [x] ۵۲ arrays-strings-basics
 - [x] ۵۳ two-pointers
 - [x] ۵۴ sliding-window
 - [x] ۵۵ hashing-techniques
