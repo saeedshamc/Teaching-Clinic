@@ -217,7 +217,7 @@
 - [x] ۱۶۹ status-codes-redirects
 - [x] ۱۷۰ pagination-faceted-nav
 - [x] ۱۷۱ site-architecture-linking
-- [ ] ۱۷۲ onpage-elements
+- [x] ۱۷۲ onpage-elements
 - [ ] ۱۷۳ structured-data-intro
 - [ ] ۱۷۴ schema-article-product
 - [ ] ۱۷۵ schema-org-localbusiness
