@@ -235,7 +235,7 @@
 - [x] ۱۸۴ javascript-seo-hydration
 - [x] ۱۸۵ nextjs-metadata-api
 - [x] ۱۸۶ nextjs-sitemaps-og
-- [ ] ۱۸۷ multilingual-seo-rtl
+- [x] ۱۸۷ multilingual-seo-rtl
 - [ ] ۱۸۸ site-migrations-redirects
 - [ ] ۱۸۹ log-file-analysis
 - [ ] ۱۹۰ search-console-analytics
