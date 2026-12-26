@@ -95,7 +95,7 @@
 - [x] ۶۵ binary-search-variants
 - [x] ۶۶ trees-traversal-bst
 - [x] ۶۷ bst-operations
-- [ ] ۶۸ balanced-trees
+- [x] ۶۸ balanced-trees
 - [ ] ۶۹ heaps-priority-queues
 - [ ] ۷۰ tries
 
