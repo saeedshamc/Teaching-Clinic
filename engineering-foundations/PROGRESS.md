@@ -251,4 +251,4 @@
 - [x] ۱۹۷ capstone-server-deploy
 - [x] ۱۹۸ capstone-cicd
 - [x] ۱۹۹ capstone-security-review
-- [ ] ۲۰۰ capstone-seo-performance
+- [x] ۲۰۰ capstone-seo-performance
