@@ -240,7 +240,7 @@
 - [x] ۱۸۹ log-file-analysis
 - [x] ۱۹۰ search-console-analytics
 - [x] ۱۹۱ lighthouse-webpagetest
-- [ ] ۱۹۲ performance-budgets-ci
+- [x] ۱۹۲ performance-budgets-ci
 - [ ] ۱۹۳ mobile-accessibility-ranking
 - [ ] ۱۹۴ seo-audit-report
 
