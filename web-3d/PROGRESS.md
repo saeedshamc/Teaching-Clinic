@@ -25,7 +25,7 @@
 - [x] 006 cameras-projections — perspective vs orthographic، frustum، projection math
 - [x] 007 gpu-draw-calls — GPU چطور کار می‌کند، draw callها و batching
 - [x] 008 webgl-vs-webgpu-loop — مقایسه WebGL/WebGPU، requestAnimationFrame و browser loop
-- [ ] 009 modern-js-es-modules — ES modules، async loading، Vite و TypeScript برای ۳بعدی
+- [x] 009 modern-js-es-modules — ES modules، async loading، Vite و TypeScript برای ۳بعدی
 - [ ] 010 vectors-spaces-transforms — Vector math، coordinate spaces و transformها
 - [ ] 011 matrices-quaternions-euler — ماتریس‌ها، quaternionها و Euler angles
 - [ ] 012 interpolation-easing — lerp، easing functions و دموهای interactive
