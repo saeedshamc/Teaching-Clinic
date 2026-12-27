@@ -27,7 +27,7 @@
 - [x] 008 webgl-vs-webgpu-loop — مقایسه WebGL/WebGPU، requestAnimationFrame و browser loop
 - [x] 009 modern-js-es-modules — ES modules، async loading، Vite و TypeScript برای ۳بعدی
 - [x] 010 vectors-spaces-transforms — Vector math، coordinate spaces و transformها
-- [ ] 011 matrices-quaternions-euler — ماتریس‌ها، quaternionها و Euler angles
+- [x] 011 matrices-quaternions-euler — ماتریس‌ها، quaternionها و Euler angles
 - [ ] 012 interpolation-easing — lerp، easing functions و دموهای interactive
 
 ### فاز 2 — Three.js Core
