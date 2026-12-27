@@ -22,7 +22,7 @@
 - [x] 003 git-workflow-asset-conventions — git config، repo، .gitignore، قوانین ذخیرهٔ asset و license
 - [x] 004 coordinate-systems-vectors — سیستم‌های مختصات، vectorها و math پایهٔ ۳بعدی
 - [x] 005 rendering-pipeline — vertex processing، rasterization، fragment processing
-- [ ] 006 cameras-projections — perspective vs orthographic، frustum، projection math
+- [x] 006 cameras-projections — perspective vs orthographic، frustum، projection math
 - [ ] 007 gpu-draw-calls — GPU چطور کار می‌کند، draw callها و batching
 - [ ] 008 webgl-vs-webgpu-loop — مقایسه WebGL/WebGPU، requestAnimationFrame و browser loop
 - [ ] 009 modern-js-es-modules — ES modules، async loading، Vite و TypeScript برای ۳بعدی
