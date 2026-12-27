@@ -13,7 +13,7 @@
 - [x] فاز ۹ — Web Security II ✅ (150-164)
 - [x] فاز ۱۰ — SEO & Performance I (165-179)
 - [x] فاز ۱۱ — SEO & Performance II (180-194)
-- [ ] فاز ۱۲ — Capstone (195-200)
+- [x] فاز ۱۲ — Capstone (195-200) ✅
 
 ## جلسات
 
