@@ -249,6 +249,6 @@
 - [x] ۱۹۵ capstone-architecture-api
 - [x] ۱۹۶ capstone-data-cache
 - [x] ۱۹۷ capstone-server-deploy
-- [ ] ۱۹۸ capstone-cicd
+- [x] ۱۹۸ capstone-cicd
 - [ ] ۱۹۹ capstone-security-review
 - [ ] ۲۰۰ capstone-seo-performance
