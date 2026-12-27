@@ -241,7 +241,7 @@
 - [x] ۱۹۰ search-console-analytics
 - [x] ۱۹۱ lighthouse-webpagetest
 - [x] ۱۹۲ performance-budgets-ci
-- [ ] ۱۹۳ mobile-accessibility-ranking
+- [x] ۱۹۳ mobile-accessibility-ranking
 - [ ] ۱۹۴ seo-audit-report
 
 ### فاز ۱۲ — Capstone
