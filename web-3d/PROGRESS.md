@@ -20,7 +20,7 @@
 - [x] 001 web-3d-landscape-tools — وب ۳بعدی چیست، GPU/WebGL2/WebGPU check و ابزارها
 - [x] 002 first-vite-threejs-project — اولین پروژه Vite+TS، نصب Three.js، اولین cube چرخان، نصب Blender
 - [x] 003 git-workflow-asset-conventions — git config، repo، .gitignore، قوانین ذخیرهٔ asset و license
-- [ ] 004 coordinate-systems-vectors — سیستم‌های مختصات، vectorها و math پایهٔ ۳بعدی
+- [x] 004 coordinate-systems-vectors — سیستم‌های مختصات، vectorها و math پایهٔ ۳بعدی
 - [ ] 005 rendering-pipeline — vertex processing، rasterization، fragment processing
 - [ ] 006 cameras-projections — perspective vs orthographic، frustum، projection math
 - [ ] 007 gpu-draw-calls — GPU چطور کار می‌کند، draw callها و batching
