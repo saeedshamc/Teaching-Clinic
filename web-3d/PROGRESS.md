@@ -2,7 +2,7 @@
 
 ## فازها
 
-- [ ] فاز 1 — Setup + Foundations + JS/TS Math (1-12)
+- [x] فاز 1 — Setup + Foundations + JS/TS Math (1-12)
 - [ ] فاز 2 — Three.js Core (13-28)
 - [ ] فاز 3 — Three.js Intermediate (29-40)
 - [ ] فاز 4 — glTF Pipeline + Blender I (41-55)
@@ -28,7 +28,7 @@
 - [x] 009 modern-js-es-modules — ES modules، async loading، Vite و TypeScript برای ۳بعدی
 - [x] 010 vectors-spaces-transforms — Vector math، coordinate spaces و transformها
 - [x] 011 matrices-quaternions-euler — ماتریس‌ها، quaternionها و Euler angles
-- [ ] 012 interpolation-easing — lerp، easing functions و دموهای interactive
+- [x] 012 interpolation-easing — lerp، easing functions و دموهای interactive
 
 ### فاز 2 — Three.js Core
 
