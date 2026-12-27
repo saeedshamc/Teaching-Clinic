@@ -1,0 +1,11 @@
+{
+  "name": "web-3d-course",
+  "private": true,
+  "version": "0.0.0",
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "three": "^0.170.0",
+    "@types/three": "^0.170.0",
+    "vitest": "^2.1.0"
+  }
+}
