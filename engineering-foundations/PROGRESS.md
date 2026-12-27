@@ -250,5 +250,5 @@
 - [x] ۱۹۶ capstone-data-cache
 - [x] ۱۹۷ capstone-server-deploy
 - [x] ۱۹۸ capstone-cicd
-- [ ] ۱۹۹ capstone-security-review
+- [x] ۱۹۹ capstone-security-review
 - [ ] ۲۰۰ capstone-seo-performance
