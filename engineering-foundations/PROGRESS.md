@@ -247,7 +247,7 @@
 ### فاز ۱۲ — Capstone
 
 - [x] ۱۹۵ capstone-architecture-api
-- [ ] ۱۹۶ capstone-data-cache
+- [x] ۱۹۶ capstone-data-cache
 - [ ] ۱۹۷ capstone-server-deploy
 - [ ] ۱۹۸ capstone-cicd
 - [ ] ۱۹۹ capstone-security-review
