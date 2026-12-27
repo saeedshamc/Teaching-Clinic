@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web 3D — First Cube</title>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 100%; height: 100%; overflow: hidden; background: #0b0e14; }
+      #app { width: 100%; height: 100%; }
+      canvas { display: block; }
+      .hud {
+        position: fixed; top: 16px; left: 16px; color: #9fb3d1;
+        font: 14px/1.6 system-ui, sans-serif; pointer-events: none;
+      }
+      .hud strong { color: #e8eefc; }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <div class="hud">
+      <strong>Web 3D</strong> — first spinning cube<br />
+      drag to orbit · scroll to zoom
+    </div>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>
