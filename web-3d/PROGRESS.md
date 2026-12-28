@@ -36,7 +36,7 @@
 - [x] 014 animation-loop-clock — requestAnimationFrame، Clock و delta time
 - [x] 015 geometries-buffergeometry — BoxGeometry تا BufferGeometry سفارشی با attributes
 - [x] 016 materials-intro — از MeshBasicMaterial تا MeshStandardMaterial
-- [ ] 017 meshes-groups-scene-graph — Object3D hierarchy و scene graph
+- [x] 017 meshes-groups-scene-graph — Object3D hierarchy و scene graph
 - [ ] 018 transformations — position/rotation/scale، matrix updates و local vs world
 - [ ] 019 lights-and-shadows — انواع نورها، shadow maps و تنظیمات
 - [ ] 020 textures-and-uvs — Texture loading، UV mapping و wrapping
