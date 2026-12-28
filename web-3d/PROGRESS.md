@@ -4,7 +4,7 @@
 
 - [x] فاز 1 — Setup + Foundations + JS/TS Math (1-12)
 - [x] فاز 2 — Three.js Core (13-28)
-- [ ] فاز 3 — Three.js Intermediate (29-40)
+- [x] فاز 3 — Three.js Intermediate (29-40)
 - [ ] فاز 4 — glTF Pipeline + Blender I (41-55)
 - [ ] فاز 5 — Blender II + Shaders I (56-69)
 - [ ] فاز 6 — Shaders II + React Three Fiber I (70-84)
@@ -66,7 +66,7 @@
 
 ### فاز 4 — glTF Pipeline + Blender I
 
-- [ ] 041 gltf-structure — آناتومی glTF/GLB، buffers، accessors و inspection
+- [x] 041 gltf-structure — آناتومی glTF/GLB، buffers، accessors و inspection
 - [ ] 042 loading-inspecting-models — GLTFLoader، traverse، animations و debugging
 - [ ] 043 draco-meshopt — فشرده‌سازی geometry با Draco و Meshopt
 - [ ] 044 ktx2-basis-textures — فشرده‌سازی texture با KTX2 و Basis Universal
