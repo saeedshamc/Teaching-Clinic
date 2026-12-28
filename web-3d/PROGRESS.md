@@ -41,7 +41,7 @@
 - [x] 019 lights-and-shadows — انواع نورها، shadow maps و تنظیمات
 - [x] 020 textures-and-uvs — Texture loading، UV mapping و wrapping
 - [x] 021 color-management — color management، tone mapping و output color space
-- [ ] 022 controls — OrbitControls و سایر controls
+- [x] 022 controls — OrbitControls و سایر controls
 - [ ] 023 raycasting-picking — Raycaster، pointer events و object picking
 - [ ] 024 loaders-loading-manager — GLTFLoader، LoadingManager و progress UI
 - [ ] 025 helpers-debugging — AxesHelper، lil-gui، stats.js
