@@ -73,7 +73,7 @@
 - [x] 045 gltf-transform-gltfpack — CLI optimization pipeline برای assetها
 - [x] 046 textures-atlasing-baking — texture sizing، atlasing و baking
 - [x] 047 naming-budgets-licensing — conventions، asset budgets و ASSETS.md
-- [ ] 048 cdn-delivery-caching — CDN strategy، cache headers و asset delivery
+- [x] 048 cdn-delivery-caching — CDN strategy، cache headers و asset delivery
 - [ ] 049 blender-basics-interface — interface، navigation، اولین مدل برای وب
 - [ ] 050 modeling-modifiers — ابزارهای modeling و modifiers
 - [ ] 051 uv-unwrapping — UV unwrap، seams و packing
