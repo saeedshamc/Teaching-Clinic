@@ -75,7 +75,7 @@
 - [x] 047 naming-budgets-licensing — conventions، asset budgets و ASSETS.md
 - [x] 048 cdn-delivery-caching — CDN strategy، cache headers و asset delivery
 - [x] 049 blender-basics-interface — interface، navigation، اولین مدل برای وب
-- [ ] 050 modeling-modifiers — ابزارهای modeling و modifiers
+- [x] 050 modeling-modifiers — ابزارهای modeling و modifiers
 - [ ] 051 uv-unwrapping — UV unwrap، seams و packing
 - [ ] 052 pbr-materials-blender — Principled BSDF، node setup و export-ready materials
 - [ ] 053 lighting-baking — light setup، lightmaps و AO baking
