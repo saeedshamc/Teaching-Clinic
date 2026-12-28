@@ -33,7 +33,7 @@
 ### فاز 2 — Three.js Core
 
 - [x] 013 scene-camera-renderer — اولین scene کامل با Three.js: Scene، Camera، WebGLRenderer
-- [ ] 014 animation-loop-clock — requestAnimationFrame، Clock و delta time
+- [x] 014 animation-loop-clock — requestAnimationFrame، Clock و delta time
 - [ ] 015 geometries-buffergeometry — BoxGeometry تا BufferGeometry سفارشی با attributes
 - [ ] 016 materials-intro — از MeshBasicMaterial تا MeshStandardMaterial
 - [ ] 017 meshes-groups-scene-graph — Object3D hierarchy و scene graph
