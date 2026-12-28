@@ -44,7 +44,7 @@
 - [x] 022 controls — OrbitControls و سایر controls
 - [x] 023 raycasting-picking — Raycaster، pointer events و object picking
 - [x] 024 loaders-loading-manager — GLTFLoader، LoadingManager و progress UI
-- [ ] 025 helpers-debugging — AxesHelper، lil-gui، stats.js
+- [x] 025 helpers-debugging — AxesHelper، lil-gui، stats.js
 - [ ] 026 responsive-dpr — resize handling، devicePixelRatio و fullscreen
 - [ ] 027 disposal-memory — dispose geometries/materials/textures و memory leaks
 - [ ] 028 mini-scene-project — مینی‌پروژه: ترکیب مفاهیم core در یک scene
