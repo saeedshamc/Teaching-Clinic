@@ -38,7 +38,7 @@
 - [x] 016 materials-intro — از MeshBasicMaterial تا MeshStandardMaterial
 - [x] 017 meshes-groups-scene-graph — Object3D hierarchy و scene graph
 - [x] 018 transformations — position/rotation/scale، matrix updates و local vs world
-- [ ] 019 lights-and-shadows — انواع نورها، shadow maps و تنظیمات
+- [x] 019 lights-and-shadows — انواع نورها، shadow maps و تنظیمات
 - [ ] 020 textures-and-uvs — Texture loading، UV mapping و wrapping
 - [ ] 021 color-management — color management، tone mapping و output color space
 - [ ] 022 controls — OrbitControls و سایر controls
