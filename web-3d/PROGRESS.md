@@ -3,7 +3,7 @@
 ## فازها
 
 - [x] فاز 1 — Setup + Foundations + JS/TS Math (1-12)
-- [ ] فاز 2 — Three.js Core (13-28)
+- [x] فاز 2 — Three.js Core (13-28)
 - [ ] فاز 3 — Three.js Intermediate (29-40)
 - [ ] فاز 4 — glTF Pipeline + Blender I (41-55)
 - [ ] فاز 5 — Blender II + Shaders I (56-69)
@@ -47,7 +47,7 @@
 - [x] 025 helpers-debugging — AxesHelper، lil-gui، stats.js
 - [x] 026 responsive-dpr — resize handling، devicePixelRatio و fullscreen
 - [x] 027 disposal-memory — dispose geometries/materials/textures و memory leaks
-- [ ] 028 mini-scene-project — مینی‌پروژه: ترکیب مفاهیم core در یک scene
+- [x] 028 mini-scene-project — مینی‌پروژه: ترکیب مفاهیم core در یک scene
 
 ### فاز 3 — Three.js Intermediate
 
