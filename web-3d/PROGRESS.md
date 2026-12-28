@@ -46,7 +46,7 @@
 - [x] 024 loaders-loading-manager — GLTFLoader، LoadingManager و progress UI
 - [x] 025 helpers-debugging — AxesHelper، lil-gui، stats.js
 - [x] 026 responsive-dpr — resize handling، devicePixelRatio و fullscreen
-- [ ] 027 disposal-memory — dispose geometries/materials/textures و memory leaks
+- [x] 027 disposal-memory — dispose geometries/materials/textures و memory leaks
 - [ ] 028 mini-scene-project — مینی‌پروژه: ترکیب مفاهیم core در یک scene
 
 ### فاز 3 — Three.js Intermediate
