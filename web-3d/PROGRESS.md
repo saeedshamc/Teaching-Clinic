@@ -40,7 +40,7 @@
 - [x] 018 transformations — position/rotation/scale، matrix updates و local vs world
 - [x] 019 lights-and-shadows — انواع نورها، shadow maps و تنظیمات
 - [x] 020 textures-and-uvs — Texture loading، UV mapping و wrapping
-- [ ] 021 color-management — color management، tone mapping و output color space
+- [x] 021 color-management — color management، tone mapping و output color space
 - [ ] 022 controls — OrbitControls و سایر controls
 - [ ] 023 raycasting-picking — Raycaster، pointer events و object picking
 - [ ] 024 loaders-loading-manager — GLTFLoader، LoadingManager و progress UI
