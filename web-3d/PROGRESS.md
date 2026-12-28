@@ -69,7 +69,7 @@
 - [x] 041 gltf-structure — آناتومی glTF/GLB، buffers، accessors و inspection
 - [x] 042 loading-inspecting-models — GLTFLoader، traverse، animations و debugging
 - [x] 043 draco-meshopt — فشرده‌سازی geometry با Draco و Meshopt
-- [ ] 044 ktx2-basis-textures — فشرده‌سازی texture با KTX2 و Basis Universal
+- [x] 044 ktx2-basis-textures — فشرده‌سازی texture با KTX2 و Basis Universal
 - [ ] 045 gltf-transform-gltfpack — CLI optimization pipeline برای assetها
 - [ ] 046 textures-atlasing-baking — texture sizing، atlasing و baking
 - [ ] 047 naming-budgets-licensing — conventions، asset budgets و ASSETS.md
