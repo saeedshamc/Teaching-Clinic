@@ -67,7 +67,7 @@
 ### فاز 4 — glTF Pipeline + Blender I
 
 - [x] 041 gltf-structure — آناتومی glTF/GLB، buffers، accessors و inspection
-- [ ] 042 loading-inspecting-models — GLTFLoader، traverse، animations و debugging
+- [x] 042 loading-inspecting-models — GLTFLoader، traverse، animations و debugging
 - [ ] 043 draco-meshopt — فشرده‌سازی geometry با Draco و Meshopt
 - [ ] 044 ktx2-basis-textures — فشرده‌سازی texture با KTX2 و Basis Universal
 - [ ] 045 gltf-transform-gltfpack — CLI optimization pipeline برای assetها
