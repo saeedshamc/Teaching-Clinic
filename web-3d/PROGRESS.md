@@ -34,7 +34,7 @@
 
 - [x] 013 scene-camera-renderer — اولین scene کامل با Three.js: Scene، Camera، WebGLRenderer
 - [x] 014 animation-loop-clock — requestAnimationFrame، Clock و delta time
-- [ ] 015 geometries-buffergeometry — BoxGeometry تا BufferGeometry سفارشی با attributes
+- [x] 015 geometries-buffergeometry — BoxGeometry تا BufferGeometry سفارشی با attributes
 - [ ] 016 materials-intro — از MeshBasicMaterial تا MeshStandardMaterial
 - [ ] 017 meshes-groups-scene-graph — Object3D hierarchy و scene graph
 - [ ] 018 transformations — position/rotation/scale، matrix updates و local vs world
