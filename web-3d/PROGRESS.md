@@ -74,7 +74,7 @@
 - [x] 046 textures-atlasing-baking — texture sizing، atlasing و baking
 - [x] 047 naming-budgets-licensing — conventions، asset budgets و ASSETS.md
 - [x] 048 cdn-delivery-caching — CDN strategy، cache headers و asset delivery
-- [ ] 049 blender-basics-interface — interface، navigation، اولین مدل برای وب
+- [x] 049 blender-basics-interface — interface، navigation، اولین مدل برای وب
 - [ ] 050 modeling-modifiers — ابزارهای modeling و modifiers
 - [ ] 051 uv-unwrapping — UV unwrap، seams و packing
 - [ ] 052 pbr-materials-blender — Principled BSDF، node setup و export-ready materials
