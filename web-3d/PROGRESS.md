@@ -59,7 +59,7 @@
 - [x] 034 ssao-outlines-colorgrading — SSAO pass، outline و color grading
 - [x] 035 instancing — InstancedMesh برای هزاران object با یک draw call
 - [x] 036 lod — THREE.LOD و distance-based quality
-- [ ] 037 particles-points — Points، particle systems و BufferGeometry particles
+- [x] 037 particles-points — Points، particle systems و BufferGeometry particles
 - [ ] 038 sprites-3d-text — Sprites، TextGeometry و FontLoader
 - [ ] 039 render-targets-clipping — WebGLRenderTarget، clipping planes و stencil
 - [ ] 040 advanced-cameras-scroll — camera rigs، scroll-driven scenes و custom geometry
