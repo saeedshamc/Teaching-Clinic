@@ -78,7 +78,7 @@
 - [x] 050 modeling-modifiers — ابزارهای modeling و modifiers
 - [x] 051 uv-unwrapping — UV unwrap، seams و packing
 - [x] 052 pbr-materials-blender — Principled BSDF، node setup و export-ready materials
-- [ ] 053 lighting-baking — light setup، lightmaps و AO baking
+- [x] 053 lighting-baking — light setup، lightmaps و AO baking
 - [ ] 054 rigging-animation-basics — armatures، keyframes، shape keys و NLA
 - [ ] 055 geometry-nodes-basics — مقدمه‌ای بر Geometry Nodes
 
