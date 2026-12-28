@@ -54,7 +54,7 @@
 - [x] 029 pbr-materials-deep — تئوری PBR، metalness/roughness و workflow
 - [x] 030 environment-maps-hdri — env maps، RoomEnvironment و HDRI lighting
 - [x] 031 reflections-clearcoat — reflectionها، clearcoat و MeshPhysicalMaterial
-- [ ] 032 post-processing-intro — EffectComposer، RenderPass و pipeline
+- [x] 032 post-processing-intro — EffectComposer، RenderPass و pipeline
 - [ ] 033 bloom-dof — UnrealBloomPass، BokehPass و افکت‌های cinematic
 - [ ] 034 ssao-outlines-colorgrading — SSAO pass، outline و color grading
 - [ ] 035 instancing — InstancedMesh برای هزاران object با یک draw call
