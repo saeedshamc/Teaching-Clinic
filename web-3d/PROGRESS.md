@@ -43,7 +43,7 @@
 - [x] 021 color-management — color management، tone mapping و output color space
 - [x] 022 controls — OrbitControls و سایر controls
 - [x] 023 raycasting-picking — Raycaster، pointer events و object picking
-- [ ] 024 loaders-loading-manager — GLTFLoader، LoadingManager و progress UI
+- [x] 024 loaders-loading-manager — GLTFLoader، LoadingManager و progress UI
 - [ ] 025 helpers-debugging — AxesHelper، lil-gui، stats.js
 - [ ] 026 responsive-dpr — resize handling، devicePixelRatio و fullscreen
 - [ ] 027 disposal-memory — dispose geometries/materials/textures و memory leaks
