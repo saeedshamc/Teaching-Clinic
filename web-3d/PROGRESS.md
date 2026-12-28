@@ -5,7 +5,7 @@
 - [x] فاز 1 — Setup + Foundations + JS/TS Math (1-12)
 - [x] فاز 2 — Three.js Core (13-28)
 - [x] فاز 3 — Three.js Intermediate (29-40)
-- [ ] فاز 4 — glTF Pipeline + Blender I (41-55)
+- [x] فاز 4 — glTF Pipeline + Blender I (41-55)
 - [ ] فاز 5 — Blender II + Shaders I (56-69)
 - [ ] فاز 6 — Shaders II + React Three Fiber I (70-84)
 - [ ] فاز 7 — R3F II + Animation & Interaction (85-100)
@@ -80,7 +80,7 @@
 - [x] 052 pbr-materials-blender — Principled BSDF، node setup و export-ready materials
 - [x] 053 lighting-baking — light setup، lightmaps و AO baking
 - [x] 054 rigging-animation-basics — armatures، keyframes، shape keys و NLA
-- [ ] 055 geometry-nodes-basics — مقدمه‌ای بر Geometry Nodes
+- [x] 055 geometry-nodes-basics — مقدمه‌ای بر Geometry Nodes
 
 ### فاز 5 — Blender II + Shaders I
 
