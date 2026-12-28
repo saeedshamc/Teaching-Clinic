@@ -56,7 +56,7 @@
 - [x] 031 reflections-clearcoat — reflectionها، clearcoat و MeshPhysicalMaterial
 - [x] 032 post-processing-intro — EffectComposer، RenderPass و pipeline
 - [x] 033 bloom-dof — UnrealBloomPass، BokehPass و افکت‌های cinematic
-- [ ] 034 ssao-outlines-colorgrading — SSAO pass، outline و color grading
+- [x] 034 ssao-outlines-colorgrading — SSAO pass، outline و color grading
 - [ ] 035 instancing — InstancedMesh برای هزاران object با یک draw call
 - [ ] 036 lod — THREE.LOD و distance-based quality
 - [ ] 037 particles-points — Points، particle systems و BufferGeometry particles
