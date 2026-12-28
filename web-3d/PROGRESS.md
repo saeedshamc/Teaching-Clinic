@@ -51,7 +51,7 @@
 
 ### فاز 3 — Three.js Intermediate
 
-- [ ] 029 pbr-materials-deep — تئوری PBR، metalness/roughness و workflow
+- [x] 029 pbr-materials-deep — تئوری PBR، metalness/roughness و workflow
 - [ ] 030 environment-maps-hdri — env maps، RoomEnvironment و HDRI lighting
 - [ ] 031 reflections-clearcoat — reflectionها، clearcoat و MeshPhysicalMaterial
 - [ ] 032 post-processing-intro — EffectComposer، RenderPass و pipeline
