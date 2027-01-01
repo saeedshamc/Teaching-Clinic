@@ -178,7 +178,7 @@
 - [x] 132 product-configurator — configurator با variants و materials
 - [x] 133 3d-portfolio-landing — portfolio و landing pageهای ۳بعدی
 - [x] 134 3d-data-viz — globes، charts و graphs در ۳بعدی
-- [ ] 135 arch-realestate-viewer — viewerهای architectural و real estate
+- [x] 135 arch-realestate-viewer — viewerهای architectural و real estate
 - [ ] 136 webxr-vr-ar — مبانی WebXR برای VR و AR
 - [ ] 137 web-games — game loop، input و scoring برای بازی ساده
 - [ ] 138 maps-terrain — maps و terrain visualization
