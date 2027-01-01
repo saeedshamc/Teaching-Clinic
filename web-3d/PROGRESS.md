@@ -145,7 +145,7 @@
 - [x] 105 faked-physics — physics جعلی و ارزان برای VFX
 - [x] 106 webgpu-fundamentals — مبانی WebGPU و feature detection
 - [x] 107 three-webgpurenderer — WebGPURenderer در Three.js
-- [ ] 108 tsl-compute — node-based shaders و compute shaders
+- [x] 108 tsl-compute — node-based shaders و compute shaders
 - [ ] 109 feature-detection-fallback — fallback به WebGL برای WebGPU
 - [ ] 110 stable-vs-experimental — وضعیت فعلی WebGPU و TSL
 - [ ] 111 raw-webgl2 — WebGL2 خام برای درک libraries
