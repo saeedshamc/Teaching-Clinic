@@ -87,7 +87,7 @@
 - [x] 056 topology-poly-budget — بهینه‌سازی topology و polygon budgets
 - [x] 057 gltf-export-verify — export settings درست و verify در Three.js
 - [x] 058 blender-python-headless — scripting با bpy در headless برای pipeline تکرارپذیر
-- [ ] 059 product-viewer-assets — ساخت assetهای product viewer
+- [x] 059 product-viewer-assets — ساخت assetهای product viewer
 - [ ] 060 environment-scene-assets — ساخت environment scene برای HDRI/scene
 - [ ] 061 texture-painting-detail — texture painting و افزودن جزئیات
 - [ ] 062 blender-web-pipeline — pipeline کامل Blender به web، checklist و reproducible exports
