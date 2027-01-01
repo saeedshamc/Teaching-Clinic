@@ -91,7 +91,7 @@
 - [x] 060 environment-scene-assets — ساخت environment scene برای HDRI/scene
 - [x] 061 texture-painting-detail — texture painting و افزودن جزئیات
 - [x] 062 blender-web-pipeline — pipeline کامل Blender به web، checklist و reproducible exports
-- [ ] 063 glsl-fundamentals — ساختار GLSL، vertex و fragment shader
+- [x] 063 glsl-fundamentals — ساختار GLSL، vertex و fragment shader
 - [ ] 064 shader-materials — تفاوت ShaderMaterial و RawShaderMaterial
 - [ ] 065 uniforms-attributes-varyings — data flow در shaderها
 - [ ] 066 onbeforecompile-extend — extend کردن built-in materials
