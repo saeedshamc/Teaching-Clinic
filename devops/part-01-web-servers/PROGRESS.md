@@ -39,7 +39,7 @@
 - [x] 14 nginx-architecture — معماری master/worker و event loop
 - [x] 15 nginx-installation — نصب از repo رسمی و از source
 - [x] 16 nginx-config-syntax — ساختار کانفیگ: main/events/http/server/location
-- [ ] 17 nginx-server-location-matching — الگوی server/location و precedence
+- [x] 17 nginx-server-location-matching — الگوی server/location و precedence
 - [ ] 18 nginx-static-content — static content، try_files، return، rewrite
 - [ ] 19 nginx-reverse-proxy — reverse proxy، headerها، timeoutها
 - [ ] 20 nginx-proxy-advanced — buffering، WebSocket، gRPC
