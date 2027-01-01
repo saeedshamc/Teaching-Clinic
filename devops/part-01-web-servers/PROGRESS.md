@@ -36,7 +36,7 @@
 
 ### 02-nginx
 
-- [ ] 14 nginx-architecture — معماری master/worker و event loop
+- [x] 14 nginx-architecture — معماری master/worker و event loop
 - [ ] 15 nginx-installation — نصب از repo رسمی و از source
 - [ ] 16 nginx-config-syntax — ساختار کانفیگ: main/events/http/server/location
 - [ ] 17 nginx-server-location-matching — الگوی server/location و precedence
