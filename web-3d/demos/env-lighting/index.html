@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Environment Lighting — PBR</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, sans-serif; background: #0b1026; color: #e2e8f0; }
+    #scene { position: fixed; inset: 0; }
+    .panel { position: fixed; top: 1.5rem; left: 1.5rem; z-index: 2;
+      background: rgba(10,15,35,0.85); backdrop-filter: blur(10px);
+      border: 1px solid #1e293b; border-radius: 1rem; padding: 1.25rem;
+      width: 18rem; }
+    .panel h1 { font-size: 1.1rem; margin-bottom: 0.5rem; }
+    .panel p { font-size: 0.8rem; color: #64748b; margin-bottom: 0.75rem; }
+    .panel label { display: block; font-size: 0.8rem; color: #94a3b8; margin-top: 0.8rem; }
+    input[type="range"] { width: 100%; accent-color: #38bdf8; margin-top: 0.3rem; }
+    .swatches { display: flex; gap: 0.5rem; margin-top: 0.4rem; }
+    .sw { width: 1.8rem; height: 1.8rem; border-radius: 50%; cursor: pointer;
+      border: 2px solid transparent; }
+    .sw[aria-pressed="true"] { border-color: #fff; }
+    .sw:focus-visible { outline: 2px solid #38bdf8; outline-offset: 2px; }
+    .readout { margin-top: 1rem; font-size: 0.75rem; color: #64748b;
+      font-family: ui-monospace, monospace; }
+  </style>
+</head>
+<body>
+  <canvas id="scene"></canvas>
+  <div class="panel">
+    <h1>Environment Lighting</h1>
+    <p>Procedural RoomEnvironment → PMREM → IBL. No HDR file needed —
+    the "studio" is generated in code.</p>
+    <label for="env">Environment intensity <span id="env-val">1.0</span></label>
+    <input type="range" id="env" min="0" max="2.5" step="0.05" value="1">
+    <label for="rough">Roughness <span id="rough-val">0.25</span></label>
+    <input type="range" id="rough" min="0" max="1" step="0.01" value="0.25">
+    <label>Material</label>
+    <div class="swatches" role="group" aria-label="Material preset">
+      <button class="sw" data-mat="chrome"   aria-pressed="true"  style="background:linear-gradient(135deg,#e2e8f0,#64748b)" aria-label="Chrome"></button>
+      <button class="sw" data-mat="gold"     aria-pressed="false" style="background:linear-gradient(135deg,#fbbf24,#92400e)" aria-label="Gold"></button>
+      <button class="sw" data-mat="ruby"     aria-pressed="false" style="background:linear-gradient(135deg,#f87171,#7f1d1d)" aria-label="Ruby"></button>
+      <button class="sw" data-mat="emerald"  aria-pressed="false" style="background:linear-gradient(135deg,#34d399,#064e3b)" aria-label="Emerald"></button>
+      <button class="sw" data-mat="carbon"   aria-pressed="false" style="background:linear-gradient(135deg,#475569,#0f172a)" aria-label="Carbon"></button>
+    </div>
+    <div class="readout" id="readout">env map: RoomEnvironment (procedural)</div>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

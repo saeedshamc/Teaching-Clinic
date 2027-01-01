@@ -1,6 +1,6 @@
 # Demos — پروژه‌های تعاملی دورهٔ web-3d
 
-هشت دموی مستقل و واقعی که مباحث کلیدی دوره را به‌صورت تعاملی نشان می‌دهند.
+دوازده دموی مستقل و واقعی که مباحث کلیدی دوره را به‌صورت تعاملی نشان می‌دهند.
 همه با **Vite + Three.js** (از `web-3d/node_modules` ریشه) — بدون نصب جداگانه.
 
 | دمو | مباحث مرتبط | اجرا |
@@ -13,6 +13,10 @@
 | [particles-gpu](particles-gpu/) | جلسات ۳۷، ۱۰۸ — GPU particles، vertex-shader sim | `cd particles-gpu && npx vite` |
 | [audio-reactive](audio-reactive/) | جلسهٔ ۱۰۰ — Web Audio → shader uniforms | `cd audio-reactive && npx vite` |
 | [model-viewer](model-viewer/) | جلسات ۴۱–۴۲، ۵۷ — glTF export/import round-trip | `cd model-viewer && npx vite` |
+| [post-processing](post-processing/) | جلسات ۳۲–۳۴ — bloom، DoF، vignette، composer | `cd post-processing && npx vite` |
+| [instancing](instancing/) | جلسهٔ ۳۵ — InstancedMesh، ۵۰k objects در ۱ draw call | `cd instancing && npx vite` |
+| [env-lighting](env-lighting/) | جلسات ۳۰–۳۱ — RoomEnvironment، PMREM، IBL، PBR | `cd env-lighting && npx vite` |
+| [morph-animation](morph-animation/) | جلسات ۹۱–۹۲ — morph targets، AnimationMixer، bone rig | `cd morph-animation && npx vite` |
 
 ## Build همه
 

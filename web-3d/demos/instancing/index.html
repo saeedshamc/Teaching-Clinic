@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Instancing — 50k Cubes</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, sans-serif; background: #050816; color: #e2e8f0; }
+    #scene { position: fixed; inset: 0; }
+    .panel { position: fixed; top: 1.5rem; left: 1.5rem; z-index: 2;
+      background: rgba(10,15,35,0.85); backdrop-filter: blur(10px);
+      border: 1px solid #1e293b; border-radius: 1rem; padding: 1.25rem;
+      width: 17rem; }
+    .panel h1 { font-size: 1.1rem; margin-bottom: 0.5rem; }
+    .panel p { font-size: 0.8rem; color: #64748b; margin-bottom: 0.75rem; }
+    .panel label { display: block; font-size: 0.8rem; color: #94a3b8; margin-top: 0.8rem; }
+    input[type="range"] { width: 100%; accent-color: #38bdf8; margin-top: 0.3rem; }
+    .readout { margin-top: 1rem; font-size: 0.75rem; color: #64748b;
+      font-family: ui-monospace, monospace; }
+  </style>
+</head>
+<body>
+  <canvas id="scene"></canvas>
+  <div class="panel">
+    <h1>InstancedMesh</h1>
+    <p>50,000 cubes in ONE draw call. Drag the count slider to feel the
+    difference instancing makes.</p>
+    <label for="count">Instances <span id="count-val">50000</span></label>
+    <input type="range" id="count" min="1000" max="50000" step="1000" value="50000">
+    <label for="speed">Wave speed</label>
+    <input type="range" id="speed" min="0" max="3" step="0.1" value="1">
+    <div class="readout" id="readout">draw calls: 1</div>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
