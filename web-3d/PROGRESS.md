@@ -107,7 +107,7 @@
 - [x] 073 gpgpu-particles — particleهای GPGPU با data textures
 - [x] 074 shader-debugging — تکنیک‌های debugging برای shaderها
 - [x] 075 tsl-wgsl-intro — node-based shaders (TSL) و مقدمه‌ای بر WGSL
-- [ ] 076 shader-gallery-project — مجموعه‌ای از افکت‌های shader در یک gallery
+- [x] 076 shader-gallery-project — مجموعه‌ای از افکت‌های shader در یک gallery
 - [ ] 077 r3f-fundamentals — Canvas، declarative scene و render loop
 - [ ] 078 drei-helpers — ecosystem کامل drei: controls، loaders، helpers
 - [ ] 079 r3f-hooks — useFrame، useThree، useLoader و lifecycle
