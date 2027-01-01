@@ -124,7 +124,7 @@
 - [x] 087 reusable-3d-components — الگوهای ساخت component library برای ۳بعدی
 - [x] 088 r3f-events-interaction — pointer events و interaction در R3F
 - [x] 089 r3f-custom-shaders — ShaderMaterial و onBeforeCompile در React
-- [ ] 090 r3f-testing — تست unit و integration برای کامپوننت‌های ۳بعدی
+- [x] 090 r3f-testing — تست unit و integration برای کامپوننت‌های ۳بعدی
 - [ ] 091 animation-mixer — AnimationMixer، skeletal animation و blending
 - [ ] 092 morph-targets — morph targets و facial animation
 - [ ] 093 gsap-timelines — GSAP integration برای animationهای complex
