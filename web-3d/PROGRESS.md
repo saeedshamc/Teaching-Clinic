@@ -103,7 +103,7 @@
 
 - [x] 070 fresnel-dissolve-reveal — fresnel، dissolve و reveal effects
 - [x] 071 procedural-textures — تولید textureهای procedural در shader
-- [ ] 072 custom-postprocessing — post-processing shaderهای سفارشی
+- [x] 072 custom-postprocessing — post-processing shaderهای سفارشی
 - [ ] 073 gpgpu-particles — particleهای GPGPU با data textures
 - [ ] 074 shader-debugging — تکنیک‌های debugging برای shaderها
 - [ ] 075 tsl-wgsl-intro — node-based shaders (TSL) و مقدمه‌ای بر WGSL
