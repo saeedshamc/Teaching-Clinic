@@ -1,0 +1,19 @@
+# Install nginx from the official nginx.org repository (Debian).
+FROM debian:bookworm-slim
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+      curl gnupg2 ca-certificates lsb-release \
+    && curl -fsSL https://nginx.org/keys/nginx_signing.key \
+      | gpg --dearmor -o /usr/share/keyrings/nginx-archive-keyring.gpg \
+    && echo "deb [signed-by=/usr/share/keyrings/nginx-archive-keyring.gpg] \
+https://nginx.org/packages/debian $(lsb_release -cs) nginx" \
+      > /etc/apt/sources.list.d/nginx.list \
+    && apt-get update && apt-get install -y nginx \
+    && rm -rf /var/lib/apt/lists/*
+
+# Minimal config for verification
+RUN printf 'events { worker_connections 256; }\nhttp {\n  server {\n    listen 8080;\n    location / { return 200 "repo-nginx\\n"; }\n  }\n}\n' \
+      > /etc/nginx/nginx.conf
+
+EXPOSE 8080
+CMD ["nginx", "-g", "daemon off;"]
