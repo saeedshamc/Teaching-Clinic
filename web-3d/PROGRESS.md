@@ -186,7 +186,7 @@
 - [x] 140 3d-ecommerce — ۳بعدی در e-commerce: product pages و AR try-on
 - [x] 141 educational-scientific-viz — visualization آموزشی و علمی
 - [x] 142 applied-domains-review — مرور و جمع‌بندی applied domains
-- [ ] 143 production-builds — Vite و Next.js production builds برای ۳بعدی
+- [x] 143 production-builds — Vite و Next.js production builds برای ۳بعدی
 - [ ] 144 cdn-caching-compression — CDN strategy، cache headers و compression برای assets
 - [ ] 145 cicd-monitoring — pipeline خودکار و monitoring در production
 - [ ] 146 capstone-scroll-landing — landing page اسکرول‌محور immersive با همهٔ مفاهیم
