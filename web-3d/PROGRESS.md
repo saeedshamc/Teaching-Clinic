@@ -144,7 +144,7 @@
 - [x] 104 constraints-joints — constraints و joints برای physical interactions
 - [x] 105 faked-physics — physics جعلی و ارزان برای VFX
 - [x] 106 webgpu-fundamentals — مبانی WebGPU و feature detection
-- [ ] 107 three-webgpurenderer — WebGPURenderer در Three.js
+- [x] 107 three-webgpurenderer — WebGPURenderer در Three.js
 - [ ] 108 tsl-compute — node-based shaders و compute shaders
 - [ ] 109 feature-detection-fallback — fallback به WebGL برای WebGPU
 - [ ] 110 stable-vs-experimental — وضعیت فعلی WebGPU و TSL
