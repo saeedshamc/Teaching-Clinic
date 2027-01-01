@@ -90,7 +90,7 @@
 - [x] 059 product-viewer-assets — ساخت assetهای product viewer
 - [x] 060 environment-scene-assets — ساخت environment scene برای HDRI/scene
 - [x] 061 texture-painting-detail — texture painting و افزودن جزئیات
-- [ ] 062 blender-web-pipeline — pipeline کامل Blender به web، checklist و reproducible exports
+- [x] 062 blender-web-pipeline — pipeline کامل Blender به web، checklist و reproducible exports
 - [ ] 063 glsl-fundamentals — ساختار GLSL، vertex و fragment shader
 - [ ] 064 shader-materials — تفاوت ShaderMaterial و RawShaderMaterial
 - [ ] 065 uniforms-attributes-varyings — data flow در shaderها
