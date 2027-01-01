@@ -27,7 +27,7 @@
 - [x] 5 http2-http3-quic — HTTP/2 multiplexing و HTTP/3 روی QUIC
 - [x] 6 tcp-ports-sockets-keepalive — TCP handshake، portها، socketها، keep-alive
 - [x] 7 tls-pki-certificates — سرتیفیکیت، chain، SAN، SNI، OCSP، HSTS، Let's Encrypt/ACME
-- [ ] 8 dns-for-web-hosting — A/AAAA/CNAME، TTL، propagation برای وب‌سایت
+- [x] 8 dns-for-web-hosting — A/AAAA/CNAME، TTL، propagation برای وب‌سایت
 - [ ] 9 proxy-types-cdn — forward/reverse proxy، load balancer، CDN
 - [ ] 10 concurrency-models — prefork، threaded، event-driven، worker pool
 - [ ] 11 static-vs-dynamic-serving — CGI، FastCGI، WSGI/ASGI، servlet
