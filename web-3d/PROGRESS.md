@@ -162,7 +162,7 @@
 - [x] 119 hybrid-html-3d — layoutهای hybrid، camera UX و scroll integration
 - [x] 120 loading-mobile-visual-system — loading UX، mobile-first و visual system منسجم
 - [x] 121 performance-budget — تنظیم و enforce کردن performance budget
-- [ ] 122 draw-calls-instancing — draw call optimization، instancing و batching
+- [x] 122 draw-calls-instancing — draw call optimization، instancing و batching
 - [ ] 123 culling-lod — frustum/occlusion culling و LOD
 - [ ] 124 geometry-texture-memory — مدیریت memory برای geometry و texture
 - [ ] 125 compression-runtime — Draco/KTX2 decoding و runtime performance
