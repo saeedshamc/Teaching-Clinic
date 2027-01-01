@@ -159,7 +159,7 @@
 - [x] 116 art-direction-composition — art direction، composition و visual hierarchy
 - [x] 117 lighting-mood-color — طراحی نور، mood و color grading
 - [x] 118 typography-and-3d — typography در ۳بعدی و HTML overlay
-- [ ] 119 hybrid-html-3d — layoutهای hybrid، camera UX و scroll integration
+- [x] 119 hybrid-html-3d — layoutهای hybrid، camera UX و scroll integration
 - [ ] 120 loading-mobile-visual-system — loading UX، mobile-first و visual system منسجم
 - [ ] 121 performance-budget — تنظیم و enforce کردن performance budget
 - [ ] 122 draw-calls-instancing — draw call optimization، instancing و batching
