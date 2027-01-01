@@ -85,7 +85,7 @@
 ### فاز 5 — Blender II + Shaders I
 
 - [x] 056 topology-poly-budget — بهینه‌سازی topology و polygon budgets
-- [ ] 057 gltf-export-verify — export settings درست و verify در Three.js
+- [x] 057 gltf-export-verify — export settings درست و verify در Three.js
 - [ ] 058 blender-python-headless — scripting با bpy در headless برای pipeline تکرارپذیر
 - [ ] 059 product-viewer-assets — ساخت assetهای product viewer
 - [ ] 060 environment-scene-assets — ساخت environment scene برای HDRI/scene
