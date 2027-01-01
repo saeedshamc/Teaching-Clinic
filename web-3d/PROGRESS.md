@@ -156,7 +156,7 @@
 
 ### فاز 9 — Design/UX + Performance + SEO/A11y
 
-- [ ] 116 art-direction-composition — art direction، composition و visual hierarchy
+- [x] 116 art-direction-composition — art direction، composition و visual hierarchy
 - [ ] 117 lighting-mood-color — طراحی نور، mood و color grading
 - [ ] 118 typography-and-3d — typography در ۳بعدی و HTML overlay
 - [ ] 119 hybrid-html-3d — layoutهای hybrid، camera UX و scroll integration
