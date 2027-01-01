@@ -102,7 +102,7 @@
 ### فاز 6 — Shaders II + React Three Fiber I
 
 - [x] 070 fresnel-dissolve-reveal — fresnel، dissolve و reveal effects
-- [ ] 071 procedural-textures — تولید textureهای procedural در shader
+- [x] 071 procedural-textures — تولید textureهای procedural در shader
 - [ ] 072 custom-postprocessing — post-processing shaderهای سفارشی
 - [ ] 073 gpgpu-particles — particleهای GPGPU با data textures
 - [ ] 074 shader-debugging — تکنیک‌های debugging برای shaderها
