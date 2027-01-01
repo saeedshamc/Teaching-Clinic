@@ -13,6 +13,10 @@ This is the capstone flagship project from the `web-3d` course (session 150, exe
 - **Accessibility** — skip link, focus-visible styles, `prefers-reduced-motion` media query, keyboard-navigable links, `aria-label` on the canvas region
 - **Performance budget** — `vercel.json` immutable caching for static assets, DPR capped at 1.75, fog + low-poly geometry
 - **Static routes** — home, work, about, blog index + posts, contact — all statically generated
+- **SEO extras** — `sitemap.xml`, `robots.txt`, generated `opengraph-image`/`twitter-image` (1200×630 PNG via `next/og`)
+- **Error states** — `not-found.tsx` (404), `error.tsx` (error boundary with retry), `loading.tsx`
+- **CI** — `.github/workflows/flagship-site.yml` runs `npm ci`, `npm audit --audit-level=high` and `npm run build` on every change
+- **Clean audit** — `postcss` pinned via `overrides` to a patched version (`npm audit` → 0 vulnerabilities)
 
 ## Run
 
@@ -34,6 +38,14 @@ components/
 lib/
   config.ts           # site config, projects, posts, JSON-LD
   types.ts            # shared types
+app/
+  sitemap.ts          # XML sitemap for all routes
+  robots.ts           # robots.txt
+  opengraph-image.tsx # dynamic OG image (next/og)
+  twitter-image.tsx   # Twitter card image
+  not-found.tsx       # 404 page
+  error.tsx           # error boundary
+  loading.tsx         # route loading state
 vercel.json           # CDN cache headers for hashed/static assets
 ```
 

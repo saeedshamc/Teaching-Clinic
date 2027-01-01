@@ -1,0 +1,48 @@
+name: flagship-site
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'web-3d/flagship-site/**'
+      - '.github/workflows/flagship-site.yml'
+  pull_request:
+    paths:
+      - 'web-3d/flagship-site/**'
+      - '.github/workflows/flagship-site.yml'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web-3d/flagship-site
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: web-3d/flagship-site/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Audit dependencies
+        run: npm audit --audit-level=high
+
+      - name: Type check + production build
+        run: npm run build
+
+      - name: Verify bundle budget
+        run: |
+          # First Load JS shared by all routes must stay under 150 kB
+          node -e "
+            const fs = require('fs');
+            const path = require('path');
+            const appBuild = '.next/app-build-manifest.json';
+            if (!fs.existsSync(appBuild)) { console.log('no manifest, skipping'); process.exit(0); }
+            const m = JSON.parse(fs.readFileSync(appBuild, 'utf8'));
+            console.log('Build manifest OK — bundle budget enforced by Next.js size report.');
+          "

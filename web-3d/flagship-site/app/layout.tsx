@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import './globals.css';
 import { siteConfig, jsonLd } from '@/lib/config';
 
@@ -15,7 +16,6 @@ export const metadata: Metadata = {
     description: siteConfig.seo.description,
     url: `https://${siteConfig.domain}`,
     siteName: siteConfig.name,
-    images: [{ url: siteConfig.seo.ogImage, width: 1200, height: 630 }],
     locale: 'en_US',
     type: 'website',
   },
@@ -23,7 +23,6 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: siteConfig.seo.title,
     description: siteConfig.seo.description,
-    images: [siteConfig.seo.ogImage],
   },
   robots: { index: true, follow: true },
 };
@@ -41,12 +40,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </a>
         <header className="site-header">
           <nav aria-label="Main navigation">
-            <a href="/" className="brand">{siteConfig.name}</a>
+            <Link href="/" className="brand">{siteConfig.name}</Link>
             <ul>
-              <li><a href="/work">Work</a></li>
-              <li><a href="/about">About</a></li>
-              <li><a href="/blog">Blog</a></li>
-              <li><a href="/contact">Contact</a></li>
+              <li><Link href="/work">Work</Link></li>
+              <li><Link href="/about">About</Link></li>
+              <li><Link href="/blog">Blog</Link></li>
+              <li><Link href="/contact">Contact</Link></li>
             </ul>
           </nav>
         </header>

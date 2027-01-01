@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import { posts } from '@/lib/config';
 
 export const metadata: Metadata = {
@@ -17,7 +18,7 @@ export default function BlogPage() {
         {posts.map((post) => (
           <li key={post.slug}>
             <time dateTime={post.date}>{post.date}</time>
-            <h3><a href={`/blog/${post.slug}`}>{post.title}</a></h3>
+            <h3><Link href={`/blog/${post.slug}`}>{post.title}</Link></h3>
             <p>{post.excerpt}</p>
           </li>
         ))}

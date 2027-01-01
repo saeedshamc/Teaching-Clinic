@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import Scene3D from '@/components/Scene3D';
 import { siteConfig, projects, posts } from '@/lib/config';
 
@@ -14,8 +15,8 @@ export default function HomePage() {
             open web.
           </p>
           <div className="cta-row">
-            <a className="btn btn-primary" href="/work">See our work</a>
-            <a className="btn btn-ghost" href="/contact">Start a project</a>
+            <Link className="btn btn-primary" href="/work">See our work</Link>
+            <Link className="btn btn-ghost" href="/contact">Start a project</Link>
           </div>
         </div>
       </section>
@@ -47,7 +48,7 @@ export default function HomePage() {
           {posts.map((post) => (
             <li key={post.slug}>
               <time dateTime={post.date}>{post.date}</time>
-              <h3><a href={`/blog/${post.slug}`}>{post.title}</a></h3>
+              <h3><Link href={`/blog/${post.slug}`}>{post.title}</Link></h3>
               <p>{post.excerpt}</p>
             </li>
           ))}
