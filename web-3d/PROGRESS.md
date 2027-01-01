@@ -148,7 +148,7 @@
 - [x] 108 tsl-compute — node-based shaders و compute shaders
 - [x] 109 feature-detection-fallback — fallback به WebGL برای WebGPU
 - [x] 110 stable-vs-experimental — وضعیت فعلی WebGPU و TSL
-- [ ] 111 raw-webgl2 — WebGL2 خام برای درک libraries
+- [x] 111 raw-webgl2 — WebGL2 خام برای درک libraries
 - [ ] 112 three-legacy-migration — APIهای حذف‌شده و migration guide
 - [ ] 113 babylon-playcanvas — بررسی Babylon.js و PlayCanvas با مثال کوچک
 - [ ] 114 aframe-model-viewer — A-Frame و model-viewer برای embed ساده
