@@ -184,7 +184,7 @@
 - [x] 138 maps-terrain — maps و terrain visualization
 - [x] 139 generative-audio-art — generative art و audio-reactive visuals
 - [x] 140 3d-ecommerce — ۳بعدی در e-commerce: product pages و AR try-on
-- [ ] 141 educational-scientific-viz — visualization آموزشی و علمی
+- [x] 141 educational-scientific-viz — visualization آموزشی و علمی
 - [ ] 142 applied-domains-review — مرور و جمع‌بندی applied domains
 - [ ] 143 production-builds — Vite و Next.js production builds برای ۳بعدی
 - [ ] 144 cdn-caching-compression — CDN strategy، cache headers و compression برای assets
