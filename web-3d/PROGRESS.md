@@ -175,7 +175,7 @@
 
 ### فاز 10 — Applied Domains + Deployment + Capstone
 
-- [ ] 132 product-configurator — configurator با variants و materials
+- [x] 132 product-configurator — configurator با variants و materials
 - [ ] 133 3d-portfolio-landing — portfolio و landing pageهای ۳بعدی
 - [ ] 134 3d-data-viz — globes، charts و graphs در ۳بعدی
 - [ ] 135 arch-realestate-viewer — viewerهای architectural و real estate
