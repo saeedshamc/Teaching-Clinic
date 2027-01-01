@@ -19,7 +19,7 @@
 
 - [x] 1 lab-safety-and-tools — لاب‌ها چگونه‌اند، Docker/WSL2، قوانین امنیتی
 - [x] 2 lab-environments — محیط Linux/Windows، ابزارها (curl/openssl/mkcert/jq/wrk/k6/testssl)، DNS محلی
-- [ ] 3 git-workflow-conventions — git config، repo، .gitignore، قراردادهای cert و lab
+- [x] 3 git-workflow-conventions — git config، repo، .gitignore، قراردادهای cert و lab
 
 ### 01-web-server-fundamentals
 
