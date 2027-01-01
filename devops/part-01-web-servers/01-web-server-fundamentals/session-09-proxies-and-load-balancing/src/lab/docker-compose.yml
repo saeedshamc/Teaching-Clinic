@@ -1,0 +1,19 @@
+services:
+  backend-a:
+    image: nginx:alpine
+    volumes:
+      - ./backend-a.conf:/etc/nginx/conf.d/default.conf:ro
+  backend-b:
+    image: nginx:alpine
+    volumes:
+      - ./backend-b.conf:/etc/nginx/conf.d/default.conf:ro
+  front:
+    image: nginx:alpine
+    # One worker → deterministic round-robin for the test (default 'auto'
+    # spawns one worker per host CPU and each worker has its own counter).
+    volumes:
+      - ./nginx-main.conf:/etc/nginx/nginx.conf:ro
+      - ./front.conf:/etc/nginx/conf.d/default.conf:ro
+    ports:
+      - "127.0.0.1:18090:8080"
+    depends_on: [backend-a, backend-b]
