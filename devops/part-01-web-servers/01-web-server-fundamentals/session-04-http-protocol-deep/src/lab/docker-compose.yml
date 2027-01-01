@@ -1,0 +1,5 @@
+services:
+  httpbin:
+    image: mccutchen/go-httpbin:latest
+    ports:
+      - "127.0.0.1:18090:8080"
