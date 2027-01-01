@@ -182,7 +182,7 @@
 - [x] 136 webxr-vr-ar — مبانی WebXR برای VR و AR
 - [x] 137 web-games — game loop، input و scoring برای بازی ساده
 - [x] 138 maps-terrain — maps و terrain visualization
-- [ ] 139 generative-audio-art — generative art و audio-reactive visuals
+- [x] 139 generative-audio-art — generative art و audio-reactive visuals
 - [ ] 140 3d-ecommerce — ۳بعدی در e-commerce: product pages و AR try-on
 - [ ] 141 educational-scientific-viz — visualization آموزشی و علمی
 - [ ] 142 applied-domains-review — مرور و جمع‌بندی applied domains
