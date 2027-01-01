@@ -7,7 +7,7 @@
 - [x] فاز 3 — Three.js Intermediate (29-40)
 - [x] فاز 4 — glTF Pipeline + Blender I (41-55)
 - [x] فاز 5 — Blender II + Shaders I (56-69)
-- [x] فاز 6 — Shaders II + React Three Fiber I (70-84)
+- [ ] فاز 6 — Shaders II + React Three Fiber I (70-84)
 - [ ] فاز 7 — R3F II + Animation & Interaction (85-100)
 - [ ] فاز 8 — Physics + WebGPU + Legacy/Alternatives (101-115)
 - [ ] فاز 9 — Design/UX + Performance + SEO/A11y (116-131)
