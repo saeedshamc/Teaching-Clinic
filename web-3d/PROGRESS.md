@@ -140,7 +140,7 @@
 
 - [x] 101 physics-intro — مقدمه‌ای بر rigid body physics
 - [x] 102 colliders-events — colliderها و collision events
-- [ ] 103 character-controllers — character controller برای third-person
+- [x] 103 character-controllers — character controller برای third-person
 - [ ] 104 constraints-joints — constraints و joints برای physical interactions
 - [ ] 105 faked-physics — physics جعلی و ارزان برای VFX
 - [ ] 106 webgpu-fundamentals — مبانی WebGPU و feature detection
