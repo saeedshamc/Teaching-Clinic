@@ -120,7 +120,7 @@
 ### فاز 7 — R3F II + Animation & Interaction
 
 - [x] 085 r3f-physics-rapier — @react-three/rapier برای physics در React
-- [ ] 086 r3f-in-nextjs — integrate کردن R3F در Next.js، SSR pitfalls
+- [x] 086 r3f-in-nextjs — integrate کردن R3F در Next.js، SSR pitfalls
 - [ ] 087 reusable-3d-components — الگوهای ساخت component library برای ۳بعدی
 - [ ] 088 r3f-events-interaction — pointer events و interaction در R3F
 - [ ] 089 r3f-custom-shaders — ShaderMaterial و onBeforeCompile در React
