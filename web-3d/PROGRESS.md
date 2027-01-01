@@ -181,7 +181,7 @@
 - [x] 135 arch-realestate-viewer — viewerهای architectural و real estate
 - [x] 136 webxr-vr-ar — مبانی WebXR برای VR و AR
 - [x] 137 web-games — game loop، input و scoring برای بازی ساده
-- [ ] 138 maps-terrain — maps و terrain visualization
+- [x] 138 maps-terrain — maps و terrain visualization
 - [ ] 139 generative-audio-art — generative art و audio-reactive visuals
 - [ ] 140 3d-ecommerce — ۳بعدی در e-commerce: product pages و AR try-on
 - [ ] 141 educational-scientific-viz — visualization آموزشی و علمی
