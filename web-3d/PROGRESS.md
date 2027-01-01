@@ -171,7 +171,7 @@
 - [x] 128 leaks-lazy-on-demand — memory leak hunting، lazy loading و CWV impact
 - [x] 129 seo-for-3d-sites — SEO برای سایت‌های canvas: HTML content، metadata، structured data
 - [x] 130 accessibility-3d — reduced motion، keyboard alternatives و text alternatives
-- [ ] 131 compatibility-fallbacks — feature detection، graceful degradation و no-WebGL fallbacks
+- [x] 131 compatibility-fallbacks — feature detection، graceful degradation و no-WebGL fallbacks
 
 ### فاز 10 — Applied Domains + Deployment + Capstone
 
