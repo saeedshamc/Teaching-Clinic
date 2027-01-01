@@ -131,7 +131,7 @@
 - [x] 094 scroll-driven-3d — scroll-triggered ۳بعدی storytelling
 - [x] 095 camera-path-animation — camera moves و path animation
 - [x] 096 springs-physics-motion — spring animations و motion physics
-- [ ] 097 pointer-touch-interaction — pointer/touch controls و responsive interaction
+- [x] 097 pointer-touch-interaction — pointer/touch controls و responsive interaction
 - [ ] 098 gestures-drag — drag controls، gestures و OrbitControls advanced
 - [ ] 099 page-transitions — transition بین sceneها و route changes
 - [ ] 100 audio-reactive-motion — audio-reactive visuals و motion design principles
