@@ -40,7 +40,7 @@
 - [x] 15 nginx-installation — نصب از repo رسمی و از source
 - [x] 16 nginx-config-syntax — ساختار کانفیگ: main/events/http/server/location
 - [x] 17 nginx-server-location-matching — الگوی server/location و precedence
-- [ ] 18 nginx-static-content — static content، try_files، return، rewrite
+- [x] 18 nginx-static-content — static content، try_files، return، rewrite
 - [ ] 19 nginx-reverse-proxy — reverse proxy، headerها، timeoutها
 - [ ] 20 nginx-proxy-advanced — buffering، WebSocket، gRPC
 - [ ] 21 nginx-upstreams-lb — upstream، الگوریتم‌های LB، passive health check، keepalive
