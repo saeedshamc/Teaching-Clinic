@@ -11,7 +11,7 @@
 - [x] فاز 7 — R3F II + Animation & Interaction (85-100)
 - [x] فاز 8 — Physics + WebGPU + Legacy/Alternatives (101-115)
 - [x] فاز 9 — Design/UX + Performance + SEO/A11y (116-131)
-- [ ] فاز 10 — Applied Domains + Deployment + Capstone (132-150)
+- [x] فاز 10 — Applied Domains + Deployment + Capstone (132-150)
 
 ## جلسات
 
@@ -193,4 +193,4 @@
 - [x] 147 capstone-product-configurator — configurator با glTF variants و real-time customization
 - [x] 148 capstone-data-viz-dashboard — dashboard داده با globe/chart/graph
 - [x] 149 capstone-webxr-game — تجربهٔ WebXR یا game-like تعاملی
-- [ ] 150 capstone-flagship-site — سایت flagship کامل: Next.js + R3F + performance budget + SEO + a11y + CI
+- [x] 150 capstone-flagship-site — سایت flagship کامل: Next.js + R3F + performance budget + SEO + a11y + CI
