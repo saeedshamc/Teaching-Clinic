@@ -11,6 +11,8 @@
 
 این آخرین جلسهٔ دوره ۱۵۰ جلسه‌ای web-3d است.
 
+> **پیاده‌سازی واقعی:** پروژهٔ کامل flagship در `web-3d/flagship-site/` ساخته شده — Next.js 15 + R3F با SEO، a11y، fallbackها، CI و caching.
+
 ## اجرا
 
 ```bash
