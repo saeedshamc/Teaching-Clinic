@@ -154,14 +154,14 @@
 - [x] 114 aframe-model-viewer — A-Frame و model-viewer برای embed ساده
 - [x] 115 spline-nocode — ابزارهای no-code مثل Spline و چه زمانی انتخابشان کنیم
 
-### فاز 9 — Design/UX + Performance + SEO/A11y (در حال انجام)
+### فاز 9 — Design/UX + Performance + SEO/A11y
 
 - [x] 116 art-direction-composition — art direction، composition و visual hierarchy
 - [x] 117 lighting-mood-color — طراحی نور، mood و color grading
 - [x] 118 typography-and-3d — typography در ۳بعدی و HTML overlay
 - [x] 119 hybrid-html-3d — layoutهای hybrid، camera UX و scroll integration
 - [x] 120 loading-mobile-visual-system — loading UX، mobile-first و visual system منسجم
-- [ ] 121 performance-budget — تنظیم و enforce کردن performance budget
+- [x] 121 performance-budget — تنظیم و enforce کردن performance budget
 - [ ] 122 draw-calls-instancing — draw call optimization، instancing و batching
 - [ ] 123 culling-lod — frustum/occlusion culling و LOD
 - [ ] 124 geometry-texture-memory — مدیریت memory برای geometry و texture
