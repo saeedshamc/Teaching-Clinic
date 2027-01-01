@@ -164,7 +164,7 @@
 - [x] 121 performance-budget — تنظیم و enforce کردن performance budget
 - [x] 122 draw-calls-instancing — draw call optimization، instancing و batching
 - [x] 123 culling-lod — frustum/occlusion culling و LOD
-- [ ] 124 geometry-texture-memory — مدیریت memory برای geometry و texture
+- [x] 124 geometry-texture-memory — مدیریت memory برای geometry و texture
 - [ ] 125 compression-runtime — Draco/KTX2 decoding و runtime performance
 - [ ] 126 gpu-profiling — Spector.js، browser tools و renderer.info
 - [ ] 127 adaptive-quality — adaptive quality، dynamic resolution و mobile strategy
