@@ -115,7 +115,7 @@
 - [x] 081 leva-controls — Leva برای tweakable parameters
 - [x] 082 r3f-postprocessing — postprocessing در React Three Fiber
 - [x] 083 suspense-loading — Suspense boundaries، useProgress و loading UX
-- [ ] 084 r3f-performance-patterns — جلوگیری از re-render، refs و instancing در React
+- [x] 084 r3f-performance-patterns — جلوگیری از re-render، refs و instancing در React
 
 ### فاز 7 — R3F II + Animation & Interaction
 
