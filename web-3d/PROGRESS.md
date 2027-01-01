@@ -93,7 +93,7 @@
 - [x] 062 blender-web-pipeline — pipeline کامل Blender به web، checklist و reproducible exports
 - [x] 063 glsl-fundamentals — ساختار GLSL، vertex و fragment shader
 - [x] 064 shader-materials — تفاوت ShaderMaterial و RawShaderMaterial
-- [ ] 065 uniforms-attributes-varyings — data flow در shaderها
+- [x] 065 uniforms-attributes-varyings — data flow در shaderها
 - [ ] 066 onbeforecompile-extend — extend کردن built-in materials
 - [ ] 067 noise-functions — value noise، simplex و fbm
 - [ ] 068 sdf-gradients — signed distance functions و gradients
