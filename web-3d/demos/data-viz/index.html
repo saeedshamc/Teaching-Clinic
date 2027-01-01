@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pulse — 3D Data Dashboard</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, sans-serif; background: #050816; color: #e2e8f0; }
+    header { padding: 1.25rem 2rem; border-bottom: 1px solid #1e293b;
+      display: flex; align-items: center; justify-content: space-between; }
+    h1 { font-size: 1.3rem; }
+    .tabs { display: flex; gap: 0.5rem; }
+    .tabs button { padding: 0.5rem 1rem; border-radius: 999px; cursor: pointer;
+      border: 1px solid #334155; background: transparent; color: #94a3b8;
+      font-size: 0.9rem; }
+    .tabs button[aria-selected="true"] { background: #38bdf8; color: #04121f;
+      border-color: #38bdf8; font-weight: 700; }
+    .tabs button:focus-visible { outline: 2px solid #38bdf8; outline-offset: 2px; }
+    #scene { display: block; width: 100vw; height: calc(100vh - 120px); }
+    footer { padding: 1rem 2rem; border-top: 1px solid #1e293b;
+      color: #64748b; font-size: 0.85rem; display: flex; gap: 2rem; flex-wrap: wrap; }
+    .kpi b { color: #38bdf8; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Pulse Dashboard</h1>
+    <div class="tabs" role="tablist" aria-label="Dataset">
+      <button role="tab" data-ds="revenue" aria-selected="true">Revenue</button>
+      <button role="tab" data-ds="users" aria-selected="false">Users</button>
+      <button role="tab" data-ds="sessions" aria-selected="false">Sessions</button>
+    </div>
+  </header>
+  <canvas id="scene"></canvas>
+  <footer>
+    <span class="kpi">Total: <b id="total">—</b></span>
+    <span class="kpi">Peak: <b id="peak">—</b></span>
+    <span class="kpi">Avg: <b id="avg">—</b></span>
+    <span>Drag to orbit · scroll to zoom</span>
+  </footer>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

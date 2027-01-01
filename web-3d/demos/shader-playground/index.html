@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shader Playground</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, sans-serif; background: #000; color: #e2e8f0; }
+    #scene { position: fixed; inset: 0; }
+    #scene canvas { display: block; }
+    .panel { position: fixed; top: 1.5rem; left: 1.5rem; z-index: 2;
+      background: rgba(10,15,35,0.8); backdrop-filter: blur(10px);
+      border: 1px solid #1e293b; border-radius: 1rem; padding: 1.25rem;
+      max-width: 15rem; }
+    .panel h1 { font-size: 1.1rem; margin-bottom: 0.75rem; }
+    .panel label { display: block; font-size: 0.8rem; color: #94a3b8;
+      margin: 0.9rem 0 0.35rem; }
+    .palettes { display: flex; gap: 0.5rem; }
+    .pal { width: 2rem; height: 2rem; border-radius: 50%; cursor: pointer;
+      border: 2px solid transparent; }
+    .pal[aria-pressed="true"] { border-color: #fff; }
+    .pal:focus-visible { outline: 2px solid #38bdf8; outline-offset: 2px; }
+    input[type="range"] { width: 100%; accent-color: #38bdf8; }
+    .readout { margin-top: 1rem; font-size: 0.75rem; color: #64748b;
+      font-family: ui-monospace, monospace; }
+    @media (prefers-reduced-motion: reduce) {
+      .panel input, .panel .pal { /* controls still work; shader time is paused by JS */ }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="scene"></canvas>
+  <div class="panel">
+    <h1>Shader Playground</h1>
+    <div class="palettes" role="group" aria-label="Color palette">
+      <button class="pal" data-pal="0" aria-pressed="true"  style="background:linear-gradient(135deg,#38bdf8,#818cf8)" aria-label="Aurora"></button>
+      <button class="pal" data-pal="1" aria-pressed="false" style="background:linear-gradient(135deg,#f472b6,#fbbf24)" aria-label="Sunset"></button>
+      <button class="pal" data-pal="2" aria-pressed="false" style="background:linear-gradient(135deg,#34d399,#22d3ee)" aria-label="Lagoon"></button>
+      <button class="pal" data-pal="3" aria-pressed="false" style="background:linear-gradient(135deg,#f87171,#a78bfa)" aria-label="Ember"></button>
+    </div>
+    <label for="speed">Speed <span id="speed-val">1.0</span></label>
+    <input type="range" id="speed" min="0" max="3" step="0.1" value="1">
+    <label for="scale">Scale <span id="scale-val">3.0</span></label>
+    <input type="range" id="scale" min="1" max="8" step="0.1" value="3">
+    <div class="readout" id="readout">frag calls: 0</div>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

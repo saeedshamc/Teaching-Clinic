@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scroll Landing — 3D</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    body { font-family: system-ui, sans-serif; background: #050816; color: #e2e8f0; }
+    #scene { position: fixed; inset: 0; z-index: 0; }
+    .content { position: relative; z-index: 1; pointer-events: none; }
+    .content a, .content button { pointer-events: auto; }
+    section { min-height: 100vh; display: flex; flex-direction: column;
+      justify-content: center; padding: 0 8vw; }
+    section:nth-child(even) { align-items: flex-end; text-align: right; }
+    h1 { font-size: clamp(2.5rem, 7vw, 5rem); line-height: 1.05;
+      background: linear-gradient(120deg,#e0f2fe,#38bdf8,#818cf8);
+      -webkit-background-clip: text; background-clip: text; color: transparent; }
+    h2 { font-size: clamp(2rem, 5vw, 3.5rem); margin-bottom: 1rem; }
+    p { color: #94a3b8; font-size: 1.15rem; max-width: 34rem; }
+    .cta { display: inline-block; margin-top: 2rem; padding: 0.9rem 2rem;
+      border-radius: 999px; background: #38bdf8; color: #04121f;
+      font-weight: 700; text-decoration: none; }
+    #progress { position: fixed; top: 0; left: 0; height: 3px; width: 0%;
+      background: linear-gradient(90deg,#38bdf8,#818cf8); z-index: 2; }
+  </style>
+</head>
+<body>
+  <div id="progress"></div>
+  <canvas id="scene"></canvas>
+  <div class="content">
+    <section>
+      <h1>Aurora</h1>
+      <p>Scroll to travel through a procedural tunnel of light. Every frame is
+      driven by your scroll position — no timeline, no video.</p>
+      <a class="cta" href="#chapter-1">Begin ↓</a>
+    </section>
+    <section id="chapter-1">
+      <h2>Chapter I — Departure</h2>
+      <p>The camera accelerates as you scroll. Rings, particles and fog all
+      respond to a single normalized progress value.</p>
+    </section>
+    <section>
+      <h2>Chapter II — Cruise</h2>
+      <p>Midway, the tunnel opens up. Watch the starfield density and the ring
+      spacing breathe with scroll velocity.</p>
+    </section>
+    <section>
+      <h2>Chapter III — Arrival</h2>
+      <p>The end of the journey decelerates into a final frame — the same scene
+      you started in, transformed.</p>
+      <a class="cta" href="#">Restart ↑</a>
+    </section>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
