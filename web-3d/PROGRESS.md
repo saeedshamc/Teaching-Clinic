@@ -147,7 +147,7 @@
 - [x] 107 three-webgpurenderer — WebGPURenderer در Three.js
 - [x] 108 tsl-compute — node-based shaders و compute shaders
 - [x] 109 feature-detection-fallback — fallback به WebGL برای WebGPU
-- [ ] 110 stable-vs-experimental — وضعیت فعلی WebGPU و TSL
+- [x] 110 stable-vs-experimental — وضعیت فعلی WebGPU و TSL
 - [ ] 111 raw-webgl2 — WebGL2 خام برای درک libraries
 - [ ] 112 three-legacy-migration — APIهای حذف‌شده و migration guide
 - [ ] 113 babylon-playcanvas — بررسی Babylon.js و PlayCanvas با مثال کوچک
