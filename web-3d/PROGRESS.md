@@ -95,7 +95,7 @@
 - [x] 064 shader-materials — تفاوت ShaderMaterial و RawShaderMaterial
 - [x] 065 uniforms-attributes-varyings — data flow در shaderها
 - [x] 066 onbeforecompile-extend — extend کردن built-in materials
-- [ ] 067 noise-functions — value noise، simplex و fbm
+- [x] 067 noise-functions — value noise، simplex و fbm
 - [ ] 068 sdf-gradients — signed distance functions و gradients
 - [ ] 069 distortions-wave-effects — vertex distortion و wave effects
 
