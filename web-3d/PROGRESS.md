@@ -133,7 +133,7 @@
 - [x] 096 springs-physics-motion — spring animations و motion physics
 - [x] 097 pointer-touch-interaction — pointer/touch controls و responsive interaction
 - [x] 098 gestures-drag — drag controls، gestures و OrbitControls advanced
-- [ ] 099 page-transitions — transition بین sceneها و route changes
+- [x] 099 page-transitions — transition بین sceneها و route changes
 - [ ] 100 audio-reactive-motion — audio-reactive visuals و motion design principles
 
 ### فاز 8 — Physics + WebGPU + Legacy/Alternatives
