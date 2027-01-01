@@ -130,7 +130,7 @@
 - [x] 093 gsap-timelines — GSAP integration برای animationهای complex
 - [x] 094 scroll-driven-3d — scroll-triggered ۳بعدی storytelling
 - [x] 095 camera-path-animation — camera moves و path animation
-- [ ] 096 springs-physics-motion — spring animations و motion physics
+- [x] 096 springs-physics-motion — spring animations و motion physics
 - [ ] 097 pointer-touch-interaction — pointer/touch controls و responsive interaction
 - [ ] 098 gestures-drag — drag controls، gestures و OrbitControls advanced
 - [ ] 099 page-transitions — transition بین sceneها و route changes
