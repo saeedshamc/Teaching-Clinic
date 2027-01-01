@@ -168,7 +168,7 @@
 - [x] 125 compression-runtime — Draco/KTX2 decoding و runtime performance
 - [x] 126 gpu-profiling — Spector.js، browser tools و renderer.info
 - [x] 127 adaptive-quality — adaptive quality، dynamic resolution و mobile strategy
-- [ ] 128 leaks-lazy-on-demand — memory leak hunting، lazy loading و CWV impact
+- [x] 128 leaks-lazy-on-demand — memory leak hunting، lazy loading و CWV impact
 - [ ] 129 seo-for-3d-sites — SEO برای سایت‌های canvas: HTML content، metadata، structured data
 - [ ] 130 accessibility-3d — reduced motion، keyboard alternatives و text alternatives
 - [ ] 131 compatibility-fallbacks — feature detection، graceful degradation و no-WebGL fallbacks
