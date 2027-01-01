@@ -139,7 +139,7 @@
 ### فاز 8 — Physics + WebGPU + Legacy/Alternatives
 
 - [x] 101 physics-intro — مقدمه‌ای بر rigid body physics
-- [ ] 102 colliders-events — colliderها و collision events
+- [x] 102 colliders-events — colliderها و collision events
 - [ ] 103 character-controllers — character controller برای third-person
 - [ ] 104 constraints-joints — constraints و joints برای physical interactions
 - [ ] 105 faked-physics — physics جعلی و ارزان برای VFX
