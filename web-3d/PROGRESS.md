@@ -110,7 +110,7 @@
 - [x] 076 shader-gallery-project — مجموعه‌ای از افکت‌های shader در یک gallery
 - [x] 077 r3f-fundamentals — Canvas، declarative scene و render loop
 - [x] 078 drei-helpers — ecosystem کامل drei: controls، loaders، helpers
-- [ ] 079 r3f-hooks — useFrame، useThree، useLoader و lifecycle
+- [x] 079 r3f-hooks — useFrame، useThree، useLoader و lifecycle
 - [ ] 080 zustand-state — state management برای ۳بعدی در React
 - [ ] 081 leva-controls — Leva برای tweakable parameters
 - [ ] 082 r3f-postprocessing — postprocessing در React Three Fiber
