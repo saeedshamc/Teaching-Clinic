@@ -1,0 +1,26 @@
+services:
+  front:
+    image: nginx:alpine
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+    ports:
+      - "127.0.0.1:18101:8080"
+    depends_on: [ws, sse, grpc-fake]
+
+  ws:
+    image: python:3.12-alpine
+    command: ["python", "/app/ws_server.py"]
+    volumes:
+      - ./ws_server.py:/app/ws_server.py:ro
+
+  sse:
+    image: python:3.12-alpine
+    command: ["python", "/app/sse.py"]
+    volumes:
+      - ./sse.py:/app/sse.py:ro
+
+  # Placeholder for gRPC backend — not a real gRPC server.
+  # grpc_pass is config-validated only; runtime needs h2c backend.
+  grpc-fake:
+    image: alpine:latest
+    command: ["sleep", "infinity"]
