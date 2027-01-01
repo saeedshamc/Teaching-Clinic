@@ -2,7 +2,7 @@
 
 ## وضعیت کلی
 
-- [ ] فاز 1 — Setup + Fundamentals (1-13)
+- [x] فاز 1 — Setup + Fundamentals (1-13)
 - [ ] فاز 2 — Nginx I (14-25)
 - [ ] فاز 3 — Nginx II (26-36)
 - [ ] فاز 4 — Apache I (37-47)
@@ -32,7 +32,7 @@
 - [x] 10 concurrency-models — prefork، threaded، event-driven، worker pool
 - [x] 11 static-vs-dynamic-serving — CGI، FastCGI، WSGI/ASGI، servlet
 - [x] 12 vhosts-logs-metrics — virtual hosting، access/error log، metrics پایه
-- [ ] 13 benchmarking-security-baseline — wrk/k6/hey/ab و خواندن نتیجه + baseline امنیتی
+- [x] 13 benchmarking-security-baseline — wrk/k6/hey/ab و خواندن نتیجه + baseline امنیتی
 
 ### 02-nginx
 
