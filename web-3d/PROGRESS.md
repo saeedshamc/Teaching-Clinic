@@ -166,7 +166,7 @@
 - [x] 123 culling-lod — frustum/occlusion culling و LOD
 - [x] 124 geometry-texture-memory — مدیریت memory برای geometry و texture
 - [x] 125 compression-runtime — Draco/KTX2 decoding و runtime performance
-- [ ] 126 gpu-profiling — Spector.js، browser tools و renderer.info
+- [x] 126 gpu-profiling — Spector.js، browser tools و renderer.info
 - [ ] 127 adaptive-quality — adaptive quality، dynamic resolution و mobile strategy
 - [ ] 128 leaks-lazy-on-demand — memory leak hunting، lazy loading و CWV impact
 - [ ] 129 seo-for-3d-sites — SEO برای سایت‌های canvas: HTML content، metadata، structured data
