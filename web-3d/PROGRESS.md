@@ -128,7 +128,7 @@
 - [x] 091 animation-mixer — AnimationMixer، skeletal animation و blending
 - [x] 092 morph-targets — morph targets و facial animation
 - [x] 093 gsap-timelines — GSAP integration برای animationهای complex
-- [ ] 094 scroll-driven-3d — scroll-triggered ۳بعدی storytelling
+- [x] 094 scroll-driven-3d — scroll-triggered ۳بعدی storytelling
 - [ ] 095 camera-path-animation — camera moves و path animation
 - [ ] 096 springs-physics-motion — spring animations و motion physics
 - [ ] 097 pointer-touch-interaction — pointer/touch controls و responsive interaction
