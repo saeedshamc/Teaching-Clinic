@@ -97,7 +97,7 @@
 - [x] 066 onbeforecompile-extend — extend کردن built-in materials
 - [x] 067 noise-functions — value noise، simplex و fbm
 - [x] 068 sdf-gradients — signed distance functions و gradients
-- [ ] 069 distortions-wave-effects — vertex distortion و wave effects
+- [x] 069 distortions-wave-effects — vertex distortion و wave effects
 
 ### فاز 6 — Shaders II + React Three Fiber I
 
