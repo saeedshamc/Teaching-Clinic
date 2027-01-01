@@ -43,7 +43,7 @@
 - [x] 18 nginx-static-content — static content، try_files، return، rewrite
 - [x] 19 nginx-reverse-proxy — reverse proxy، headerها، timeoutها
 - [x] 20 nginx-proxy-advanced — buffering، WebSocket، gRPC
-- [ ] 21 nginx-upstreams-lb — upstream، الگوریتم‌های LB، passive health check، keepalive
+- [x] 21 nginx-upstreams-lb — upstream، الگوریتم‌های LB، passive health check، keepalive
 - [ ] 22 nginx-caching — proxy_cache، FastCGI cache، microcaching، purge
 - [ ] 23 nginx-app-backends — PHP-FPM، Gunicorn/uWSGI، Node.js
 - [ ] 24 nginx-tls-fundamentals — TLS در nginx: protocolها، cipherها
