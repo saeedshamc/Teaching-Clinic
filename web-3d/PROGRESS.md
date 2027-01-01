@@ -9,7 +9,7 @@
 - [x] فاز 5 — Blender II + Shaders I (56-69)
 - [x] فاز 6 — Shaders II + React Three Fiber I (70-84)
 - [x] فاز 7 — R3F II + Animation & Interaction (85-100)
-- [ ] فاز 8 — Physics + WebGPU + Legacy/Alternatives (101-115)
+- [x] فاز 8 — Physics + WebGPU + Legacy/Alternatives (101-115)
 - [ ] فاز 9 — Design/UX + Performance + SEO/A11y (116-131)
 - [ ] فاز 10 — Applied Domains + Deployment + Capstone (132-150)
 
@@ -136,7 +136,7 @@
 - [x] 099 page-transitions — transition بین sceneها و route changes
 - [x] 100 audio-reactive-motion — audio-reactive visuals و motion design principles
 
-### فاز 8 — Physics + WebGPU + Legacy/Alternatives
+### فاز 8 — Physics + WebGPU + Legacy/Alternatives ✅
 
 - [x] 101 physics-intro — مقدمه‌ای بر rigid body physics
 - [x] 102 colliders-events — colliderها و collision events
@@ -152,7 +152,7 @@
 - [x] 112 three-legacy-migration — APIهای حذف‌شده و migration guide
 - [x] 113 babylon-playcanvas — بررسی Babylon.js و PlayCanvas با مثال کوچک
 - [x] 114 aframe-model-viewer — A-Frame و model-viewer برای embed ساده
-- [ ] 115 spline-nocode — ابزارهای no-code مثل Spline و چه زمانی انتخابشان کنیم
+- [x] 115 spline-nocode — ابزارهای no-code مثل Spline و چه زمانی انتخابشان کنیم
 
 ### فاز 9 — Design/UX + Performance + SEO/A11y
 
