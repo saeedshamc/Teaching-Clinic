@@ -10,7 +10,7 @@
 - [x] فاز 6 — Shaders II + React Three Fiber I (70-84)
 - [x] فاز 7 — R3F II + Animation & Interaction (85-100)
 - [x] فاز 8 — Physics + WebGPU + Legacy/Alternatives (101-115)
-- [ ] فاز 9 — Design/UX + Performance + SEO/A11y (116-131)
+- [x] فاز 9 — Design/UX + Performance + SEO/A11y (116-131)
 - [ ] فاز 10 — Applied Domains + Deployment + Capstone (132-150)
 
 ## جلسات
