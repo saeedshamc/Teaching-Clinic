@@ -191,6 +191,6 @@
 - [x] 145 cicd-monitoring — pipeline خودکار و monitoring در production
 - [x] 146 capstone-scroll-landing — landing page اسکرول‌محور immersive با همهٔ مفاهیم
 - [x] 147 capstone-product-configurator — configurator با glTF variants و real-time customization
-- [ ] 148 capstone-data-viz-dashboard — dashboard داده با globe/chart/graph
+- [x] 148 capstone-data-viz-dashboard — dashboard داده با globe/chart/graph
 - [ ] 149 capstone-webxr-game — تجربهٔ WebXR یا game-like تعاملی
 - [ ] 150 capstone-flagship-site — سایت flagship کامل: Next.js + R3F + performance budget + SEO + a11y + CI
