@@ -25,7 +25,7 @@
 
 - [x] 4 http-protocol-deep — HTTP/1.1 عمیق: methodها، headerها، status codeها
 - [x] 5 http2-http3-quic — HTTP/2 multiplexing و HTTP/3 روی QUIC
-- [ ] 6 tcp-ports-sockets-keepalive — TCP handshake، portها، socketها، keep-alive
+- [x] 6 tcp-ports-sockets-keepalive — TCP handshake، portها، socketها، keep-alive
 - [ ] 7 tls-pki-certificates — سرتیفیکیت، chain، SAN، SNI، OCSP، HSTS، Let's Encrypt/ACME
 - [ ] 8 dns-for-web-hosting — A/AAAA/CNAME، TTL، propagation برای وب‌سایت
 - [ ] 9 proxy-types-cdn — forward/reverse proxy، load balancer، CDN
