@@ -151,7 +151,7 @@
 - [x] 111 raw-webgl2 — WebGL2 خام برای درک libraries
 - [x] 112 three-legacy-migration — APIهای حذف‌شده و migration guide
 - [x] 113 babylon-playcanvas — بررسی Babylon.js و PlayCanvas با مثال کوچک
-- [ ] 114 aframe-model-viewer — A-Frame و model-viewer برای embed ساده
+- [x] 114 aframe-model-viewer — A-Frame و model-viewer برای embed ساده
 - [ ] 115 spline-nocode — ابزارهای no-code مثل Spline و چه زمانی انتخابشان کنیم
 
 ### فاز 9 — Design/UX + Performance + SEO/A11y
