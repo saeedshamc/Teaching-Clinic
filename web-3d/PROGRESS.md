@@ -187,7 +187,7 @@
 - [x] 141 educational-scientific-viz — visualization آموزشی و علمی
 - [x] 142 applied-domains-review — مرور و جمع‌بندی applied domains
 - [x] 143 production-builds — Vite و Next.js production builds برای ۳بعدی
-- [ ] 144 cdn-caching-compression — CDN strategy، cache headers و compression برای assets
+- [x] 144 cdn-caching-compression — CDN strategy، cache headers و compression برای assets
 - [ ] 145 cicd-monitoring — pipeline خودکار و monitoring در production
 - [ ] 146 capstone-scroll-landing — landing page اسکرول‌محور immersive با همهٔ مفاهیم
 - [ ] 147 capstone-product-configurator — configurator با glTF variants و real-time customization
