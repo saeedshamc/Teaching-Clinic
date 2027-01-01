@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Physics Sandbox</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, sans-serif; background: #0b1026; color: #e2e8f0; }
+    #scene { position: fixed; inset: 0; }
+    #scene canvas { display: block; }
+    .panel { position: fixed; top: 1.5rem; left: 1.5rem; z-index: 2;
+      background: rgba(10,15,35,0.85); backdrop-filter: blur(10px);
+      border: 1px solid #1e293b; border-radius: 1rem; padding: 1.25rem;
+      width: 16rem; }
+    .panel h1 { font-size: 1.1rem; margin-bottom: 0.75rem; }
+    .panel button { display: block; width: 100%; padding: 0.55rem;
+      margin-top: 0.5rem; border-radius: 0.5rem; cursor: pointer;
+      border: 1px solid #334155; background: #1e293b; color: #e2e8f0; }
+    .panel button:hover { border-color: #38bdf8; }
+    .panel button:focus-visible { outline: 2px solid #38bdf8; outline-offset: 2px; }
+    .panel .stats { margin-top: 0.9rem; font-size: 0.75rem;
+      color: #64748b; font-family: ui-monospace, monospace; }
+    .hint { position: fixed; bottom: 1rem; left: 50%; transform: translateX(-50%);
+      color: #475569; font-size: 0.8rem; pointer-events: none; }
+  </style>
+</head>
+<body>
+  <canvas id="scene"></canvas>
+  <div class="panel">
+    <h1>Physics Sandbox</h1>
+    <button id="add-ball">Drop ball</button>
+    <button id="reset">Reset scene</button>
+    <div class="stats" id="stats">Verlet rope · sphere collisions · fake physics</div>
+  </div>
+  <div class="hint">Drag the rope anchor · balls bounce on floor &amp; each other</div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

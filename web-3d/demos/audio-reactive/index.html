@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Audio-Reactive Shader</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: system-ui, sans-serif; background: #000; color: #e2e8f0; }
+    #scene { position: fixed; inset: 0; }
+    #scene canvas { display: block; }
+    .overlay { position: fixed; inset: 0; display: grid; place-items: center;
+      z-index: 2; background: rgba(0,0,0,0.6); backdrop-filter: blur(4px);
+      transition: opacity 0.4s; }
+    .overlay.hidden { opacity: 0; pointer-events: none; }
+    .card { text-align: center; max-width: 26rem; padding: 2rem; }
+    .card h1 { font-size: 1.8rem; margin-bottom: 0.75rem; }
+    .card p { color: #94a3b8; margin-bottom: 1.5rem; }
+    .card button { padding: 0.9rem 2rem; border-radius: 999px; border: none;
+      background: #38bdf8; color: #04121f; font-size: 1rem; font-weight: 700;
+      cursor: pointer; }
+    .card button:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+    .panel { position: fixed; bottom: 1.5rem; left: 50%; transform: translateX(-50%);
+      z-index: 2; display: flex; gap: 1.5rem; font-size: 0.8rem;
+      font-family: ui-monospace, monospace; color: #64748b; }
+    .panel b { color: #38bdf8; }
+  </style>
+</head>
+<body>
+  <canvas id="scene"></canvas>
+  <div class="overlay" id="overlay">
+    <div class="card">
+      <h1>Audio-Reactive Shader</h1>
+      <p>An ambient drone drives a fullscreen shader — bass, mids and treble
+      bend the pattern in real time. No audio file needed.</p>
+      <button id="start">Start audio</button>
+    </div>
+  </div>
+  <div class="panel">
+    <span>BASS <b id="bass">0</b></span>
+    <span>MID <b id="mid">0</b></span>
+    <span>HIGH <b id="high">0</b></span>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
