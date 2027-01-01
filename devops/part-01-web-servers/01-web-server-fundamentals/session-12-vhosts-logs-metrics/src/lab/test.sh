@@ -42,6 +42,16 @@ R2=$(curl -s -H "Host: site-b.test" http://127.0.0.1:$PORT/)
 echo "  site-a→$R1  site-b→$R2"
 [ "$R1" = "site-a" ] && [ "$R2" = "site-b" ] && pass "Host header routing works" || fail "host routing"
 
+echo "== access log recorded requests =="
+LOGS=$(docker compose logs web 2>&1)
+REQ_COUNT=$(echo "$LOGS" | grep -c '"GET /' || true)
+echo "  → $REQ_COUNT GET / entries in access log"
+[ "$REQ_COUNT" -ge 5 ] && pass "access log has request entries" || fail "access log missing entries"
+echo "$LOGS" | grep '"GET /' | tail -1
+
+echo "== error log exists and is readable =="
+docker compose logs web 2>&1 | grep -qi "error\|notice" && pass "nginx logs flowing" || echo "  (no errors — normal)"
+
 echo "== Cleanup =="
 docker compose down -v >/dev/null 2>&1 || true
 pass "done"

@@ -26,6 +26,10 @@ Load balancer:   reverse proxy + distribution logic (round-robin, least_conn...)
 CDN:             geographically distributed reverse proxies + caching
 ```
 
+### CDN
+
+Content Delivery Network — شبکه‌ای از reverse proxyهای geographically distributed با caching تهاجمی. درخواست کاربر به نزدیک‌ترین edge می‌رسد؛ cache miss به origin می‌رود. مزایا: latency کمتر، load روی origin کمتر، جذب DDoS. نمونه: Cloudflare، Akamai، CloudFront.
+
 ### چرا reverse proxy؟
 
 - یک IP/port عمومی برای چند backend
@@ -95,10 +99,10 @@ cd src/lab && docker compose up -d && ./test.sh
 
 ## جلسهٔ بعد
 
-جلسهٔ ۱۰ — CGI و FastCGI.
+جلسهٔ ۱۰ — مدل‌های Process و Concurrency.
 
 ## لینک‌ها
 
 - جلسهٔ ۶ — tcp-ports-sockets-keepalive
-- جلسهٔ ۱۰ — cgi-and-fastcgi
+- جلسهٔ ۱۰ — concurrency-models
 - جلسهٔ ۲۷ — nginx-reverse-proxy-deep (پیاده‌سازی عمیق‌تر در فاز ۲)

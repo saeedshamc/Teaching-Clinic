@@ -1,4 +1,4 @@
-# جلسهٔ ۱۱ — Virtual Hosting
+# جلسهٔ ۱۲ — Virtual Hosting، Logs و Metrics
 
 ## اهداف
 
@@ -6,6 +6,8 @@
 - nginx `server_name`، `default_server`، wildcard، regex.
 - ترتیب matching و priority.
 - TLS + SNI: چند cert روی یک IP.
+- access log و error log: فرمت، فیلدها، rotate.
+- metrics پایه: stub_status، Prometheus exporter (مرور).
 - Apache `VirtualHost` و IIS bindings (پیش‌نمایش).
 
 ## پیش‌نیاز
@@ -48,6 +50,22 @@ server {
 
 وقتی HTTPS است، client قبل از cert باید hostname را بگوید → SNI در ClientHello. nginx با SNI cert درست را انتخاب می‌کند. بدون SNI → default server cert.
 
+### access log و error log
+
+فرمت پیش‌فرض nginx (combined):
+```
+$remote_addr - $remote_user [$time_local] "$request" $status $body_bytes_sent
+"$http_referer" "$http_user_agent"
+```
+- **access log**: هر request — برای traffic analysis، debugging، security audit.
+- **error log**: مشکل‌های startup/config/upstream — برای debugging.
+- `log_format` سفارشی + JSON برای parsing آسان (جزئیات در فاز ۲).
+
+### metrics پایه
+
+- `stub_status` nginx: active connections، requests handled — متنی ساده.
+- Prometheus exporter (مثل `nginx-prometheus-exporter`) برای time-series — جزئیات در جلسهٔ observability فاز ۱۰.
+
 ## لاب
 
 `src/lab/` — یک nginx، سه site:
@@ -66,6 +84,8 @@ cd src/lab && docker compose up -d && ./test.sh
 - ❌ `server_name` با typo → request به default می‌رود.
 - ❌ دو server block روی یک port بدون تفکیک → conflict.
 - ❌ regex server_name بدون anchor → match ناخواسته.
+- ❌ access log خام بدون logrotate → پر شدن disk.
+- ❌ log کردن headerهای حساس (Authorization, Cookie) → نشت secrets.
 
 ## Production checklist
 
@@ -73,7 +93,9 @@ cd src/lab && docker compose up -d && ./test.sh
 - [ ] همهٔ hostnameها در server_name دقیق
 - [ ] cert SAN شامل همهٔ نام‌ها
 - [ ] HTTP → HTTPS redirect per-server
-- [ ] log جدا per server (`access_log`)
+- [ ] access_log جدا per server؛ error_log در سطح مناسب
+- [ ] logrotate برای access/error log
+- [ ] stub_status فقط روی localhost/monitoring network
 
 ## جمع‌بندی
 
@@ -83,10 +105,11 @@ cd src/lab && docker compose up -d && ./test.sh
 
 ## جلسهٔ بعد
 
-جلسهٔ ۱۲ — Process و Concurrency Models.
+جلسهٔ ۱۳ — Benchmarking و Security Baseline (پایان فاز ۱).
 
 ## لینک‌ها
 
 - جلسهٔ ۷ — tls-pki-certificates (SNI)
+- جلسهٔ ۱۳ — benchmarking-security-baseline
 - جلسهٔ ۲۲ — nginx-virtual-hosts (پیاده‌سازی عمیق‌تر در فاز ۲)
 - جلسهٔ ۵۱ — iis-sites-bindings (معادل IIS در فاز ۸)

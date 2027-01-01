@@ -1,4 +1,4 @@
-# جلسهٔ ۱۲ — مدل‌های Process و Concurrency
+# جلسهٔ ۱۰ — مدل‌های Process و Concurrency
 
 ## اهداف
 
@@ -90,11 +90,11 @@ cd src && node models-lab.js
 
 ## جلسهٔ بعد
 
-جلسهٔ ۱۳ — Static و Dynamic Content (پایان فاز ۱).
+جلسهٔ ۱۱ — Static و Dynamic Content.
 
 ## لینک‌ها
 
 - جلسهٔ ۹ — proxies-and-load-balancing
-- جلسهٔ ۱۰ — cgi-and-fastcgi
+- جلسهٔ ۱۱ — static-vs-dynamic-serving
 - جلسهٔ ۵۲ — apache-mpms (پیاده‌سازی عمیق در فاز ۴)
 - جلسهٔ ۹۲ — tomcat-architecture (worker pools در فاز ۷)

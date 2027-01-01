@@ -1,22 +1,34 @@
-# جلسهٔ ۱۰ — CGI، FastCGI، WSGI و ASGI
+# جلسهٔ ۱۱ — Static و Dynamic Content، CGI، FastCGI، WSGI/ASGI و Servlet
 
 ## اهداف
 
+- تفاوت static و dynamic content و کجا هرکدام سرو می‌شوند.
 - CGI چیست و چرا مرد.
 - FastCGI: پروتکل persistent process برای app server.
 - WSGI (sync Python) و ASGI (async) — در سطح مفهومی و یک نمونهٔ واقعی.
+- Servlet/Jakarta EE: مدل request→servlet در Java (Tomcat در فاز ۷).
 - nginx `fastcgi_pass` و Apache `ProxyPass fcgi://`.
 - PHP-FPM به‌عنوان نمونهٔ واقعی FastCGI.
 
 ## پیش‌نیاز
 
-جلسهٔ ۴، ۹
+جلسهٔ ۴، ۹، ۱۰
 
 ## مدت
 
 ۲ ساعت
 
 ## تئوری
+
+### Static vs Dynamic
+
+- **Static**: فایل آماده روی disk — nginx/Apache مستقیم با `sendfile` می‌فرستند، بدون process اضافه. سریع‌ترین حالت.
+- **Dynamic**: محتوایی که در لحظهٔ request تولید می‌شود — نیاز به app runtime (PHP، Python، Java).
+- بهینه‌سازی رایج: static را web server سرو کند، dynamic را به app server proxy کند.
+
+### Servlet (Java)
+
+در Java، به‌جای CGI از **servlet** استفاده می‌شود — یک Java class که web container (Tomcat، Jetty، Undertow) آن را در JVM persistent لود می‌کند و `service(request, response)` صدا می‌زند. JSP روی servlet سوار می‌شود. جزئیات در فاز ۷.
 
 ### CGI (قدیمی)
 
@@ -78,10 +90,11 @@ cd src/lab && docker compose up -d && ./test.sh
 
 ## جلسهٔ بعد
 
-جلسهٔ ۱۱ — Virtual Hosting.
+جلسهٔ ۱۲ — Virtual Hosting، Logs و Metrics.
 
 ## لینک‌ها
 
 - جلسهٔ ۹ — proxies-and-load-balancing
-- جلسهٔ ۱۱ — virtual-hosting
+- جلسهٔ ۱۲ — vhosts-logs-metrics
 - جلسهٔ ۲۹ — nginx-php-fpm-deep (پیاده‌سازی عمیق‌تر در فاز ۲)
+- جلسهٔ ۹۳ — tomcat-servlets (servlet container در فاز ۷)

@@ -28,10 +28,10 @@
 - [x] 6 tcp-ports-sockets-keepalive — TCP handshake، portها، socketها، keep-alive
 - [x] 7 tls-pki-certificates — سرتیفیکیت، chain، SAN، SNI، OCSP، HSTS، Let's Encrypt/ACME
 - [x] 8 dns-for-web-hosting — A/AAAA/CNAME، TTL، propagation برای وب‌سایت
-- [ ] 9 proxy-types-cdn — forward/reverse proxy، load balancer، CDN
-- [ ] 10 concurrency-models — prefork، threaded، event-driven، worker pool
-- [ ] 11 static-vs-dynamic-serving — CGI، FastCGI، WSGI/ASGI، servlet
-- [ ] 12 vhosts-logs-metrics — virtual hosting، access/error log، metrics پایه
+- [x] 9 proxy-types-cdn — forward/reverse proxy، load balancer، CDN
+- [x] 10 concurrency-models — prefork، threaded، event-driven، worker pool
+- [x] 11 static-vs-dynamic-serving — CGI، FastCGI، WSGI/ASGI، servlet
+- [x] 12 vhosts-logs-metrics — virtual hosting، access/error log، metrics پایه
 - [ ] 13 benchmarking-security-baseline — wrk/k6/hey/ab و خواندن نتیجه + baseline امنیتی
 
 ### 02-nginx
